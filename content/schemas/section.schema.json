@@ -1,0 +1,46 @@
+{
+  "schema_version": "1.0.0",
+  "description": "Common metadata expected on important RipleyView cockpit section items.",
+  "recommended_item_fields": [
+    "id",
+    "title",
+    "summary",
+    "status",
+    "owner",
+    "source",
+    "source_date",
+    "confidence",
+    "visibility",
+    "update_type",
+    "related_northern_star",
+    "related_task",
+    "related_meeting",
+    "evidence_required",
+    "last_updated",
+    "fact_or_interpretation",
+    "sensitive"
+  ],
+  "visibility_values": [
+    "lei_only",
+    "project_team",
+    "capital_partner",
+    "public_demo"
+  ],
+  "update_type_values": [
+    "prototype_converted_baseline",
+    "weekly_snapshot",
+    "post_meeting",
+    "ad_hoc_command"
+  ],
+  "fact_or_interpretation_values": [
+    "fact",
+    "interpretation",
+    "strategic_judgement"
+  ],
+  "confidence_values": [
+    "low",
+    "medium",
+    "medium-high",
+    "high"
+  ]
+}

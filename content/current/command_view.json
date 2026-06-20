@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0.0",
+  "section": "command_view",
+  "update_type": "prototype_converted_baseline",
+  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+  "source_date": "2026-06-18",
+  "visibility": "project_team",
+  "current_project_read": {
+    "kicker": "Current project read",
+    "title": "Better rhythm. Still exposed where proof is missing.",
+    "body": "The strongest movement from 18 June was behavioural: the team used Sally's tracker as the baseline instead of relying on memory. The risk is now more precise: Dean, Golding, Craig, bank securities and koala interpretation cannot safely leave the cockpit until the project holds proof.",
+    "operating_questions": [
+      "Movement",
+      "Priority",
+      "Blockage",
+      "Proof"
+    ]
+  },
+  "control_status": {
+    "kicker": "Control status",
+    "title": "Live pressure this cycle",
+    "metric_labels": {
+      "critical": "Red items requiring pressure",
+      "evidence_due": "Proof records still missing",
+      "northern_stars": "Northern Stars visible"
+    },
+    "body": "The cockpit is healthy only when pressure, proof and strategic consequence stay visible at the same time."
+  },
+  "north_star_signal": {
+    "kicker": "North Star signal",
+    "title": "Stage 3 unlocks revenue. Stages 4-8 unlocks construction momentum. Refinance and equity restructure protect the capital runway.",
+    "body": "The cockpit shows what moved in the latest PCG cycle; the Northern Star keeps the team clear on whether that movement is actually advancing revenue, construction readiness, capital runway or project value.",
+    "action_label": "Open Northern Star"
+  },
+  "pressure_summary": {
+    "kicker": "Executive pressure points",
+    "title": "What needs pressure before the next cycle",
+    "body": "The top red items are not here because they are noisy. They are here because unresolved proof or silence can slow settlement, construction readiness, securities control or environmental certainty.",
+    "limit": 3
+  },
+  "team_focus": {
+    "kicker": "Team focus",
+    "title": "Who carries the next control move"
+  },
+  "recursive_pattern": {
+    "kicker": "Recursive pattern",
+    "title": "What Virtual Sally is watching",
+    "limit": 3
+  }
+}

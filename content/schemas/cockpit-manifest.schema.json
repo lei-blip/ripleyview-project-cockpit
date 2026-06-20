@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "description": "RipleyView cockpit manifest schema reference.",
+  "required_fields": [
+    "schema_version",
+    "release_tag",
+    "release_status",
+    "project",
+    "product",
+    "source_date",
+    "last_updated",
+    "update_type",
+    "content_files"
+  ],
+  "content_files_required": [
+    "cover",
+    "meta",
+    "command_view",
+    "northern_stars",
+    "sally_read",
+    "pressure_queue",
+    "control_lanes",
+    "proof_ledger",
+    "meeting_intelligence",
+    "team_read"
+  ],
+  "update_type_values": [
+    "prototype_converted_baseline",
+    "weekly_snapshot",
+    "post_meeting",
+    "ad_hoc_command"
+  ],
+  "release_status_values": [
+    "local_draft_not_deployed",
+    "prototype_converted_baseline_ready_for_preview",
+    "approved_current",
+    "staging_preview",
+    "live_published",
+    "archived_snapshot"
+  ]
+}

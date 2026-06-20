@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-AU">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RipleyView | Project Control Cockpit</title>
+    <link rel="stylesheet" href="./styles.css?v=20260621-v1-baseline-1" />
+  </head>
+  <body>
+    <section class="cover-screen" id="coverScreen" role="dialog" aria-modal="true" aria-labelledby="coverTitle">
+      <div class="cover-shell">
+        <div class="cover-note-panel">
+          <img class="cover-logo" src="./assets/ripley-logo.png" alt="Ripley View" />
+          <p class="cover-kicker">Loading cockpit content</p>
+          <h1 id="coverTitle">RipleyView Project Cockpit</h1>
+          <div class="cover-letter">
+            <p>Loading the current cockpit content package.</p>
+          </div>
+          <div class="cover-signoff">
+            <img src="./team/lei.png" alt="" />
+            <div>
+              <span></span>
+              <small></small>
+            </div>
+          </div>
+        </div>
+
+        <aside class="cover-control-panel" aria-label="Cockpit entry">
+          <figure class="cover-arch">
+            <img src="./assets/default-panel-01.png" alt="" />
+          </figure>
+          <div class="cover-auth-panel">
+            <p class="cover-entry-label">Team Login</p>
+            <form class="cover-auth" id="accessForm" novalidate>
+              <label>
+                <span>Email address</span>
+                <input id="accessEmail" name="email" type="email" autocomplete="email" required />
+              </label>
+              <label>
+                <span>Secret code</span>
+                <input id="accessCode" name="code" type="password" autocomplete="current-password" required />
+              </label>
+              <p class="cover-auth-error" id="accessError" aria-live="polite"></p>
+              <button class="cover-enter" id="enterCockpit" type="submit">Enter Cockpit</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="app-shell">
+      <header class="mobile-shell-bar" aria-label="RipleyView mobile navigation">
+        <img src="./assets/ripley-logo.png" alt="Ripley View" />
+        <button class="mobile-menu-button" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="siteSidebar" aria-expanded="false">
+          <span class="menu-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </header>
+
+      <aside class="sidebar" id="siteSidebar" aria-label="RipleyView navigation">
+        <div class="drawer-head">
+          <span>Navigation</span>
+          <button class="drawer-close" id="drawerClose" type="button" aria-label="Close navigation">x</button>
+        </div>
+
+        <a class="brand" href="#dashboard" aria-label="RipleyView dashboard">
+          <img src="./assets/ripley-logo.png" alt="Ripley View" />
+          <span>Control cockpit</span>
+        </a>
+
+        <nav class="primary-nav">
+          <button class="nav-item is-active" data-view="dashboard" type="button">
+            <span class="nav-glyph">D</span>
+            <span>Command View</span>
+          </button>
+          <button class="nav-item" data-view="northstar" type="button">
+            <span class="nav-glyph">N</span>
+            <span>Northern Star</span>
+          </button>
+          <button class="nav-item" data-view="sally" type="button">
+            <span class="nav-glyph">S</span>
+            <span>Sally's Project Read</span>
+          </button>
+          <button class="nav-item" data-view="actions" type="button">
+            <span class="nav-glyph">A</span>
+            <span>Pressure Queue</span>
+          </button>
+          <button class="nav-item" data-view="workstreams" type="button">
+            <span class="nav-glyph">W</span>
+            <span>Control Lanes</span>
+          </button>
+          <button class="nav-item" data-view="evidence" type="button">
+            <span class="nav-glyph">E</span>
+            <span>Proof Ledger</span>
+          </button>
+          <button class="nav-item" data-view="meetings" type="button">
+            <span class="nav-glyph">M</span>
+            <span>Meeting Intelligence</span>
+          </button>
+        </nav>
+
+        <section class="sidebar-panel">
+          <p class="panel-kicker">Operating standard</p>
+          <p class="standard-line">Own it. Date it. Chase it. Escalate it. Close it.</p>
+        </section>
+
+        <section class="source-box">
+          <p class="panel-kicker">Latest source layer</p>
+          <strong>Loading</strong>
+          <span></span>
+          <small></small>
+        </section>
+      </aside>
+      <div class="nav-scrim" id="navScrim" hidden></div>
+
+      <main class="main-panel" id="dashboard">
+        <header class="topbar">
+          <div>
+            <p class="context-line" id="pageContext">Loading cockpit</p>
+            <h1 id="pageTitle">RipleyView</h1>
+          </div>
+
+          <div class="topbar-controls" role="search">
+            <label class="search-field">
+              <span>Search</span>
+              <input id="searchInput" type="search" placeholder="Action, owner, blocker..." />
+            </label>
+            <div class="date-chip" aria-label="Current dashboard date">
+              <small>Updated</small>
+              <span></span>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-grid">
+          <article class="sally-panel">
+            <div class="sally-copy">
+              <p class="context-line" id="heroKicker">Sally Sharp</p>
+              <h2 id="heroTitle">Loading cockpit content.</h2>
+              <p id="heroBody">The current command view will appear once the content package loads.</p>
+            </div>
+            <div class="sally-meter" aria-label="Project-control status">
+              <span id="meterLabel">Loading</span>
+              <strong id="meterValue">Loading</strong>
+              <div class="meter-track"><span id="meterFill" style="width: 0%"></span></div>
+            </div>
+          </article>
+
+          <section class="score-strip" aria-label="Current action summary">
+            <button class="metric-card" data-metric="Critical" type="button">
+              <span class="status-dot critical"></span>
+              <p>Critical</p>
+              <strong id="criticalCount">0</strong>
+              <small>Needs executive pressure</small>
+            </button>
+            <button class="metric-card" data-metric="High" type="button">
+              <span class="status-dot high"></span>
+              <p>High</p>
+              <strong id="highCount">0</strong>
+              <small>Needs visible progress</small>
+            </button>
+            <button class="metric-card" data-metric="evidence" type="button">
+              <span class="status-dot evidence"></span>
+              <p>Evidence Due</p>
+              <strong id="evidenceCount">0</strong>
+              <small id="evidenceHint">Click to see required records</small>
+            </button>
+            <button class="metric-card" data-metric="closed" type="button">
+              <span class="status-dot closed"></span>
+              <p>Closed Cycle</p>
+              <strong id="closedCount">0</strong>
+              <small>Materially closed or removed</small>
+            </button>
+          </section>
+        </section>
+
+        <section class="dynamic-surface" id="viewContent" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <dialog id="actionDialog" aria-labelledby="dialogTitle">
+      <button class="dialog-close" type="button" aria-label="Close detail panel">x</button>
+      <p class="context-line" id="dialogSource"></p>
+      <h2 id="dialogTitle"></h2>
+      <dl>
+        <div>
+          <dt>Owner</dt>
+          <dd id="dialogOwner"></dd>
+        </div>
+        <div>
+          <dt>Blocker</dt>
+          <dd id="dialogBlocker"></dd>
+        </div>
+        <div>
+          <dt>Close-out evidence</dt>
+          <dd id="dialogEvidence"></dd>
+        </div>
+        <div>
+          <dt>Escalation trigger</dt>
+          <dd id="dialogEscalation"></dd>
+        </div>
+      </dl>
+    </dialog>
+
+    <script src="./app.js?v=20260621-v1-baseline-1"></script>
+  </body>
+</html>

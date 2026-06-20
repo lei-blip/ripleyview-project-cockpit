@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Ripley View",
+  "product": "RipleyView Project Cockpit",
+  "mantra": "If people could see what I see, the project would move differently.",
+  "release_tag": "v1-prototype-converted-baseline",
+  "release_status": "prototype_converted_baseline_ready_for_preview",
+  "source_layer": {
+    "label": "Internal PCG",
+    "date": "18 Jun 2026",
+    "note": "Sally retained project read"
+  },
+  "current_dashboard_date": "18 Jun 2026",
+  "view_config": {
+    "dashboard": {
+      "pageContext": "Ripley View project control",
+      "pageTitle": "Project Command View",
+      "heroKicker": "Sally Sharp",
+      "heroTitle": "The rhythm is improving. The risk is still in the proof.",
+      "heroBody": "The latest PCG showed the team moving from memory to control. The next lift is evidence: dates, documents, written positions and escalation paths that let red items safely leave the cockpit.",
+      "meterLabel": "Control confidence",
+      "meterValue": "Improving",
+      "meterFill": "68%"
+    },
+    "northstar": {
+      "pageContext": "Strategic milestone layer",
+      "pageTitle": "Strategic Milestone Layer",
+      "heroKicker": "RipleyView vocabulary",
+      "heroTitle": "Tasks move the week. Northern Stars move the project.",
+      "heroBody": "The Project Northern Star is Lei's proprietary milestone lens: the immediate strategic unlocks that move revenue, reduce risk, protect cashflow, expose opportunity and keep the team pointed beyond the task list.",
+      "meterLabel": "Strategic clarity",
+      "meterValue": "Four stars",
+      "meterFill": "72%"
+    },
+    "sally": {
+      "pageContext": "Compounding project intelligence",
+      "pageTitle": "Sally's Project Read",
+      "heroKicker": "Virtual Sally live read",
+      "heroTitle": "The team has momentum. Do not let red items come back as stories.",
+      "heroBody": "Virtual Sally is the project memory layer trained through Lei's lens: meetings, emails, people, performance patterns, weaknesses, strengths and nuance retained so judgement can compound instead of disappearing between cycles.",
+      "meterLabel": "Live control test",
+      "meterValue": "This week",
+      "meterFill": "82%"
+    },
+    "actions": {
+      "pageContext": "Red item control",
+      "pageTitle": "Pressure Queue",
+      "heroKicker": "Pressure queue",
+      "heroTitle": "Seven items should not return as ordinary follow-up.",
+      "heroBody": "This is the queue where waiting becomes expensive. Each item needs a document, written answer, meeting date, decision or escalation path before it can stop consuming leadership attention.",
+      "meterLabel": "Critical load",
+      "meterValue": "7 red",
+      "meterFill": "74%"
+    },
+    "workstreams": {
+      "pageContext": "Lane control",
+      "pageTitle": "Control Lanes",
+      "heroKicker": "Operating lanes",
+      "heroTitle": "Each lane needs a current blocker, next decision and proof test.",
+      "heroBody": "Control Lanes show the operating machinery behind the milestone: which project lane is carrying pressure, who must move, what is blocking momentum and what proof makes the lane safer.",
+      "meterLabel": "Coverage",
+      "meterValue": "Mapped",
+      "meterFill": "76%"
+    },
+    "evidence": {
+      "pageContext": "Evidence control",
+      "pageTitle": "Proof Ledger",
+      "heroKicker": "Proof ledger",
+      "heroTitle": "Nothing leaves the cockpit without proof.",
+      "heroBody": "The Proof Ledger shows the document, confirmation, meeting invite, authority position or written answer required before a live item can be treated as controlled.",
+      "meterLabel": "Open evidence",
+      "meterValue": "14 due",
+      "meterFill": "88%"
+    },
+    "meetings": {
+      "pageContext": "Source layer",
+      "pageTitle": "Meeting Intelligence",
+      "heroKicker": "Source layer",
+      "heroTitle": "Meetings matter because of what they reveal.",
+      "heroBody": "This view shows which source layer updated the cockpit, what changed, what closed, and what still needs pressure before the next cycle.",
+      "meterLabel": "Cycle quality",
+      "meterValue": "Better",
+      "meterFill": "70%"
+    }
+  },
+  "counts": {
+    "closed_cycle": 4
+  }
+}
