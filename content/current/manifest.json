@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "release_tag": "v1-2026-06-22-sally-benchmark-command-refresh",
-  "release_status": "local_draft_for_lei_review",
+  "release_status": "live_published",
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "source_date": "2026-06-22",
