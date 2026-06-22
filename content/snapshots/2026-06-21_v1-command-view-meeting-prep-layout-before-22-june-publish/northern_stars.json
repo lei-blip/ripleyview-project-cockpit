@@ -1,0 +1,296 @@
+{
+  "schema_version": "1.0.0",
+  "section": "northern_stars",
+  "update_type": "prototype_converted_baseline",
+  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+  "source_date": "2026-06-18",
+  "visibility": "project_team",
+  "primer": {
+    "kicker": "RipleyView vocabulary",
+    "title": "Project Northern Star",
+    "body": "A Northern Star is the strategic milestone layer above the task list. Tasks can all move in a week and still not move the project; the Northern Star keeps the team focused on the winning milestones that change revenue, cost, cashflow, risk and development optionality.",
+    "philosophy_tags": [
+      "Strategic risk",
+      "Strategic opportunity",
+      "Revenue needle",
+      "Cost reduction",
+      "Cashflow optimisation"
+    ],
+    "side_title": "Tasks move the week.",
+    "side_body": "Northern Stars move the project.",
+    "lane_tags": [
+      "Revenue",
+      "Construction",
+      "Capital",
+      "Structure"
+    ]
+  },
+  "detail_heading": {
+    "kicker": "Unlock map",
+    "title": "What Must Become True",
+    "body": "Each star expands into the strategic context, live pressure and sub-milestones that must become true before the project can claim the unlock. This is not the task register; it is the developer lens that tells the register what matters."
+  },
+  "read_layer": {
+    "how_to_read": {
+      "kicker": "How to read this layer",
+      "title": "The cockpit reports motion. The North Star explains consequence.",
+      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, the balance-land finance runway or the equity restructure. A week can be busy without moving a star. This layer keeps strategic risk, strategic opportunity and the revenue needle visible."
+    },
+    "current_hierarchy": {
+      "kicker": "Current hierarchy",
+      "title": "Revenue first, construction next, capital runway and capital structure always visible.",
+      "items": [
+        {
+          "title": "Near-term unlock",
+          "body": "Stage 3 settlement net of Stage 3B."
+        },
+        {
+          "title": "Next delivery front",
+          "body": "Stages 4-8 construction readiness, with Fisher Road inside that pathway."
+        },
+        {
+          "title": "Capital runway",
+          "body": "Balance-land refinance documents, CPs and cash buffer for pre-construction costs."
+        },
+        {
+          "title": "Capital structure",
+          "body": "Equity restructure to stop fixed-income liquidity bleed before stage settlements."
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "label": "Revenue North Star",
+      "title": "Stage 3 settlement net of Stage 3B",
+      "status": "Exposed",
+      "statusTone": "critical",
+      "unlock": "Near-term title, settlement and cashflow unlock.",
+      "why": "Turns completed Stage 3 works into title, settlement and cashflow while the acoustic-affected lots stay carved out.",
+      "blocker": "Dean / UES schedule, accepted bond pathway and residual plan-sealing evidence.",
+      "proof": "Updated UCWB schedule, Council / Arcadis bond acceptance, lodgement-ready plan-sealing pack.",
+      "miniMilestone": "Make Stage 3 plan sealing bankable.",
+      "context": "Stage 3 works are understood to be complete, but the acoustic-affected lots have been carved out as Stage 3B. The practical objective is to seal and title Stage 3 net of Stage 3B, then convert that release into settlement and cashflow.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Stage 3B carve-out framed",
+          "detail": "Acoustic-affected lots sit outside the immediate Stage 3 title release."
+        },
+        {
+          "status": "chasing",
+          "title": "Incomplete-works bond schedule",
+          "detail": "Dean / UES schedule must become the usable bonding baseline."
+        },
+        {
+          "status": "chasing",
+          "title": "Bond pathway acceptance",
+          "detail": "Arcadis / Council acceptance and approval level need evidence, not assumption."
+        },
+        {
+          "status": "next",
+          "title": "Bond payment or accepted security",
+          "detail": "Once amount and pathway are accepted, the team needs the bond arranged in the accepted form."
+        },
+        {
+          "status": "chasing",
+          "title": "Plan-sealing evidence pack",
+          "detail": "MNG / Jarad survey readiness, undertaking, residual documents, forms and fees need to be lodgement-ready."
+        },
+        {
+          "status": "watch",
+          "title": "UU / Golding timing",
+          "detail": "Network access / connection certificate timing must not quietly block plan sealing."
+        },
+        {
+          "status": "next",
+          "title": "Council seal, title, settlement",
+          "detail": "After plan sealing, the focus shifts to lodgement, title registration and settlement readiness."
+        }
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "revenue_north_star"
+    },
+    {
+      "label": "Construction North Star",
+      "title": "Stages 4-8 construction readiness",
+      "status": "Moving",
+      "statusTone": "high",
+      "unlock": "The western-end delivery front and early works pathway.",
+      "why": "Moves the western end as one smarter delivery front: less double handling, better mobilisation and a cleaner funding story.",
+      "blocker": "Stage 5A / 5B civil base issue, service coordination, Fisher Road / Mod condition clarity and funding alignment for early works.",
+      "proof": "Issued civil base, design register, consultant issue log, Fisher Road dependency map and fundable early-works scope.",
+      "miniMilestone": "Test the site-wide early works path.",
+      "context": "The construction-readiness logic is not simply 'start Stage 4'. Stage 4-8 approval and service coordination may take months, so Sally should ask what can move under existing approvals while the full civil and Fisher Road OPW pathway matures.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Stage 4 civil pre-con approval",
+          "detail": "Stage 4 civil pre-construction approval is understood to be in place."
+        },
+        {
+          "status": "banked",
+          "title": "Cunningham Highway drainage pre-con",
+          "detail": "Concrete drainage pre-con received, based on Lei's 19 Jun update."
+        },
+        {
+          "status": "verify",
+          "title": "Road-strand pre-con received",
+          "detail": "Lei noted a road-strand pre-con item as received; exact label should be verified before external use."
+        },
+        {
+          "status": "watch",
+          "title": "Compliance conditions before design",
+          "detail": "Not every item needs compliance-condition approval, but required conditions must be closed before relying on downstream design."
+        },
+        {
+          "status": "chasing",
+          "title": "Stage 5A / 5B civil base",
+          "detail": "Civil design must advance far enough to trigger service consultant coordination."
+        },
+        {
+          "status": "next",
+          "title": "Services coordination",
+          "detail": "Ampflo, Opticomm / NBN, Tract and AGIG need the relevant civil base before their designs can move safely."
+        },
+        {
+          "status": "chasing",
+          "title": "Fisher Road / Mod condition clarity",
+          "detail": "This sits inside the Stage 4-8 readiness pathway, not as a disconnected side issue."
+        },
+        {
+          "status": "next",
+          "title": "Site-wide bulk earthworks start pack",
+          "detail": "Explore whether existing bulk-earthworks approval can support an early site-wide bulk earthworks and main drainage package while Stage 4-8 and Fisher Road OPW approvals mature."
+        },
+        {
+          "status": "watch",
+          "title": "Funding / equity alignment for early works",
+          "detail": "Early works only become real if the capital structure can fund them before the full Stages 4-8 construction facility is ready."
+        }
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "construction_north_star"
+    },
+    {
+      "label": "Capital North Star",
+      "title": "Balance-land refinance positioning",
+      "status": "Docs",
+      "statusTone": "open",
+      "unlock": "Cash runway before full construction funding.",
+      "why": "Creates the cash buffer needed to carry the project through design, approvals and holding costs before Stages 4-8 construction funding.",
+      "blocker": "Legal documents, signing and CP close-out with the legal firm and Jimmy's follow-up.",
+      "proof": "Executed refinance documents, CP register close-out and confirmed available capital-buffer position.",
+      "miniMilestone": "Turn the Labasa Capital strategy into signed documents.",
+      "context": "The balance-land refinance is now more than a vague funding theme. Its purpose is to provide cashflow for the period before Stages 4-8 construction funding can be drawn: facility servicing, professional fees, approvals, offsets and project carry costs.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Refinance strategy settled",
+          "detail": "Labasa Capital strategy is understood to be materially finalised."
+        },
+        {
+          "status": "chasing",
+          "title": "Final legal documents",
+          "detail": "Waiting for Thomas & Giel / legal firm documents; spelling and firm name to verify before external use."
+        },
+        {
+          "status": "chasing",
+          "title": "CP close-out",
+          "detail": "Jimmy needs to actively follow up signatures and condition precedent satisfaction."
+        },
+        {
+          "status": "watch",
+          "title": "Facility servicing buffer",
+          "detail": "Refinance should carry ongoing balance-land facility servicing before construction funding."
+        },
+        {
+          "status": "watch",
+          "title": "Professional and authority costs",
+          "detail": "Design fees, local-government fees, authority fees and project-management costs need cashflow cover."
+        },
+        {
+          "status": "watch",
+          "title": "Offset and cutting-related costs",
+          "detail": "Vegetation offsets and earthworks / cutting-related costs sit inside the pre-construction cash need."
+        }
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "capital_north_star"
+    },
+    {
+      "label": "Structure North Star",
+      "title": "Equity restructure to stop liquidity bleed",
+      "status": "Negotiating",
+      "statusTone": "high",
+      "unlock": "Capital structure that waits for stage liquidity.",
+      "why": "Realigns capital cashflow with the development pace so the project is not forced to unlock liquidity before stage settlements can support it.",
+      "blocker": "Newport Capital structure options and treatment of the existing Class D fixed-income exposure.",
+      "proof": "Agreed replacement, partial replacement or hybrid restructure that removes pre-liquidity cash bleed.",
+      "miniMilestone": "Test the restructure pathway with Newport Capital.",
+      "context": "The current Class D fixed-income layer is understood to carry a 16.5% annual fixed-interest component with half-yearly interest. The project may be highly profitable on paper, but a fixed-income cash drain can force liquidity faster than Council timing and development sequencing allow.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Problem diagnosed",
+          "detail": "Fixed-income cashflow is misaligned with a slower authority-led development pace."
+        },
+        {
+          "status": "banked",
+          "title": "Market upside recognised",
+          "detail": "Revenue and balance-sheet strength have improved, but liquidity timing still matters."
+        },
+        {
+          "status": "chasing",
+          "title": "Newport Capital discussion",
+          "detail": "Meeting / discussion expected on 19 Jun to test restructure pathways."
+        },
+        {
+          "status": "next",
+          "title": "Choose restructure model",
+          "detail": "Full replacement, partial replacement or hybrid structure remains under discussion."
+        },
+        {
+          "status": "next",
+          "title": "Remove annual cash bleed",
+          "detail": "Target outcome is no excessive fixed-income bleed before stage liquidity is unlocked."
+        },
+        {
+          "status": "watch",
+          "title": "Stage 8 near break-even marker",
+          "detail": "Completion through Stage 8 is a key milestone because the project approaches a near break-even point."
+        }
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "structure_north_star"
+    }
+  ]
+}

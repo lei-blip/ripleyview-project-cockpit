@@ -1,0 +1,188 @@
+{
+  "schema_version": "1.0.0",
+  "section": "control_lanes",
+  "update_type": "prototype_converted_baseline",
+  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+  "source_date": "2026-06-18",
+  "visibility": "project_team",
+  "heading": {
+    "kicker": "Control philosophy",
+    "title": "Control Lanes show how pressure moves through the machine.",
+    "intro": "A development project is not one task list. It is a set of connected lanes: plan sealing, contractor control, securities, environmental, access, authority alignment and design dependencies. This view shows which lane is carrying pressure, who must move, what is blocking momentum and what proof makes the lane safer."
+  },
+  "summary": [
+    {
+      "label": "Live lanes",
+      "value_template": "{count} operating lanes currently carrying pressure."
+    },
+    {
+      "label": "Most exposed",
+      "value_source": "most_exposed_lane"
+    },
+    {
+      "label": "Control test",
+      "value": "Each lane must name its blocker, owner focus and next proof."
+    }
+  ],
+  "items": [
+    {
+      "id": "plan_sealing",
+      "lane": "Plan sealing",
+      "status": "Critical",
+      "current_blocker": "Dean / UES issuing update",
+      "next_proof": "Updated schedule suitable for bonding lodgement.",
+      "owner_focus": "Zoltan / Dean",
+      "related_tasks": [
+        "INT-003"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "contractor_control",
+      "lane": "Contractor control",
+      "status": "Critical",
+      "current_blocker": "Golding response",
+      "next_proof": "Written timing input and Dean confirmation NAP can be submitted.",
+      "owner_focus": "Zoltan / Golding / Dean, John / Lei",
+      "related_tasks": [
+        "INT-013",
+        "INT-006"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "acoustic_wall",
+      "lane": "Acoustic wall",
+      "status": "Critical",
+      "current_blocker": "Craig non-response",
+      "next_proof": "Craig response, meeting invite or escalation pathway.",
+      "owner_focus": "Zoltan",
+      "related_tasks": [
+        "INT-008"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "securities",
+      "lane": "Securities",
+      "status": "Critical",
+      "current_blocker": "Scanned copies not all available",
+      "next_proof": "Six scans and tracker entries.",
+      "owner_focus": "Paul / Zoltan, Paul / Lei",
+      "related_tasks": [
+        "INT-012",
+        "INT-014"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "environmental",
+      "lane": "Environmental",
+      "status": "Critical",
+      "current_blocker": "Differing interpretation of Condition G",
+      "next_proof": "Written interpretation, scope and trigger note.",
+      "owner_focus": "Zoltan / Andrew, 28 South / Zoltan",
+      "related_tasks": [
+        "NEW-001",
+        "INT-009"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "design_dependencies",
+      "lane": "Design dependencies",
+      "status": "High",
+      "current_blocker": "Hugh / Ryan quote timing",
+      "next_proof": "Quote copies and meeting invite.",
+      "owner_focus": "John, John / Sean / Ampflo, Ryan / Zoltan or John, Sean / Jason / John, John / Sandra",
+      "related_tasks": [
+        "INT-007",
+        "SCG-004",
+        "NEW-002",
+        "SCG-006",
+        "INT-010"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "access",
+      "lane": "Access",
+      "status": "High",
+      "current_blocker": "Brett / missing owner emails",
+      "next_proof": "Two emails, issued signing request and executed MOU status.",
+      "owner_focus": "Paul",
+      "related_tasks": [
+        "INT-005"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "authority_alignment",
+      "lane": "Authority alignment",
+      "status": "High",
+      "current_blocker": "ICC release of draft conditions",
+      "next_proof": "Draft conditions circulated with marked-up Fisher Road implications.",
+      "owner_focus": "Paul / Sean / Ryan",
+      "related_tasks": [
+        "SCG-001"
+      ],
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    }
+  ]
+}

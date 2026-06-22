@@ -1,89 +1,74 @@
-# Release Notes - v1-command-view-meeting-prep-layout
+# Release Notes - v1-2026-06-22-sally-benchmark-command-refresh
 
-Status: local_draft_not_deployed.
+Status: local draft for Lei review  
+Prepared by: Scott  
+Source intelligence: Sally Sharp  
+Sally benchmark date: 22 June 2026  
+Prior cockpit benchmark: 18 June 2026 internal PCG retained Sally project read
 
-This version improves the default Command View information hierarchy. It brings
-the current command read, top pressure queue, Northern Star signal and meeting
-prep signals into one control-board surface.
+## What Changed
 
-It is not a weekly snapshot update and it is not a fresh Sally project
-intelligence refresh.
+- Updated the cockpit information benchmark from 18 June to Sally's 22 June knowledge sync.
+- Removed Stage 3 NAP preparation and bank-guarantee scans from open pressure / open proof.
+- Elevated protected plants / clearing pathway to the top pressure item and construction Northern Star critical watch.
+- Rewrote Golding tender close-out as an internal control brief, not merely receipt of SCG review.
+- Reframed Fischer Road as missed commitment / escalation required, not passive pending response.
+- Reframed HV / Ampflo as written PMT location, sellable-area impact, capacity and committed-date proof.
+- Split koala fencing from protected plants so environmental items do not blur into one generic risk.
+- Separated bank guarantee scans from Labassa / Westpac / ICC bank guarantee swap.
+- Added roll-up logic from proof/task to pressure, control lane and Northern Star.
 
-## Source Basis
+## Closed Or Softened
 
-- Sally source remains the 18 Jun internal PCG retained project read and 17 Jun
-  SCG PCG email-note-based review.
-- No fresh Sally project intelligence refresh was performed for this release.
+- Stage 3 NAP preparation: logged / paid / under assessment.
+- Bank guarantee scans: simple scans held by Zoltan.
 
-## Changes
+## Raised Or Sharpened
 
-- Reworked the Command View into a denser control-board hierarchy.
-- Added Meeting Prep Signals for the next PCG test, proof gaps and ageing
-  signals.
-- Added a restrained dashboard icon taxonomy for source metadata, pressure
-  items, Northern Star signals and command shortcuts.
-- Added contextual Command View hero imagery and a subtle planning-grid field
-  without introducing fake project imagery.
-- Refined the Command View opening into a lighter command masthead: source
-  metadata and project-context imagery now sit above the strategic read, closer
-  to the approved concept direction.
-- Simplified source timing language into a single Sally benchmark concept and
-  removed the dashboard-level published-date signal.
-- Tightened the dashboard module rhythm so Current Command Read cards no longer
-  stretch during resize and Pressure Queue / Northern Star read more like
-  dashboard highlights.
-- Corrected constrained desktop behaviour: masthead chips no longer collapse
-  into tall narrow cards, the command-read statement no longer clips, and
-  dashboard signal modules stay compact under resize.
-- Recast the dashboard Northern Star module as a premium strategic signal entry
-  point with a Ripley green treatment, compact movement cards and a link into
-  the full Northern Star page.
-- Changed the intermediate dashboard breakpoint so Current Command Read becomes
-  a proportional three-card strip instead of a narrow oversized side column.
-- Kept the update read-only: no task closing, submission workflow or publishing
-  action from the cockpit UI.
-- Preserved the approved RipleyView visual language and existing cockpit
-  operating model.
+- Protected plants / clearing pathway: high-consequence uncertainty until survey, EPBC / PDA / planning, IMP / permit, timing, cost and footprint impact are clarified.
+- Fischer Road draft conditions: promised Friday response missed.
+- Golding tender: moving but not closed until internal meeting, consolidated insights, agreed control points and pre-Golding brief exist.
+- HV / Ampflo: meeting occurred, but written output and due date are missing.
+- MOU owner details: simple task overdue.
 
-## Release Control
+## Roll-Up Impact
 
-- Previous current package archived at
-  `content/snapshots/2026-06-21_v1-prototype-converted-baseline/`.
-- Lei approval required before GitHub commit, Vercel Preview or live
-  publication.
-- No live deployment has occurred.
+- `INT-009` rolls up to Environmental / clearing lane and Stages 4-8 construction readiness.
+- `SCG-001` rolls up to Authority alignment and Stages 4-8 construction readiness.
+- `INT-006` rolls up to Contractor control and Stage 3 settlement net of Stage 3B.
+- `SCG-004` rolls up to Electrical / HV and Stages 4-8 construction readiness.
+- `INT-008` rolls up to Acoustic wall and Stage 3 settlement net of Stage 3B.
+- `INT-014` rolls up to Securities / finance and balance-land refinance positioning.
 
----
+## Visibility Treatment
 
-# Release Notes - v1-prototype-converted-baseline
+- Dashboard wording is project-team safe.
+- Raw observations about Paul, John, Ryan and follow-up discipline remain sensitive and are treated through neutral owner-discipline language.
+- Team-read entries keep visibility metadata so future role-based views can separate Lei-only from team-facing content.
 
-Status: prototype_converted_baseline_ready_for_preview.
+## Sally Final Accuracy Review
 
-This version converts the approved RipleyView cockpit prototype into a modular,
-content-based cockpit structure and prepares it for controlled GitHub and Vercel
-Preview publishing.
+Sally reviewed the finished local content against the 22 June sync pack and challenge log.
 
-It is not a weekly snapshot update and it is not a fresh Sally project
-intelligence refresh.
+Outcome:
 
-## Source Basis
+- No closed 22 June proof items remain open in the pressure queue.
+- Protected plants is correctly elevated and separated from koala fencing.
+- The Northern Star layer reflects both softened Stage 3 NAP pressure and increased Stages 4-8 environmental / HV uncertainty.
+- Proof ledger, pressure queue, control lanes and Northern Star roll-up are internally consistent.
+- Remaining uncertainties are flagged for verification rather than presented as confirmed closure.
 
-- Approved prototype content based on the 18 Jun internal PCG retained Sally
-  review and 17 Jun SCG PCG email-note-based review.
-- No fresh Sally project intelligence refresh was performed for this release.
+## Still To Verify
 
-## Scott / Sally Challenge Outcome
+- Whether the Golding tender meeting is locked and whether the pre-Golding brief has been prepared.
+- Outcome of the 23 June Labassa / Westpac / ICC bank guarantee discussion.
+- Whether Andrew / 28 South has provided a clearer protected plants pathway after the 22 June escalation.
+- Whether Ampflo has committed a written response date and technical output.
+- Whether Ryan / LandPartners-MNG has provided the promised update.
 
-This release does not include a fresh Sally project intelligence refresh. The
-Scott/Sally challenge loop will apply to future weekly, post-meeting and ad hoc
-cockpit updates.
+## Archive
 
-A structural Scott/Sally operating-model review has been captured separately in
-the cockpit product context and publishing workflow. This baseline focuses on
-shell cleanup, content separation, asset safety and release-control readiness.
+The previous `content/current` package was archived before this overwrite to:
 
-## Release Control
+`content/snapshots/2026-06-22_v1-command-view-meeting-prep-layout-before-22-june-sally-sync/`
 
-- Lei approval required before GitHub commit, Vercel Preview or live
-  publication.
-- No live deployment has occurred.

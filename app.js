@@ -1,4 +1,4 @@
-const contentBasePath = "../content/current";
+const contentBasePath = "./content/current";
 
 let cockpitContent = {};
 let coverContent = {};

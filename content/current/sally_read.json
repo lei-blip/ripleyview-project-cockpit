@@ -1,37 +1,39 @@
 {
   "schema_version": "1.0.0",
   "section": "sally_read",
-  "update_type": "prototype_converted_baseline",
-  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
-  "source_date": "2026-06-18",
+  "update_type": "ad_hoc_command",
+  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+  "source_date": "2026-06-22",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
   "visibility": "project_team",
   "diagnosis": {
     "kicker": "Virtual Sally's current read",
-    "title": "The tracker has landed. Now it has to bite.",
-    "body": "Virtual Sally is the cockpit's compounding project memory: an extension of Lei's judgement trained through meetings, emails, task patterns, people performance, strengths, weaknesses and project nuance. Her current read is encouraging but sharp: the tracker landed, the team used it, and the next lift is to turn Dean, Golding, Craig, bank guarantees and koala fencing into receipts, dates or escalation paths."
+    "title": "The cockpit has to close old proof and elevate new consequence.",
+    "body": "Virtual Sally's 22 Jun benchmark is sharper than the 18 Jun PCG baseline. Stage 3 NAP preparation and bank-guarantee scans are no longer open pressure. Protected plants is now the highest-consequence uncertainty because it may affect clearing pathway, timing, cost, development footprint and Stages 4-8 readiness. Several other items need dated escalation or written proof, not another passive chase."
   },
   "warning": {
     "kicker": "Live pressure point",
-    "title": "Zoltan must be supported, not overloaded.",
-    "body": "He sees the red list, but Dean, Golding, Craig, Andrew, ACS and lot calculations cannot all remain personal chasing. The fix is a daily close-out rhythm with evidence, blocker and escalation status.",
+    "title": "Owner discipline must become visible as proof, date or escalation.",
+    "body": "The team is moving, but Sally's current read is that several follow-ups are still too dependent on verbal chasing. Fischer Road, Ampflo, Craig, MOU owner details and Ryan-related survey updates need clearer owner/date/blocker/escalation discipline.",
     "sensitive": true,
     "visibility": "project_team"
   },
   "briefing_strip": [
     {
-      "label": "What changed",
-      "title": "Tracker became the meeting baseline.",
-      "body": "This is the morale win: the team can see progress and stop relying on Lei's memory."
+      "label": "What closed",
+      "title": "NAP preparation and BG scans left open pressure.",
+      "body": "Ding / Dean logged the NAP material and Lei paid the money. Zoltan has the simple bank guarantee scans."
     },
     {
-      "label": "This week's test",
-      "title": "No red item returns as still chasing.",
-      "body": "Each one needs a receipt: document, response, meeting date, or escalation path."
+      "label": "What rose",
+      "title": "Protected plants became the top consequence risk.",
+      "body": "The issue is no longer just survey completion. The project needs the lawful clearing pathway, permit / IMP implications and footprint impact."
     },
     {
       "label": "Sally's stance",
-      "title": "Preserve judgement. Tighten the proof.",
-      "body": "The team is not short of effort. Sally's job is to keep the nuance visible and force close-out evidence."
+      "title": "Do not call a chase a result.",
+      "body": "If a promised response missed its date, the next cockpit state needs proof, a revised date, or escalation logic."
     }
   ]
 }

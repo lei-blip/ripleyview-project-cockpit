@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "archive_type": "cockpit_current_snapshot",
+  "archived_at": "2026-06-22T12:51:42.126Z",
+  "archive_reason": "Before publishing 22 Jun Sally benchmark cockpit update",
+  "snapshot_name": "2026-06-21_v1-command-view-meeting-prep-layout-before-22-june-publish",
+  "source_directory": "content/current",
+  "archived_release_tag": "v1-command-view-meeting-prep-layout",
+  "archived_release_status": "local_draft_not_deployed",
+  "archived_source_date": "2026-06-18",
+  "archived_last_updated": "2026-06-21",
+  "archived_update_type": "ad_hoc_command"
+}

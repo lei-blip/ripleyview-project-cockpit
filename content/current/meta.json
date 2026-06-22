@@ -3,87 +3,90 @@
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "mantra": "If people could see what I see, the project would move differently.",
-  "release_tag": "v1-command-view-meeting-prep-layout",
-  "release_status": "local_draft_not_deployed",
+  "release_tag": "v1-2026-06-22-sally-benchmark-command-refresh",
+  "release_status": "local_draft_for_lei_review",
   "source_layer": {
-    "label": "Internal PCG",
-    "date": "18 Jun 2026",
-    "note": "Sally retained project read"
+    "label": "Sally knowledge benchmark",
+    "date": "22 Jun 2026",
+    "note": "Lei between-meeting update, protected plants / koala email verification, and Sally-Scott sync"
   },
-  "current_dashboard_date": "18 Jun 2026",
+  "current_dashboard_date": "22 Jun 2026",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
+  "draft_prepared_date": "2026-06-22",
   "view_config": {
     "dashboard": {
       "pageContext": "Ripley View project control",
       "pageTitle": "Project Command View",
       "heroKicker": "Sally Sharp",
-      "heroTitle": "The rhythm is improving. The risk is still in the proof.",
-      "heroBody": "The latest PCG showed the team moving from memory to control. The next lift is evidence: dates, documents, written positions and escalation paths that let red items safely leave the cockpit.",
+      "heroTitle": "Old red items closed. New risk moved up.",
+      "heroBody": "Information benchmarked against Sally's project knowledge on 22 Jun 2026. The cockpit now separates closed proof from live pressure: Stage 3 NAP preparation and bank-guarantee scans have softened, while protected plants and missed response discipline now require sharper control.",
       "meterLabel": "Control confidence",
-      "meterValue": "Improving",
-      "meterFill": "68%"
+      "meterValue": "Sharper",
+      "meterFill": "71%"
     },
     "northstar": {
       "pageContext": "Strategic milestone layer",
       "pageTitle": "Strategic Milestone Layer",
       "heroKicker": "RipleyView vocabulary",
-      "heroTitle": "Tasks move the week. Northern Stars move the project.",
-      "heroBody": "The Project Northern Star is Lei's proprietary milestone lens: the immediate strategic unlocks that move revenue, reduce risk, protect cashflow, expose opportunity and keep the team pointed beyond the task list.",
+      "heroTitle": "Proof at the bottom must move confidence at the top.",
+      "heroBody": "The Project Northern Star now reads through the proof layer: closed items soften blockers, new environmental uncertainty reduces construction-readiness confidence, and missing written responses stay visible until they are controlled.",
       "meterLabel": "Strategic clarity",
-      "meterValue": "Four stars",
-      "meterFill": "72%"
+      "meterValue": "Rebalanced",
+      "meterFill": "74%"
     },
     "sally": {
       "pageContext": "Compounding project intelligence",
       "pageTitle": "Sally's Project Read",
       "heroKicker": "Virtual Sally live read",
-      "heroTitle": "The team has momentum. Do not let red items come back as stories.",
-      "heroBody": "Virtual Sally is the project memory layer trained through Lei's lens: meetings, emails, people, performance patterns, weaknesses, strengths and nuance retained so judgement can compound instead of disappearing between cycles.",
+      "heroTitle": "The project moved. The proof standard moved higher.",
+      "heroBody": "Virtual Sally has updated the cockpit from Lei's 22 Jun between-meeting intelligence: close what is closed, elevate what has become consequential, and do not let passive chasing masquerade as control.",
       "meterLabel": "Live control test",
-      "meterValue": "This week",
-      "meterFill": "82%"
+      "meterValue": "22 Jun",
+      "meterFill": "84%"
     },
     "actions": {
       "pageContext": "Red item control",
       "pageTitle": "Pressure Queue",
       "heroKicker": "Pressure queue",
-      "heroTitle": "Seven items should not return as ordinary follow-up.",
-      "heroBody": "This is the queue where waiting becomes expensive. Each item needs a document, written answer, meeting date, decision or escalation path before it can stop consuming leadership attention.",
+      "heroTitle": "Waiting is now most expensive where proof can change strategy.",
+      "heroBody": "The top queue has been refreshed against Sally's 22 Jun benchmark. Protected plants, Fischer Road and Golding tender control now sit above older items that have softened or closed.",
       "meterLabel": "Critical load",
-      "meterValue": "7 red",
-      "meterFill": "74%"
+      "meterValue": "3 red",
+      "meterFill": "58%"
     },
     "workstreams": {
       "pageContext": "Lane control",
       "pageTitle": "Control Lanes",
       "heroKicker": "Operating lanes",
-      "heroTitle": "Each lane needs a current blocker, next decision and proof test.",
-      "heroBody": "Control Lanes show the operating machinery behind the milestone: which project lane is carrying pressure, who must move, what is blocking momentum and what proof makes the lane safer.",
+      "heroTitle": "Environmental, authority and contractor lanes now carry the sharpest pressure.",
+      "heroBody": "Control Lanes show where granular proof rolls up into pressure, lane confidence and Northern Star movement. The environmental lane now separates protected plants from koala fencing.",
       "meterLabel": "Coverage",
       "meterValue": "Mapped",
-      "meterFill": "76%"
+      "meterFill": "79%"
     },
     "evidence": {
       "pageContext": "Evidence control",
       "pageTitle": "Proof Ledger",
       "heroKicker": "Proof ledger",
-      "heroTitle": "Nothing leaves the cockpit without proof.",
-      "heroBody": "The Proof Ledger shows the document, confirmation, meeting invite, authority position or written answer required before a live item can be treated as controlled.",
+      "heroTitle": "Closed proof leaves. Changed proof rewrites the queue.",
+      "heroBody": "Stage 3 NAP preparation and bank-guarantee scans no longer stay open as pressure. The live ledger now names the receipts that still control settlement, clearing, design readiness, authority alignment and finance pathway.",
       "meterLabel": "Open evidence",
-      "meterValue": "14 due",
-      "meterFill": "88%"
+      "meterValue": "9 due",
+      "meterFill": "76%"
     },
     "meetings": {
       "pageContext": "Source layer",
       "pageTitle": "Meeting Intelligence",
       "heroKicker": "Source layer",
-      "heroTitle": "Meetings matter because of what they reveal.",
-      "heroBody": "This view shows which source layer updated the cockpit, what changed, what closed, and what still needs pressure before the next cycle.",
+      "heroTitle": "This refresh came from Sally's 22 Jun benchmark, not a new PCG.",
+      "heroBody": "The PCG source remains important, but the cockpit's current truth date moved because Sally accepted a between-meeting knowledge update from Lei and verified relevant environmental emails.",
       "meterLabel": "Cycle quality",
-      "meterValue": "Better",
-      "meterFill": "70%"
+      "meterValue": "Synced",
+      "meterFill": "74%"
     }
   },
   "counts": {
-    "closed_cycle": 4
+    "closed_cycle": 6
   }
 }

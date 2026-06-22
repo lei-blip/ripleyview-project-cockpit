@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1-command-view-meeting-prep-layout",
+  "release_status": "local_draft_not_deployed",
+  "project": "Ripley View",
+  "product": "RipleyView Project Cockpit",
+  "source_date": "2026-06-18",
+  "last_updated": "2026-06-21",
+  "update_type": "ad_hoc_command",
+  "content_files": {
+    "cover": "./cover.json",
+    "meta": "./meta.json",
+    "command_view": "./command_view.json",
+    "northern_stars": "./northern_stars.json",
+    "sally_read": "./sally_read.json",
+    "pressure_queue": "./pressure_queue.json",
+    "control_lanes": "./control_lanes.json",
+    "proof_ledger": "./proof_ledger.json",
+    "meeting_intelligence": "./meeting_intelligence.json",
+    "team_read": "./team_read.json"
+  }
+}
