@@ -36,7 +36,39 @@
     "kicker": "Executive pressure points",
     "title": "What needs pressure before the next cycle",
     "body": "The top red items are not here because they are noisy. They are here because unresolved proof or silence can slow settlement, construction readiness, securities control or environmental certainty.",
-    "limit": 3
+    "limit": 5
+  },
+  "meeting_prep_signals": {
+    "kicker": "Meeting prep signals",
+    "title": "Use the cockpit before the room uses time.",
+    "questions": {
+      "label": "Questions for next PCG",
+      "items": [
+        "What evidence now exists?",
+        "Who owns the next action?",
+        "What date is committed?",
+        "What slips if this is not closed?"
+      ]
+    },
+    "proof_gaps": {
+      "label": "Proof gaps to test",
+      "items": [
+        "Golding timing input",
+        "Craig response / invite",
+        "Bank guarantee scans",
+        "Council bond pathway",
+        "HV master plan"
+      ]
+    },
+    "ageing": {
+      "label": "Items ageing across cycles",
+      "items": [
+        "Over 3 cycles: 3 items",
+        "Over 2 cycles: 5 items",
+        "Over 1 cycle: 4 items",
+        "Total: 12 items"
+      ]
+    }
   },
   "team_focus": {
     "kicker": "Team focus",

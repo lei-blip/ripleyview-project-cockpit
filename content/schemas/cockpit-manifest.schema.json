@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0.0",
   "description": "RipleyView cockpit manifest schema reference.",
+  "snapshot_rule": "Before content/current is overwritten, copy the existing current package into content/snapshots/<date>_<release_tag>/ and retain it as historical state.",
   "required_fields": [
     "schema_version",
     "release_tag",

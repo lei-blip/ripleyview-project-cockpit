@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "section": "cover",
+  "update_type": "prototype_converted_baseline",
+  "source": "Lei approved cover copy, 20 Jun 2026",
+  "source_date": "2026-06-20",
+  "visibility": "project_team",
+  "kicker": "A note before the cockpit,",
+  "title": "If people could see what I see, the project would move differently.",
+  "body": [
+    "Most development projects do not suffer from lack of effort.",
+    "They suffer from fragmentation.",
+    "The team is deep in the heat: consultants, authority responses, civil sequencing, funding conditions, promises, proof and follow-ups. Capital partners sit further back, focused on time, return, risk and the next major milestone.",
+    "Both views matter. But unless they meet inside one clear project picture, confusion compounds into delay, duplicated effort, lost accountability and value leakage.",
+    "The RipleyView Project Cockpit is my first live-project deployment of principal-led project intelligence.",
+    "It sits above the trackers, registers, emails, spreadsheets and project-control documents.",
+    "Those tools hold information.",
+    "This cockpit holds the hierarchy."
+  ],
+  "hierarchy": [
+    "What matters now.",
+    "Why it matters.",
+    "Where the blockage sits.",
+    "Who is carrying it.",
+    "Which action deserves pressure first.",
+    "What the week has revealed.",
+    "What the project is starting to tell us."
+  ],
+  "body_after_hierarchy": [
+    "AI and large language models now make it possible for a project to accumulate memory across its full life: meetings, emails, actions, decisions, risks, commitments, performance patterns and nuance that would otherwise disappear between systems, people and time.",
+    "At the centre of this cockpit is Virtual Sally, my proprietary executive-level project assistant.",
+    "She is not here to replace judgement.",
+    "She is here to preserve it, organise it and make it compound.",
+    "The purpose is better project command: less dependency on one person's head, less drift between teams, more precise pressure on what matters, and a clearer bridge between operational depth and capital confidence.",
+    "A development project should not become less intelligent as it becomes more complex.",
+    "It should become more intelligent because of what it has lived through.",
+    "This cockpit keeps that intelligence visible."
+  ],
+  "signoff": {
+    "name": "Lei",
+    "label": "Ripley View"
+  },
+  "login_heading": "Team Login",
+  "button_label": "Enter Cockpit",
+  "sensitive": false,
+  "last_updated": "2026-06-21",
+  "fact_or_interpretation": "strategic_judgement"
+}

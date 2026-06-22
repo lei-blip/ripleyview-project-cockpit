@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "archive_type": "cockpit_current_snapshot",
+  "archived_at": "2026-06-21T01:15:25.970Z",
+  "archive_reason": "Initial baseline archive before future current overwrites",
+  "snapshot_name": "2026-06-21_v1-prototype-converted-baseline",
+  "source_directory": "content/current",
+  "archived_release_tag": "v1-prototype-converted-baseline",
+  "archived_release_status": "prototype_converted_baseline_ready_for_preview",
+  "archived_source_date": "2026-06-18",
+  "archived_last_updated": "2026-06-21",
+  "archived_update_type": "prototype_converted_baseline"
+}

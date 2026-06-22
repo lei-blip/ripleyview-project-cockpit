@@ -1,5 +1,64 @@
 # RipleyView Cockpit Changelog
 
+## 2026-06-21 - v1-command-view-meeting-prep-layout
+
+Status: local draft, not deployed.
+
+Changes:
+
+- Reworked the Command View into a denser control-board hierarchy based on the
+  approved role-lens / meeting-prep concept direction.
+- Added Meeting Prep Signals to the default Command View so all users see the
+  next PCG test, proof gaps and ageing signals without needing role-specific
+  logic or a backend.
+- Added a restrained visual taxonomy to the Command View: source metadata,
+  pressure rows, Northern Star signals and command shortcuts now use vendored
+  Lucide icons with a retained licence.
+- Added project-family hero imagery and a subtle planning-grid backdrop as the
+  first reusable contextual visual language for the cockpit. No fake
+  masterplan, cadastral or approval imagery was introduced.
+- Refined the Command View top composition so the metadata and contextual image
+  form a lighter masthead above the strategic command-read card.
+- Replaced confusing source / published dashboard metadata with a single Sally
+  benchmark signal and updated the universal header date label accordingly.
+- Tightened responsive dashboard rhythm: Current Command Read cards now stay
+  content-height during resize, while Pressure Queue and Northern Star use a
+  more deliberate highlight-card treatment.
+- Fixed constrained desktop breakpoints so masthead chips, command-read copy,
+  Pressure Queue rows and Northern Star signals remain readable under resize.
+- Redesigned the dashboard Northern Star module as a strategic signal / entry
+  point rather than a mini version of the full Northern Star detail page.
+- Adjusted intermediate dashboard breakpoints so Current Command Read keeps a
+  premium horizontal-card proportion instead of collapsing into a narrow side
+  column.
+- Kept the update read-only: no task closing, no submission workflow and no
+  publishing action from the cockpit UI.
+- Preserved the approved RipleyView visual language: light editorial surfaces,
+  serif-led hierarchy, deep-green accents and restrained private-project
+  cockpit cues.
+
+Source note:
+
+- Sally source layer remains the 18 Jun 2026 internal PCG retained project read
+  and the 17 Jun 2026 SCG PCG email-note-based review. This is a layout and
+  meeting-prep improvement, not a fresh Sally evidence update.
+
+## 2026-06-21 - snapshot-archive-guard
+
+Status: local operating guard added.
+
+Changes:
+
+- Added a mandatory archive rule: before `content/current/` is overwritten, the
+  previous current package must be copied into `content/snapshots/`.
+- Added `publishing/archive_current_snapshot.mjs` to create dated archive
+  folders from the current manifest and release tag.
+- Added a snapshots README explaining that old cockpit states are retained for
+  future movement, closure, ageing and historical-read features.
+- Updated the cockpit update SOP so Scott must archive and verify the previous
+  current state before promoting an approved draft.
+- Added the snapshot rule to the manifest schema reference.
+
 ## 2026-06-21 - v1-prototype-converted-baseline
 
 Status: prototype_converted_baseline_ready_for_preview, not deployed.

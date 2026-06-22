@@ -1,4 +1,4 @@
-const contentBasePath = "./content/current";
+const contentBasePath = "../content/current";
 
 let cockpitContent = {};
 let coverContent = {};
@@ -111,7 +111,12 @@ function applyShellContent() {
   document.querySelector(".cover-entry-label").textContent = coverContent.login_heading || "";
   document.querySelector("#enterCockpit").textContent = coverContent.button_label || "";
 
-  document.querySelector(".date-chip span").textContent = meta.current_dashboard_date || "";
+  const dateChip = document.querySelector(".date-chip");
+  if (dateChip) {
+    const benchmarkDate = meta.source_layer?.date || meta.current_dashboard_date || "";
+    dateChip.querySelector("span").textContent = benchmarkDate;
+    dateChip.title = `Last benchmarked against Sally knowledge: ${[meta.source_layer?.label, benchmarkDate].filter(Boolean).join(", ")}`;
+  }
   const sourceBox = document.querySelector(".source-box");
   if (sourceBox) {
     sourceBox.querySelector("strong").textContent = meta.source_layer?.label || "";
@@ -264,6 +269,167 @@ function renderMilestoneList(star) {
   `;
 }
 
+function commandReadCards(read) {
+  const labels = [
+    "What matters now",
+    "What remains exposed",
+    "What should not come back soft"
+  ];
+  const fallback = [
+    "Stage 3 sealing path, Golding / NAP timing, tender clarity, acoustic-wall response and bank guarantee scans.",
+    "Owner responses outstanding, consultant inputs incomplete and proof gaps on securities and land access.",
+    "Dates without written owner input, permits without access pathway and financial securities without scanned proof."
+  ];
+  const questions = read.operating_questions || [];
+
+  return labels.map((label, index) => `
+    <article class="command-read-card">
+      <span class="command-card-mark">${escapeHtml(index + 1)}</span>
+      <div>
+        <strong>${escapeHtml(label)}</strong>
+        <p>${escapeHtml(fallback[index])}</p>
+      </div>
+    </article>
+  `).join("");
+}
+
+function commandAssetIcon(icon) {
+  return `./assets/icons/${escapeHtml(icon)}`;
+}
+
+function commandActionIcon(action) {
+  const text = [
+    action.id,
+    action.workstream,
+    action.owner,
+    action.evidence,
+    action.evidence_required
+  ].filter(Boolean).join(" ").toLowerCase();
+
+  if (text.includes("bank") || text.includes("guarantee") || text.includes("bond")) return "landmark.svg";
+  if (text.includes("acoustic") || text.includes("wall")) return "waves.svg";
+  if (text.includes("sealing") || text.includes("plan") || text.includes("title")) return "file-check-2.svg";
+  if (text.includes("tender") || text.includes("golding") || text.includes("civil") || text.includes("construction") || text.includes("nap")) return "route.svg";
+  if (action.status === "Critical") return "triangle-alert.svg";
+  return "file-text.svg";
+}
+
+function commandOwnerChain(owner) {
+  const owners = String(owner || "")
+    .split(/\s*(?:\/|->|→)\s*/)
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+  return owners.map((ownerName, index) => `
+    <span class="owner-step">
+      <span class="owner-initial">${escapeHtml(ownerName.slice(0, 2).toUpperCase())}</span>
+      <span class="owner-name">${escapeHtml(ownerName)}</span>
+    </span>
+    ${index < owners.length - 1 ? `<span class="owner-link" aria-hidden="true"></span>` : ""}
+  `).join("");
+}
+
+function commandNorthernStarIcon(star) {
+  const text = [
+    star.title,
+    star.unlock,
+    star.miniMilestone,
+    star.blocker,
+    star.proof
+  ].filter(Boolean).join(" ").toLowerCase();
+
+  if (text.includes("equity") || text.includes("restructure")) return "shuffle.svg";
+  if (text.includes("refinance") || text.includes("valuation") || text.includes("funding") || text.includes("liquidity") || text.includes("investor")) return "landmark.svg";
+  if (text.includes("construction") || text.includes("civil") || text.includes("stage")) return "route.svg";
+  if (text.includes("settlement") || text.includes("sealing") || text.includes("bond") || text.includes("council")) return "file-check-2.svg";
+  return "star.svg";
+}
+
+function commandPressureRows(items) {
+  return items.map((action, index) => `
+    <button class="command-pressure-row ${index === 0 ? "is-lead" : ""}" data-action="${escapeHtml(action.id)}" type="button">
+      <span class="command-flow-lane">
+        <span class="command-lane command-lane-item">
+          <span class="command-row-mark" aria-hidden="true">
+            <img src="${commandAssetIcon(commandActionIcon(action))}" alt="" loading="lazy" />
+          </span>
+          <span class="command-item-copy">
+            <span class="command-lane-label">Item</span>
+            <strong>${escapeHtml(action.workstream)}</strong>
+            <small>${escapeHtml(action.id)}</small>
+          </span>
+        </span>
+        <span class="command-lane command-lane-owner">
+          <span class="command-lane-label">Owner path</span>
+          <span class="owner-chain" aria-label="${escapeHtml(`Owner chain: ${action.owner}`)}">${commandOwnerChain(action.owner)}</span>
+        </span>
+      </span>
+      <span class="command-lane command-lane-proof">
+        <span class="proof-mark" aria-hidden="true">
+          <img src="${commandAssetIcon("file-check-2.svg")}" alt="" loading="lazy" />
+        </span>
+        <span class="proof-copy">
+          <span class="command-lane-label">Proof gate</span>
+          <span>${escapeHtml(action.evidence || action.evidence_required)}</span>
+        </span>
+        <em class="status-label ${statusClass(action.status)}">${escapeHtml(action.status)}</em>
+      </span>
+    </button>
+  `).join("");
+}
+
+function commandNorthernStarCards(items) {
+  return items.slice(0, 4).map((star) => `
+    <article class="command-star-card star-${escapeHtml(star.statusTone)}">
+      <header>
+        <span class="command-star-mark" aria-hidden="true">
+          <img src="${commandAssetIcon(commandNorthernStarIcon(star))}" alt="" loading="lazy" />
+        </span>
+        <div>
+          <span>${escapeHtml(star.label?.replace(" North Star", "") || "Strategic")}</span>
+          <strong>${escapeHtml(star.title)}</strong>
+          <em>${escapeHtml(star.status)}</em>
+        </div>
+      </header>
+      <p>${escapeHtml(star.why || star.unlock)}</p>
+    </article>
+  `).join("");
+}
+
+function prepSignalCard(config, mark) {
+  return `
+    <article class="meeting-prep-card">
+      <span class="prep-card-mark">${escapeHtml(mark)}</span>
+      <div>
+        <strong>${escapeHtml(config.label)}</strong>
+        <ul>
+          ${(config.items || []).map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+        </ul>
+      </div>
+    </article>
+  `;
+}
+
+function commandMetaChips() {
+  const sourceText = [meta.source_layer?.label, meta.source_layer?.date].filter(Boolean).join(", ");
+  const chips = [
+    { icon: "calendar-days.svg", label: "Benchmark source", value: sourceText },
+    { icon: "crosshair.svg", label: "Mode", value: "Full command" },
+    { icon: "star.svg", label: "View", value: "Default" },
+    { icon: "book-open.svg", label: "Access", value: "Read-only" }
+  ];
+  return `
+    <div class="command-meta-strip" aria-label="Command View source metadata">
+      ${chips.map((chip) => `
+        <span>
+          <img src="./assets/icons/${escapeHtml(chip.icon)}" alt="" loading="lazy" />
+          <span><strong>${escapeHtml(chip.label)}</strong>${escapeHtml(chip.value)}</span>
+        </span>
+      `).join("")}
+    </div>
+  `;
+}
+
 function renderNorthernStarModule() {
   const primer = northernStarsContent.primer || {};
   return `
@@ -309,92 +475,96 @@ function renderNorthernStarModule() {
 function renderDashboard() {
   const red = actions.filter((action) => action.status === "Critical");
   const read = commandView.current_project_read || {};
-  const status = commandView.control_status || {};
   const signal = commandView.north_star_signal || {};
   const pressure = commandView.pressure_summary || {};
-  const teamFocus = commandView.team_focus || {};
-  const recursive = commandView.recursive_pattern || {};
-  const topThree = red.slice(0, pressure.limit || 3);
+  const prep = commandView.meeting_prep_signals || {};
+  const topPressure = actions
+    .filter((action) => action.status === "Critical" || action.status === "High")
+    .slice(0, pressure.limit || 5);
   return `
-    <section class="command-brief" aria-labelledby="commandReadTitle">
-      <article class="command-read">
-        <p class="context-line">${escapeHtml(read.kicker)}</p>
-        <h2 id="commandReadTitle">${escapeHtml(read.title)}</h2>
-        <p>${escapeHtml(read.body)}</p>
-        <div class="command-rules" aria-label="Command View operating questions">
-          ${(read.operating_questions || []).map((question) => `<span>${escapeHtml(question)}</span>`).join("")}
+    <section class="command-board" aria-labelledby="commandReadTitle">
+      <header class="command-masthead">
+        <div class="command-masthead-copy">
+          ${commandMetaChips()}
+        </div>
+        <figure class="command-masthead-art" aria-hidden="true">
+          <img src="./assets/strip-ripley.jpg" alt="" loading="lazy" />
+        </figure>
+      </header>
+
+      <article class="command-hero-card">
+        <div class="command-compass" aria-hidden="true"><span>RV</span></div>
+        <div class="command-hero-copy">
+          <p class="context-line">${escapeHtml(read.kicker)}</p>
+          <h2 id="commandReadTitle">${escapeHtml(read.title)}</h2>
+          <p>${escapeHtml(read.body)}</p>
         </div>
       </article>
-      <aside class="command-status" aria-label="Current control status">
-        <p class="context-line">${escapeHtml(status.kicker)}</p>
-        <h3>${escapeHtml(status.title)}</h3>
-        <div class="command-metrics">
-          <div>
-            <strong>${red.length}</strong>
-            <span>${escapeHtml(status.metric_labels?.critical)}</span>
-          </div>
-          <div>
-            <strong>${proofLedger.records?.length || evidenceDueActions().length}</strong>
-            <span>${escapeHtml(status.metric_labels?.evidence_due)}</span>
-          </div>
-          <div>
-            <strong>${northernStars.length}</strong>
-            <span>${escapeHtml(status.metric_labels?.northern_stars)}</span>
-          </div>
-        </div>
-        <p>${escapeHtml(status.body)}</p>
-      </aside>
-    </section>
 
-    <section class="north-star-signal" aria-labelledby="northStarSignalTitle">
-      <div>
-        <p class="context-line">${escapeHtml(signal.kicker)}</p>
-        <h2 id="northStarSignalTitle">${escapeHtml(signal.title)}</h2>
-        <p>${escapeHtml(signal.body)}</p>
+      <div class="command-main-grid">
+        <section class="command-read-stack" aria-label="Current command read">
+          <p class="context-line">Current command read</p>
+          ${commandReadCards(read)}
+        </section>
+
+        <section class="command-pressure-table" aria-labelledby="pressureQueueTitle">
+          <div class="command-section-head">
+            <div>
+              <p class="context-line">${escapeHtml(pressure.kicker)}</p>
+              <h2 id="pressureQueueTitle">Top Pressure Queue</h2>
+            </div>
+            <span>${escapeHtml(`${red.length} red`)}</span>
+          </div>
+          <div class="command-pressure-head" aria-hidden="true">
+            <span class="command-head-flow"><span>Item</span><span>Owner path</span></span>
+            <span>Proof gate</span>
+          </div>
+          <div class="command-pressure-body">${commandPressureRows(topPressure)}</div>
+        </section>
+
+        <aside class="command-star-panel" aria-labelledby="northStarSignalTitle">
+          <div class="command-star-hero">
+            <span class="command-star-orbit" aria-hidden="true">
+              <img src="./assets/icons/star.svg" alt="" loading="lazy" />
+            </span>
+            <div>
+              <p class="context-line">${escapeHtml(signal.kicker)}</p>
+              <h2 id="northStarSignalTitle">Northern Star Signal</h2>
+              <p>${escapeHtml(signal.body)}</p>
+            </div>
+            <button data-view-target="northstar" type="button">Know more</button>
+          </div>
+          <div class="command-star-stack">${commandNorthernStarCards(northernStars)}</div>
+        </aside>
       </div>
-      <button class="signal-action" data-view-target="northstar" type="button">${escapeHtml(signal.action_label)}</button>
-    </section>
 
-    <section class="section-block command-pressure">
-      <div class="section-heading">
-        <div>
-          <p class="context-line">${escapeHtml(pressure.kicker)}</p>
-          <h2>${escapeHtml(pressure.title)}</h2>
+      <section class="meeting-prep-strip" aria-label="Meeting prep signals">
+        <div class="command-section-head">
+          <div>
+            <p class="context-line">${escapeHtml(prep.kicker)}</p>
+            <h2>${escapeHtml(prep.title)}</h2>
+          </div>
         </div>
-        <p>${escapeHtml(pressure.body)}</p>
-      </div>
-      <div class="action-queue compact">${topThree.map(actionMini).join("")}</div>
-    </section>
+        <div class="meeting-prep-grid">
+          ${prepSignalCard(prep.questions || {}, "?")}
+          ${prepSignalCard(prep.proof_gaps || {}, "P")}
+          ${prepSignalCard(prep.ageing || {}, "A")}
+        </div>
+      </section>
 
-    <section class="two-column command-intelligence">
-      <article class="insight-card">
-          <p class="context-line">${escapeHtml(teamFocus.kicker)}</p>
-        <h2>${escapeHtml(teamFocus.title)}</h2>
-        <div class="team-strip">
-          ${team.map((person) => `
-            <article>
-              <img src="${escapeHtml(person.photo)}" alt="${escapeHtml(person.name)}" loading="lazy" />
-              <div>
-                <strong>${escapeHtml(person.name)}</strong>
-                <small>${escapeHtml(person.pulse)}</small>
-                <span>${escapeHtml(person.focus)}</span>
-              </div>
-            </article>
-          `).join("")}
-        </div>
-      </article>
-      <article class="insight-card">
-        <p class="context-line">${escapeHtml(recursive.kicker)}</p>
-        <h2>${escapeHtml(recursive.title)}</h2>
-        <div class="pattern-list">
-          ${patterns.slice(0, recursive.limit || 3).map((pattern) => `
-            <article>
-              <strong>${escapeHtml(pattern.name)}</strong>
-              <span>${escapeHtml(pattern.signal)}</span>
-            </article>
-          `).join("")}
-        </div>
-      </article>
+      <section class="command-quick-actions" aria-label="John's Daily Wisdom coming soon">
+        <button class="command-soon-action" type="button" disabled aria-disabled="true">
+          <span class="command-soon-avatar" aria-hidden="true">
+            <img src="./team/john.png" alt="" loading="lazy" />
+          </span>
+          <span class="command-soon-copy">
+            <small>Coming soon</small>
+            <strong>John's Daily Wisdom</strong>
+            <span>Daily dose from John: distilled judgement, one sideways truth, and the calm look of someone who has seen this movie before.</span>
+          </span>
+          <em>Warming up</em>
+        </button>
+      </section>
     </section>
   `;
 }

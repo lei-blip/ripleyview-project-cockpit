@@ -3,8 +3,8 @@
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "mantra": "If people could see what I see, the project would move differently.",
-  "release_tag": "v1-prototype-converted-baseline",
-  "release_status": "prototype_converted_baseline_ready_for_preview",
+  "release_tag": "v1-command-view-meeting-prep-layout",
+  "release_status": "local_draft_not_deployed",
   "source_layer": {
     "label": "Internal PCG",
     "date": "18 Jun 2026",

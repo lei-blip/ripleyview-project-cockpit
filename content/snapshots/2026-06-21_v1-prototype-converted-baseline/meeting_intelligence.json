@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0.0",
+  "section": "meeting_intelligence",
+  "update_type": "prototype_converted_baseline",
+  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+  "source_date": "2026-06-18",
+  "visibility": "project_team",
+  "heading": {
+    "kicker": "Source layer",
+    "title": "Meetings matter because of what they reveal.",
+    "intro": "This is the cockpit's source layer. It shows which conversations updated the project read, what changed, what closed, what pattern repeated and what must not come back soft in the next cycle."
+  },
+  "summary": [
+    {
+      "label": "Latest source",
+      "value": "Internal PCG, retained by Sally on 18 Jun 2026."
+    },
+    {
+      "label": "Meeting value",
+      "value": "The meeting matters only if it changes control behaviour."
+    },
+    {
+      "label": "Next cycle test",
+      "value": "No soft return on red items, blockers or proof gaps."
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting_1",
+      "date": "17 Jun",
+      "title": "SCG PCG",
+      "type": "Email-note based",
+      "summary": "Surfaced MOD 1, Fisher Road, Golding, HV and acoustic-wall evidence gaps.",
+      "risk": "Several items sounded improved but still needed actual wording, issued files or meeting evidence.",
+      "source": "SCG PCG",
+      "source_date": "17 Jun",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_2",
+      "date": "18 Jun",
+      "title": "Internal PCG",
+      "type": "Sally retained review",
+      "summary": "Team used the pre-PCG tracker as a shared control surface.",
+      "risk": "Remaining red items still depend on evidence, dates and escalation triggers.",
+      "source": "Internal PCG",
+      "source_date": "18 Jun",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_3",
+      "date": "19 Jun",
+      "title": "Evidence check",
+      "type": "Friday test",
+      "summary": "Dean schedule, protected plant survey and geotech quote follow-up need records.",
+      "risk": "The team must not let expected items become another passive carry-forward.",
+      "source": "Evidence check",
+      "source_date": "19 Jun",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_4",
+      "date": "22 Jun",
+      "title": "Tender / HV test",
+      "type": "Decision readiness",
+      "summary": "Golding tender review and HV/padmount meeting should produce decision-ready outputs.",
+      "risk": "A meeting without mark-ups, issues list or sensitive-lot note is not enough.",
+      "source": "Tender / HV test",
+      "source_date": "22 Jun",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_items": [
+    {
+      "id": "closed_1",
+      "title": "Undertaking wording",
+      "body": "MNG / Jared evidence materially closed.",
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_2",
+      "title": "Accrued offset position",
+      "body": "Katie / KD evidence retained; residual BG reduction actions remain.",
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_3",
+      "title": "Street lighting / Arcadis",
+      "body": "Closed or merged into the correct live item.",
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_4",
+      "title": "Tracker baseline",
+      "body": "18 Jun meeting used Sally tracker as the control surface.",
+      "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_heading": {
+    "kicker": "Closed / materially closed",
+    "title": "This cycle's movement"
+  },
+  "next_meeting_test": {
+    "kicker": "Next meeting test",
+    "title": "What should not come back soft",
+    "items": [
+      "Dean schedule must be a document, not an expectation.",
+      "Golding tender questions must be decision-ready before the meeting.",
+      "BG control must show scans held, scans missing and swap pathway.",
+      "Koala fencing must have one written interpretation and trigger note."
+    ]
+  }
+}

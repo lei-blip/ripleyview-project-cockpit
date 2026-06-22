@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "section": "sally_read",
+  "update_type": "prototype_converted_baseline",
+  "source": "18 Jun internal PCG retained Sally review and 17 Jun SCG PCG email-note-based review",
+  "source_date": "2026-06-18",
+  "visibility": "project_team",
+  "diagnosis": {
+    "kicker": "Virtual Sally's current read",
+    "title": "The tracker has landed. Now it has to bite.",
+    "body": "Virtual Sally is the cockpit's compounding project memory: an extension of Lei's judgement trained through meetings, emails, task patterns, people performance, strengths, weaknesses and project nuance. Her current read is encouraging but sharp: the tracker landed, the team used it, and the next lift is to turn Dean, Golding, Craig, bank guarantees and koala fencing into receipts, dates or escalation paths."
+  },
+  "warning": {
+    "kicker": "Live pressure point",
+    "title": "Zoltan must be supported, not overloaded.",
+    "body": "He sees the red list, but Dean, Golding, Craig, Andrew, ACS and lot calculations cannot all remain personal chasing. The fix is a daily close-out rhythm with evidence, blocker and escalation status.",
+    "sensitive": true,
+    "visibility": "project_team"
+  },
+  "briefing_strip": [
+    {
+      "label": "What changed",
+      "title": "Tracker became the meeting baseline.",
+      "body": "This is the morale win: the team can see progress and stop relying on Lei's memory."
+    },
+    {
+      "label": "This week's test",
+      "title": "No red item returns as still chasing.",
+      "body": "Each one needs a receipt: document, response, meeting date, or escalation path."
+    },
+    {
+      "label": "Sally's stance",
+      "title": "Preserve judgement. Tighten the proof.",
+      "body": "The team is not short of effort. Sally's job is to keep the nuance visible and force close-out evidence."
+    }
+  ]
+}
