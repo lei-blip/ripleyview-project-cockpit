@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "section": "meeting_intelligence",
+  "update_type": "ad_hoc_command",
+  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+  "source_date": "2026-06-22",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
+  "visibility": "project_team",
+  "heading": {
+    "kicker": "Source layer",
+    "title": "This update is a Sally benchmark, not a new PCG.",
+    "intro": "The cockpit's current truth date moved because Sally accepted Lei's 22 Jun between-meeting update, supported by protected plants / koala email verification. The 18 Jun internal PCG remains the prior baseline."
+  },
+  "summary": [
+    {
+      "label": "Latest source",
+      "value": "Sally knowledge benchmark on 22 Jun 2026."
+    },
+    {
+      "label": "Prior baseline",
+      "value": "18 Jun internal PCG retained Sally project read."
+    },
+    {
+      "label": "Next cycle test",
+      "value": "Closed items must stay closed; new risk must not stay buried."
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting_1",
+      "date": "17 Jun",
+      "title": "SCG PCG",
+      "type": "Email-note based",
+      "summary": "Surfaced MOD 1, Fisher Road, Golding, HV and acoustic-wall evidence gaps.",
+      "risk": "Several items sounded improved but still needed actual wording, issued files or meeting evidence.",
+      "source": "SCG PCG",
+      "source_date": "2026-06-17",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_2",
+      "date": "18 Jun",
+      "title": "Internal PCG",
+      "type": "Sally retained review",
+      "summary": "Team used the pre-PCG tracker as a shared control surface.",
+      "risk": "Remaining red items still depended on evidence, dates and escalation triggers.",
+      "source": "Internal PCG",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_3",
+      "date": "22 Jun",
+      "title": "Lei between-meeting update",
+      "type": "Sally benchmark",
+      "summary": "Closed Stage 3 NAP preparation and bank-guarantee scans; elevated protected plants; rewrote Golding, Fischer Road, Ampflo, koala fencing, MOU and mining/geotech proof requirements.",
+      "risk": "This is a knowledge benchmark and working-control update, not a full post-PCG report.",
+      "source": "Lei update to Sally",
+      "source_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_4",
+      "date": "22 Jun",
+      "title": "Protected plants / koala email verification",
+      "type": "Email verification",
+      "summary": "Protected plants moved from exemption-style survey assumption toward potential IMP / permit pathway; koala fencing requires project-controlled Department confirmation of intended temporary fence position.",
+      "risk": "Environmental items share a lane but must not be merged; protected plants and koala fencing have different control pathways.",
+      "source": "Sally email verification notes",
+      "source_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_items": [
+    {
+      "id": "closed_1",
+      "title": "Stage 3 NAP preparation",
+      "body": "Ding / Dean logged the NAP material and Lei paid the money; assessment is now the future watch, not preparation pressure.",
+      "source": "22 Jun Lei update",
+      "source_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_2",
+      "title": "Bank guarantee scans",
+      "body": "Zoltan has the simple bank guarantee scans; the swap pathway remains separate.",
+      "source": "22 Jun Lei update",
+      "source_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_3",
+      "title": "Undertaking wording",
+      "body": "MNG / Jared evidence materially closed in the prior cycle.",
+      "source": "18 Jun internal PCG retained Sally review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_4",
+      "title": "Tracker baseline",
+      "body": "18 Jun meeting used Sally tracker as the control surface.",
+      "source": "18 Jun internal PCG retained Sally review",
+      "source_date": "2026-06-18",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "prototype_converted_baseline",
+      "last_updated": "2026-06-21",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_heading": {
+    "kicker": "Closed / materially closed",
+    "title": "This cycle's movement"
+  },
+  "next_meeting_test": {
+    "kicker": "Next meeting test",
+    "title": "What should not come back soft",
+    "items": [
+      "Protected plants must return as a pathway, impact and timing position, not just survey progress.",
+      "Golding tender must return as an aligned control brief before the Golding meeting.",
+      "Fischer Road must return as conditions, revised date or escalation path, not 'chased'.",
+      "Ampflo must return as written PMT locations, capacity and response date.",
+      "Closed NAP and BG scan items must not reappear as open pressure."
+    ]
+  }
+}

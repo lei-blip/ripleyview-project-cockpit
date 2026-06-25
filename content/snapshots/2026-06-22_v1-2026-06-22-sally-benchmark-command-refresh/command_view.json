@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "section": "command_view",
+  "update_type": "ad_hoc_command",
+  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+  "source_date": "2026-06-22",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
+  "visibility": "project_team",
+  "current_project_read": {
+    "kicker": "Current project read",
+    "title": "Movement is real. The risk has changed shape.",
+    "body": "Stage 3 NAP preparation and bank-guarantee scans have closed as pressure items, but the cockpit cannot simply celebrate. Protected plants has moved from routine survey tracking to a potentially project-altering clearing and permit uncertainty. Fischer Road, Golding tender control, Ampflo padmounts, Craig, koala fencing, MOU owner details and mining/geotech now need proof, dates or escalation logic.",
+    "operating_questions": [
+      "What closed?",
+      "What escalated?",
+      "What rolls up?",
+      "What proof exists?"
+    ]
+  },
+  "control_status": {
+    "kicker": "Control status",
+    "title": "22 Jun Sally benchmark",
+    "metric_labels": {
+      "critical": "Red items requiring pressure",
+      "evidence_due": "Open proof records",
+      "northern_stars": "Northern Stars visible"
+    },
+    "body": "The cockpit is healthy only when the proof ledger, pressure queue, control lanes and Northern Star layer move together."
+  },
+  "north_star_signal": {
+    "kicker": "North Star signal",
+    "title": "Stage 3 has softened on NAP. Stages 4-8 now carry environmental and HV proof pressure.",
+    "body": "Closed granular proof has reduced old Stage 3 pressure, but protected plants now changes the construction-readiness signal. The Northern Star layer has been rebalanced from the bottom up.",
+    "action_label": "Open Northern Star"
+  },
+  "pressure_summary": {
+    "kicker": "Executive pressure points",
+    "title": "What needs pressure before the next cycle",
+    "body": "The refreshed queue is not a task dump. It is the small set of items where silence, missing proof or poor close-out discipline can change settlement confidence, construction readiness or capital runway.",
+    "limit": 5
+  },
+  "meeting_prep_signals": {
+    "kicker": "Meeting prep signals",
+    "title": "Use the cockpit before the room uses time.",
+    "questions": {
+      "label": "Questions for next PCG",
+      "items": [
+        "Which proof has landed since Sally's 22 Jun benchmark?",
+        "Which item has a committed date, not just a chase?",
+        "Which blocker has passed its escalation trigger?",
+        "Which granular proof changes a Northern Star?"
+      ]
+    },
+    "proof_gaps": {
+      "label": "Proof gaps to test",
+      "items": [
+        "Protected plants EPBC / PDA / permit pathway",
+        "Golding tender control brief",
+        "Fischer Road draft conditions or escalation trail",
+        "Ampflo written PMT locations and capacity response",
+        "Department comment on intended koala fence"
+      ]
+    },
+    "ageing": {
+      "label": "Items ageing across cycles",
+      "items": [
+        "Closed this sync: 2 proof items",
+        "Escalated this sync: 5 items",
+        "Needs verification: 6 items",
+        "Top consequence risk: Protected plants"
+      ]
+    }
+  },
+  "team_focus": {
+    "kicker": "Team focus",
+    "title": "Owner discipline is now the operating test"
+  },
+  "recursive_pattern": {
+    "kicker": "Recursive pattern",
+    "title": "What Virtual Sally is watching",
+    "limit": 3
+  }
+}

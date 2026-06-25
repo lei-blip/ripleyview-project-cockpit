@@ -1,74 +1,77 @@
-# Release Notes - v1-2026-06-22-sally-benchmark-command-refresh
+# Release Notes - v1-2026-06-25-sally-post-pcg-refresh
 
 Status: local draft for Lei review  
 Prepared by: Scott  
 Source intelligence: Sally Sharp  
-Sally benchmark date: 22 June 2026  
-Prior cockpit benchmark: 18 June 2026 internal PCG retained Sally project read
+Sally benchmark date: 25 June 2026  
+Prior cockpit benchmark: 22 June 2026 Sally sync benchmark
 
 ## What Changed
 
-- Updated the cockpit information benchmark from 18 June to Sally's 22 June knowledge sync.
-- Removed Stage 3 NAP preparation and bank-guarantee scans from open pressure / open proof.
-- Elevated protected plants / clearing pathway to the top pressure item and construction Northern Star critical watch.
-- Rewrote Golding tender close-out as an internal control brief, not merely receipt of SCG review.
-- Reframed Fischer Road as missed commitment / escalation required, not passive pending response.
-- Reframed HV / Ampflo as written PMT location, sellable-area impact, capacity and committed-date proof.
-- Split koala fencing from protected plants so environmental items do not blur into one generic risk.
-- Separated bank guarantee scans from Labassa / Westpac / ICC bank guarantee swap.
-- Added roll-up logic from proof/task to pressure, control lane and Northern Star.
+- Updated the cockpit information benchmark from 22 June to Sally's 25 June post-PCG knowledge sync.
+- Replaced broad Stage 3 pressure language with one exact Dean close-out artefact and residual NAP watch logic.
+- Reframed Golding as one internal control brief before the next external session.
+- Elevated ecology from generic environmental pressure into a written path / programme consequence test.
+- Added a clearer Stage 3 close-out control lane and rewrote lane blockers around exact missing artefacts.
+- Reframed PMT / padmount movement as a lot-yield consequence item rather than a generic HV follow-up.
+- Kept BG scans out of active pressure while retaining the live Stage 1-3 BG swap / reduction pathway.
+- Refined the Structure North Star using the 24 Jun Newport meeting, so the candidate model is now an accrued-value plus redemption-first Fund One pathway rather than a vague restructure placeholder.
+- Updated the team-read layer to recognise accountability improvement, especially in Zoltan's discipline, without removing the pressure for proof.
 
 ## Closed Or Softened
 
-- Stage 3 NAP preparation: logged / paid / under assessment.
-- Bank guarantee scans: simple scans held by Zoltan.
+- Stage 3 NAP submission and payment step stays banked and should not return as preparation pressure.
+- Street-lighting / Arcadis now reads as likely closed / archivable, retained only as an evidence-check item.
+- Simple BG scans remain closed as a separate proof item even while BG logistics stay live.
 
 ## Raised Or Sharpened
 
-- Protected plants / clearing pathway: high-consequence uncertainty until survey, EPBC / PDA / planning, IMP / permit, timing, cost and footprint impact are clarified.
-- Fischer Road draft conditions: promised Friday response missed.
-- Golding tender: moving but not closed until internal meeting, consolidated insights, agreed control points and pre-Golding brief exist.
-- HV / Ampflo: meeting occurred, but written output and due date are missing.
-- MOU owner details: simple task overdue.
+- Stage 3 now turns on the corrected Dean roads-and-stormwater package rather than broad Dean delay.
+- Golding now needs one integrated internal brief covering pricing, programme, ecology and negotiation logic.
+- Ecology is a live programme-control issue heading into the 1 July survey step.
+- Acoustic-wall response remains a repeat-item control weakness.
+- PMT / lot-yield consequence and drilling economics remain open as decision-quality gaps.
+- The Newport structure layer is now sharper: the live question is the threshold and mechanism check, not whether the problem exists.
 
 ## Roll-Up Impact
 
-- `INT-009` rolls up to Environmental / clearing lane and Stages 4-8 construction readiness.
-- `SCG-001` rolls up to Authority alignment and Stages 4-8 construction readiness.
-- `INT-006` rolls up to Contractor control and Stage 3 settlement net of Stage 3B.
-- `SCG-004` rolls up to Electrical / HV and Stages 4-8 construction readiness.
-- `INT-008` rolls up to Acoustic wall and Stage 3 settlement net of Stage 3B.
-- `INT-014` rolls up to Securities / finance and balance-land refinance positioning.
+- `INT-003` now rolls up through a dedicated Stage 3 close-out lane into the Revenue North Star.
+- `INT-006` now rolls up to contractor / commercial control and Stages 4-8 construction readiness, not just generic contractor pressure.
+- `INT-009 / INT-025` roll up to environmental / clearing and the Construction North Star as a confidence and programme-path issue.
+- `INT-014` remains in securities / finance and the Capital North Star, with cleaner separation from closed scan history.
+- `INT-010 / INT-023` roll up to electrical / lot-yield consequence and the Construction North Star.
 
 ## Visibility Treatment
 
-- Dashboard wording is project-team safe.
-- Raw observations about Paul, John, Ryan and follow-up discipline remain sensitive and are treated through neutral owner-discipline language.
-- Team-read entries keep visibility metadata so future role-based views can separate Lei-only from team-facing content.
+- Dashboard wording remains project-team safe.
+- Direct performance observations about Paul and John remain `lei_only` in the team layer.
+- Zoltan's improvement is visible in team-safe language because the 25 Jun review explicitly recognised it.
+- The Hembrow / Atrio BG release distinction remains source-important but is not surfaced as headline dashboard copy.
+- Newport-specific structure wording remains dashboard-safe by focusing on mechanism, threshold and proof, not investor-facing promises.
 
 ## Sally Final Accuracy Review
 
-Sally reviewed the finished local content against the 22 June sync pack and challenge log.
+Sally reviewed the finished local draft against the 25 June post-PCG review, the durable internal register and the prior 22 June cockpit benchmark.
 
 Outcome:
 
-- No closed 22 June proof items remain open in the pressure queue.
-- Protected plants is correctly elevated and separated from koala fencing.
-- The Northern Star layer reflects both softened Stage 3 NAP pressure and increased Stages 4-8 environmental / HV uncertainty.
-- Proof ledger, pressure queue, control lanes and Northern Star roll-up are internally consistent.
-- Remaining uncertainties are flagged for verification rather than presented as confirmed closure.
+- The cockpit benchmark date now matches Sally's latest approved knowledge sync date.
+- Stage 3 is translated as a specific Dean artefact, not broad residual pressure.
+- Golding and ecology are correctly treated as the most important future-stage control streams.
+- The Structure North Star now reflects the 24 Jun Newport meeting as an active mechanism workstream without overstating legal completion.
+- Likely-closed items are not left as unresolved pressure, but are retained where project memory still matters.
+- Team-performance nuance has been filtered into project-team-safe language unless kept `lei_only`.
 
 ## Still To Verify
 
-- Whether the Golding tender meeting is locked and whether the pre-Golding brief has been prepared.
-- Outcome of the 23 June Labassa / Westpac / ICC bank guarantee discussion.
-- Whether Andrew / 28 South has provided a clearer protected plants pathway after the 22 June escalation.
-- Whether Ampflo has committed a written response date and technical output.
-- Whether Ryan / LandPartners-MNG has provided the promised update.
+- Whether the corrected Dean package was accepted after the 25 Jun meeting.
+- Whether the internal Golding brief has been completed before the next external Golding session.
+- Whether the ecology path note is produced promptly after the 1 Jul survey step.
+- Whether the Stage 1-3 BG status note is still verbal or has become a written pack.
+- Whether the PMT / lot-yield note and drilling economics note land before the next PCG.
+- Whether Newport confirms a narrower distribution-frequency / redemption-mechanics path or requires a fuller Fund One restructure with vote and disclosure steps.
 
 ## Archive
 
-The previous `content/current` package was archived before this overwrite to:
-
-`content/snapshots/2026-06-22_v1-command-view-meeting-prep-layout-before-22-june-sally-sync/`
-
+The previous 22 Jun cockpit current package was archived before this overwrite.  
+Historical state remains preserved in `content/snapshots/` so weekly movement, closure and ageing can still be benchmarked against the prior approved package.

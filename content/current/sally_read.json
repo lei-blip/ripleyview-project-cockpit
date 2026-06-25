@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0.0",
   "section": "sally_read",
-  "update_type": "ad_hoc_command",
-  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
-  "source_date": "2026-06-22",
-  "source_event_date": "2026-06-22",
-  "sally_benchmark_date": "2026-06-22",
+  "update_type": "post_meeting",
+  "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
+  "source_date": "2026-06-25",
+  "source_event_date": "2026-06-25",
+  "sally_benchmark_date": "2026-06-25",
   "visibility": "project_team",
   "diagnosis": {
     "kicker": "Virtual Sally's current read",
-    "title": "The cockpit has to close old proof and elevate new consequence.",
-    "body": "Virtual Sally's 22 Jun benchmark is sharper than the 18 Jun PCG baseline. Stage 3 NAP preparation and bank-guarantee scans are no longer open pressure. Protected plants is now the highest-consequence uncertainty because it may affect clearing pathway, timing, cost, development footprint and Stages 4-8 readiness. Several other items need dated escalation or written proof, not another passive chase."
+    "title": "The project is learning faster. The red items are still red until evidenced.",
+    "body": "Virtual Sally's 25 Jun benchmark is stronger than the 22 Jun sync because the project now understands more clearly what kind of closure is missing. Stage 3 is no longer broad Dean chasing, Golding is no longer a generic contractor problem, and ecology is no longer background noise. The next step is to turn that sharper diagnosis into one named artefact, one owner, one date and one escalation path."
   },
   "warning": {
     "kicker": "Live pressure point",
-    "title": "Owner discipline must become visible as proof, date or escalation.",
-    "body": "The team is moving, but Sally's current read is that several follow-ups are still too dependent on verbal chasing. Fischer Road, Ampflo, Craig, MOU owner details and Ryan-related survey updates need clearer owner/date/blocker/escalation discipline.",
-    "sensitive": true,
+    "title": "Progress is improving. Closure still needs to catch up.",
+    "body": "The accountability standard is improving under Lei's heavier reinforcement, especially in Zoltan's close-out and communication discipline. That matters. But several items still come through as movement without one final artefact, so the cockpit should not overstate control yet.",
+    "sensitive": false,
     "visibility": "project_team"
   },
   "briefing_strip": [
     {
-      "label": "What closed",
-      "title": "NAP preparation and BG scans left open pressure.",
-      "body": "Ding / Dean logged the NAP material and Lei paid the money. Zoltan has the simple bank guarantee scans."
+      "label": "What improved",
+      "title": "Stage 3, Golding and the records structure all became more concrete.",
+      "body": "The NAP has been submitted and paid, the Golding issue is sharper, and Zoltan's records/checklist structure is a real step away from personal memory as the operating system."
     },
     {
       "label": "What rose",
-      "title": "Protected plants became the top consequence risk.",
-      "body": "The issue is no longer just survey completion. The project needs the lawful clearing pathway, permit / IMP implications and footprint impact."
+      "title": "Ecology is now a real programme-control item.",
+      "body": "The endangered-plant issue now needs a written path because it can affect clearing timing, Golding assumptions and the next contractor conversation."
     },
     {
       "label": "Sally's stance",
-      "title": "Do not call a chase a result.",
-      "body": "If a promised response missed its date, the next cockpit state needs proof, a revised date, or escalation logic."
+      "title": "Recognise the improvement. Keep demanding visible proof.",
+      "body": "The right morale balance this week is positive but firm: good movement, especially from Zoltan, but not enough yet to let red items leave pressure without evidence."
     }
   ]
 }

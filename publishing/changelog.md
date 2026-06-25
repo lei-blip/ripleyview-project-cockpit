@@ -1,5 +1,33 @@
 # RipleyView Cockpit Changelog
 
+## 2026-06-25 - v1-2026-06-25-sally-post-pcg-refresh
+
+Status: approved 25 Jun cockpit release prepared for preview-first publication.
+
+Changes:
+
+- Promoted the cockpit benchmark from 22 Jun 2026 to Sally's 25 Jun 2026
+  post-PCG knowledge sync.
+- Rewrote the command layer so the week is framed around sharper diagnosis and
+  proof discipline rather than broad follow-up language.
+- Narrowed Stage 3 into one Dean close-out artefact, one acoustic-wall response
+  path and cleaner residual close-out proof.
+- Reframed Golding into one internal control brief before the next external
+  session.
+- Elevated ecology / endangered plant into a live programme-control exception
+  rather than background environmental noise.
+- Kept simple BG scans closed while retaining the live Stage 1-3 BG swap /
+  reduction pathway as the real finance-control item.
+- Updated the Structure North Star from generic background pressure to an
+  active Newport threshold / mechanism workstream, while keeping legal and
+  compliance proof explicitly unresolved.
+- Refreshed meeting intelligence so the cockpit now shows the 24 Jun Newport
+  structure meeting alongside the 25 Jun internal PCG cycle.
+- Preserved dashboard-safe recognition that the accountability standard is
+  improving, especially through Zoltan's stronger close-out discipline.
+- Archived the previous 22 Jun current package before promoting this release so
+  historical state remains preserved for future benchmark comparison.
+
 ## 2026-06-21 - v1-command-view-meeting-prep-layout
 
 Status: local draft, not deployed.

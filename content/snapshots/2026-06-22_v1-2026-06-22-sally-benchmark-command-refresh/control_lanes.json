@@ -1,0 +1,217 @@
+{
+  "schema_version": "1.0.0",
+  "section": "control_lanes",
+  "update_type": "ad_hoc_command",
+  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+  "source_date": "2026-06-22",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
+  "visibility": "project_team",
+  "heading": {
+    "kicker": "Control philosophy",
+    "title": "Control Lanes show where granular proof changes the machine.",
+    "intro": "A development project is not one task list. The 22 Jun benchmark groups pressure into the operating lanes now carrying consequence: environmental / clearing, authority alignment, contractor control, electrical / HV, acoustic wall, access, securities / finance and design dependencies."
+  },
+  "summary": [
+    {
+      "label": "Live lanes",
+      "value_template": "{count} operating lanes currently carrying pressure."
+    },
+    {
+      "label": "Most exposed",
+      "value": "Environmental / clearing"
+    },
+    {
+      "label": "Control test",
+      "value": "Each lane must name its blocker, proof and Northern Star roll-up."
+    }
+  ],
+  "items": [
+    {
+      "id": "environmental_clearing",
+      "lane": "Environmental / clearing",
+      "status": "Critical",
+      "current_blocker": "Protected plants pathway unresolved; koala fencing confirmation not yet project-controlled",
+      "next_proof": "Protected plants survey/pathway plus Department comment on intended temporary koala fence position.",
+      "owner_focus": "28 South / Andrew / Zoltan / Department",
+      "related_tasks": [
+        "INT-009",
+        "NEW-001"
+      ],
+      "related_northern_star": "construction_north_star",
+      "roll_up_path": "Protected plants and koala fence proof -> Environmental / clearing lane -> Stages 4-8 construction readiness",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "authority_alignment",
+      "lane": "Authority alignment",
+      "status": "Critical",
+      "current_blocker": "Fischer Road / MOD 1 draft conditions missed the promised Friday response",
+      "next_proof": "Draft conditions, or written revised date with reason and escalation path.",
+      "owner_focus": "Paul / Nicole / authority pathway",
+      "related_tasks": [
+        "SCG-001"
+      ],
+      "related_northern_star": "construction_north_star",
+      "roll_up_path": "SCG-001 -> Authority alignment lane -> Stages 4-8 construction readiness",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "contractor_control",
+      "lane": "Contractor control",
+      "status": "Critical",
+      "current_blocker": "Golding tender review is moving but not converted into one agreed control brief",
+      "next_proof": "John/Zoltan/SCG meeting, consolidated insights, agreed tender control points and pre-Golding briefing.",
+      "owner_focus": "John / Zoltan / SCG",
+      "related_tasks": [
+        "INT-006"
+      ],
+      "related_northern_star": "revenue_north_star",
+      "roll_up_path": "INT-006 -> Contractor control lane -> Stage 3 settlement net of Stage 3B",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "electrical_hv",
+      "lane": "Electrical / HV",
+      "status": "High",
+      "current_blocker": "Ampflo meeting occurred but written PMT locations, sellable-area impact, capacity and due date are missing",
+      "next_proof": "Written PMT locations, net sellable area impact, load / capacity sufficiency and committed response date.",
+      "owner_focus": "Zoltan / John / Ampflo",
+      "related_tasks": [
+        "SCG-004"
+      ],
+      "related_northern_star": "construction_north_star",
+      "roll_up_path": "SCG-004 -> Electrical / HV lane -> Stages 4-8 construction readiness",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "acoustic_wall",
+      "lane": "Acoustic wall",
+      "status": "High",
+      "current_blocker": "Craig / GC Civil non-response",
+      "next_proof": "Craig response, meeting invite or accepted escalation / fallback path.",
+      "owner_focus": "Zoltan / Craig",
+      "related_tasks": [
+        "INT-008"
+      ],
+      "related_northern_star": "revenue_north_star",
+      "roll_up_path": "INT-008 -> Acoustic wall lane -> Stage 3 settlement net of Stage 3B",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "access",
+      "lane": "Access",
+      "status": "High",
+      "current_blocker": "Simple owner names / email details still missing for DocuSign",
+      "next_proof": "Owner names / emails obtained and DocuSign issue or execution status confirmed.",
+      "owner_focus": "Paul",
+      "related_tasks": [
+        "INT-005"
+      ],
+      "related_northern_star": "construction_north_star",
+      "roll_up_path": "INT-005 -> Access lane -> Stages 4-8 construction readiness watch",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "securities_finance",
+      "lane": "Securities / finance",
+      "status": "Open",
+      "current_blocker": "Bank guarantee scans are closed; Labassa / Westpac / ICC swap pathway remains unconfirmed",
+      "next_proof": "23 Jun ICC meeting outcome and written Westpac / Council pathway.",
+      "owner_focus": "Michael / Labassa / Paul / Lei",
+      "related_tasks": [
+        "INT-014"
+      ],
+      "related_northern_star": "capital_north_star",
+      "roll_up_path": "INT-014 -> Securities / finance lane -> Balance-land refinance positioning",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "design_dependencies",
+      "lane": "Design dependencies",
+      "status": "High",
+      "current_blocker": "Mining / geotech quote comparison and surveyor update discipline remain incomplete",
+      "next_proof": "Existing driller updated quote, another driller quote, and any promised LandPartners / MNG update with date.",
+      "owner_focus": "John / Ryan / Zoltan",
+      "related_tasks": [
+        "INT-007",
+        "NEW-002"
+      ],
+      "related_northern_star": "construction_north_star",
+      "roll_up_path": "INT-007 / NEW-002 -> Design dependencies lane -> Stages 4-8 construction readiness watch",
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    }
+  ]
+}

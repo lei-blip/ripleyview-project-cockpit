@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0.0",
+  "section": "northern_stars",
+  "update_type": "ad_hoc_command",
+  "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+  "source_date": "2026-06-22",
+  "source_event_date": "2026-06-22",
+  "sally_benchmark_date": "2026-06-22",
+  "visibility": "project_team",
+  "primer": {
+    "kicker": "RipleyView vocabulary",
+    "title": "Project Northern Star",
+    "body": "A Northern Star is the strategic milestone layer above the task list. The 22 Jun benchmark makes the roll-up rule explicit: proof at the bottom must change confidence at the top, or the cockpit is not telling the truth.",
+    "philosophy_tags": [
+      "Strategic risk",
+      "Proof movement",
+      "Revenue needle",
+      "Construction readiness",
+      "Capital runway"
+    ],
+    "side_title": "Tasks move the week.",
+    "side_body": "Proof moves the star.",
+    "lane_tags": [
+      "Revenue",
+      "Construction",
+      "Capital",
+      "Structure"
+    ]
+  },
+  "detail_heading": {
+    "kicker": "Unlock map",
+    "title": "What Must Become True",
+    "body": "Each star expands into strategic context, current blocker, proof and sub-milestones. The 22 Jun refresh removes proof already banked and lifts new uncertainty where it changes construction-readiness confidence."
+  },
+  "read_layer": {
+    "how_to_read": {
+      "kicker": "How to read this layer",
+      "title": "The cockpit reports proof. The Northern Star explains consequence.",
+      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, the balance-land finance runway or the equity restructure. A closed receipt should soften a blocker. A new uncertainty should change confidence."
+    },
+    "current_hierarchy": {
+      "kicker": "Current hierarchy",
+      "title": "Revenue first, construction readiness now carrying environmental risk, capital runway still visible.",
+      "items": [
+        {
+          "title": "Near-term unlock",
+          "body": "Stage 3 settlement net of Stage 3B, with NAP preparation banked but plan sealing, bonding and acoustic proof still live."
+        },
+        {
+          "title": "Next delivery front",
+          "body": "Stages 4-8 construction readiness, now exposed to protected plants / clearing pathway and HV padmount capacity proof."
+        },
+        {
+          "title": "Capital runway",
+          "body": "Balance-land refinance / bank guarantee swap logic remains a watch item pending Labassa, Westpac and ICC outcome."
+        },
+        {
+          "title": "Capital structure",
+          "body": "Equity restructure remains visible but is not the top operational pressure in the 22 Jun benchmark."
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "label": "Revenue North Star",
+      "title": "Stage 3 settlement net of Stage 3B",
+      "status": "Exposed",
+      "statusTone": "critical",
+      "unlock": "Near-term title, settlement and cashflow unlock.",
+      "why": "Stage 3 NAP preparation has softened, but settlement confidence still depends on plan sealing, accepted bonding pathway, acoustic-wall proof and clean authority evidence.",
+      "blocker": "Plan-sealing and bonding evidence, acoustic-wall response, and authority proof remain live; NAP preparation is no longer the blocker.",
+      "proof": "Updated UCWB / bonding evidence, Council / Arcadis acceptance, acoustic-wall response or escalation path, and lodgement-ready plan-sealing pack.",
+      "miniMilestone": "Bank the remaining plan-sealing and acoustic proof.",
+      "context": "Stage 3 works are understood to be complete, with acoustic-affected lots carved out as Stage 3B. The 22 Jun update banks NAP preparation as logged and paid, but keeps Stage 3 settlement exposed until the remaining proof is controlled.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Stage 3B carve-out framed",
+          "detail": "Acoustic-affected lots sit outside the immediate Stage 3 title release."
+        },
+        {
+          "status": "banked",
+          "title": "NAP preparation logged and paid",
+          "detail": "Ding / Dean logged the NAP material and Lei paid the money; future movement is now assessment outcome, not preparation pressure."
+        },
+        {
+          "status": "chasing",
+          "title": "Plan-sealing and bond pathway evidence",
+          "detail": "Updated schedule, Council / Arcadis acceptance and lodgement-ready documents still need evidence."
+        },
+        {
+          "status": "chasing",
+          "title": "Acoustic-wall response",
+          "detail": "Craig / GC Civil non-response needs a meeting invite, written answer or escalation pathway."
+        },
+        {
+          "status": "watch",
+          "title": "Bank guarantee swap outcome",
+          "detail": "Scans are closed, but the Labassa / Westpac / ICC swap pathway remains a separate 23 Jun watch item."
+        },
+        {
+          "status": "next",
+          "title": "Council seal, title, settlement",
+          "detail": "After plan sealing and accepted proof, focus shifts to lodgement, title registration and settlement readiness."
+        }
+      ],
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "revenue_north_star"
+    },
+    {
+      "label": "Construction North Star",
+      "title": "Stages 4-8 construction readiness",
+      "status": "Critical watch",
+      "statusTone": "critical",
+      "unlock": "The western-end delivery front and early works pathway.",
+      "why": "The 22 Jun benchmark raises protected plants from routine survey follow-up into a potentially project-altering clearing and permit uncertainty. HV / padmount capacity also needs written proof.",
+      "blocker": "Protected plants / clearing pathway, Fischer Road condition clarity, PMT locations and capacity sufficiency, and downstream design coordination.",
+      "proof": "Written EPBC / PDA / planning / permit pathway, survey completion and impact assessment; draft Fischer Road conditions; Ampflo written PMT locations, sellable-area impact and capacity response.",
+      "miniMilestone": "Clarify clearing legality and service capacity before construction-readiness confidence lifts.",
+      "context": "Stages 4-8 readiness is no longer only civil base and service coordination. Environmental clearing proof now sits in the same strategic pathway because it can affect timing, cost, footprint and future delivery confidence.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Stage 4 civil pre-con approval",
+          "detail": "Stage 4 civil pre-construction approval is understood to be in place."
+        },
+        {
+          "status": "banked",
+          "title": "Cunningham Highway drainage pre-con",
+          "detail": "Concrete drainage pre-con received, based on Lei's 19 Jun update."
+        },
+        {
+          "status": "critical",
+          "title": "Protected plants pathway",
+          "detail": "Threatened plant discovery means the team needs survey completion, EPBC / PDA / planning position, permit / IMP pathway, timing, cost and footprint impact."
+        },
+        {
+          "status": "chasing",
+          "title": "Fischer Road / Mod condition clarity",
+          "detail": "Promised Friday response did not land; this now needs a revised date, reason or escalation path."
+        },
+        {
+          "status": "chasing",
+          "title": "HV / padmount strategy",
+          "detail": "Ampflo meeting occurred but PMT locations, sellable-area impact, load / capacity sufficiency and committed response date are still needed."
+        },
+        {
+          "status": "watch",
+          "title": "Koala fencing confirmation",
+          "detail": "Project should issue intended temporary fencing position to the Department for comment / confirmation rather than accept an over-conservative whole-site fence assumption."
+        },
+        {
+          "status": "next",
+          "title": "Site-wide early works path",
+          "detail": "Early works only become credible if clearing, environmental, HV and Fisher Road proof are controlled."
+        }
+      ],
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "construction_north_star"
+    },
+    {
+      "label": "Capital North Star",
+      "title": "Balance-land refinance positioning",
+      "status": "Watch",
+      "statusTone": "open",
+      "unlock": "Cash runway before full construction funding.",
+      "why": "The bank guarantee scans are no longer the live proof issue. The live question is whether the Labassa / Westpac / ICC pathway supports the swap and broader capital runway logic.",
+      "blocker": "23 Jun ICC / Westpac outcome and written pathway for the guarantee swap and related Council position.",
+      "proof": "Confirmed Labassa / Westpac / ICC outcome, Council position and any required swap / reduction-letter pathway.",
+      "miniMilestone": "Separate closed scans from strategic bank-guarantee swap logic.",
+      "context": "The 22 Jun benchmark corrects the securities layer: simple bank guarantee scans are closed, but the bank guarantee swap remains a separate strategic finance / Council follow-up.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Bank guarantee scans held",
+          "detail": "Zoltan has the simple scans; this should not remain open proof."
+        },
+        {
+          "status": "watch",
+          "title": "Labassa / Westpac / ICC meeting",
+          "detail": "Outcome of the 23 Jun meeting is needed before the swap pathway can be treated as controlled."
+        },
+        {
+          "status": "chasing",
+          "title": "Final legal / CP close-out",
+          "detail": "Refinance documents and CP close-out remain part of the broader capital runway."
+        },
+        {
+          "status": "watch",
+          "title": "Facility servicing buffer",
+          "detail": "Refinance should carry ongoing balance-land facility servicing before construction funding."
+        },
+        {
+          "status": "watch",
+          "title": "Professional and authority costs",
+          "detail": "Design fees, local-government fees, authority fees and project-management costs need cashflow cover."
+        }
+      ],
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "capital_north_star"
+    },
+    {
+      "label": "Structure North Star",
+      "title": "Equity restructure to stop liquidity bleed",
+      "status": "Holding",
+      "statusTone": "high",
+      "unlock": "Capital structure that waits for stage liquidity.",
+      "why": "The equity restructure remains strategically visible, but the 22 Jun sync did not create a new confirmed movement in this layer.",
+      "blocker": "Newport Capital structure options and treatment of the existing fixed-income exposure.",
+      "proof": "Agreed replacement, partial replacement or hybrid restructure that removes pre-liquidity cash bleed.",
+      "miniMilestone": "Keep the restructure visible while operational proof is being controlled.",
+      "context": "The current benchmark does not change the strategic structure logic. It stays visible but does not outrank protected plants, Fischer Road, Golding tender control or HV proof in the immediate cockpit.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Problem diagnosed",
+          "detail": "Fixed-income cashflow is misaligned with a slower authority-led development pace."
+        },
+        {
+          "status": "banked",
+          "title": "Market upside recognised",
+          "detail": "Revenue and balance-sheet strength have improved, but liquidity timing still matters."
+        },
+        {
+          "status": "watch",
+          "title": "Newport Capital pathway",
+          "detail": "Further confirmed movement is needed before this layer changes in the cockpit."
+        },
+        {
+          "status": "next",
+          "title": "Choose restructure model",
+          "detail": "Full replacement, partial replacement or hybrid structure remains under discussion."
+        },
+        {
+          "status": "next",
+          "title": "Remove annual cash bleed",
+          "detail": "Target outcome is no excessive fixed-income bleed before stage liquidity is unlocked."
+        }
+      ],
+      "source": "22 Jun Sally knowledge benchmark from Lei between-meeting update",
+      "source_date": "2026-06-22",
+      "source_event_date": "2026-06-22",
+      "sally_benchmark_date": "2026-06-22",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "structure_north_star"
+    }
+  ]
+}
