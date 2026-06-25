@@ -1,6 +1,6 @@
 # Release Notes - v1-2026-06-25-sally-post-pcg-refresh
 
-Status: local draft for Lei review  
+Status: preview deployment package, awaiting Lei sign-off after preview  
 Prepared by: Scott  
 Source intelligence: Sally Sharp  
 Sally benchmark date: 25 June 2026  

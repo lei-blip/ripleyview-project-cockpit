@@ -1664,6 +1664,118 @@ body[data-view="northstar"] .score-strip {
   line-height: 1.48;
 }
 
+.benchmark-bridge {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 14px;
+  padding: 16px 18px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(251, 250, 244, 0.82)),
+    rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+}
+
+.benchmark-bridge-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.benchmark-bridge-head > div {
+  min-width: 0;
+}
+
+.benchmark-bridge-head h2 {
+  font-size: clamp(24px, 1.9vw, 34px);
+}
+
+.benchmark-bridge-head > p {
+  max-width: 56ch;
+  margin: 2px 0 0;
+  color: #394036;
+  font-size: 14px;
+  line-height: 1.48;
+}
+
+.benchmark-pill-row,
+.benchmark-card-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.benchmark-pill-row {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.benchmark-pill,
+.benchmark-card {
+  min-width: 0;
+  padding: 14px 15px;
+  background: rgba(255, 253, 248, 0.92);
+  border: 1px solid rgba(66, 79, 62, 0.14);
+  border-radius: var(--radius);
+}
+
+.benchmark-pill span,
+.benchmark-card span {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.benchmark-pill strong,
+.benchmark-card strong {
+  display: block;
+  color: var(--green-800);
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.08;
+}
+
+.benchmark-pill p,
+.benchmark-card p,
+.benchmark-archive-note {
+  margin: 10px 0 0;
+  color: #394036;
+  font-size: 13px;
+  line-height: 1.42;
+}
+
+.benchmark-card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.benchmark-card.benchmark-closed {
+  background: linear-gradient(145deg, rgba(232, 237, 228, 0.92), rgba(255, 255, 255, 0.94));
+}
+
+.benchmark-card.benchmark-raised {
+  background: linear-gradient(145deg, rgba(251, 237, 220, 0.92), rgba(255, 255, 255, 0.94));
+  border-color: rgba(200, 118, 38, 0.2);
+}
+
+.benchmark-card.benchmark-uncertain {
+  background: linear-gradient(145deg, rgba(247, 231, 229, 0.94), rgba(255, 255, 255, 0.94));
+  border-color: rgba(163, 60, 50, 0.18);
+}
+
+.benchmark-card.benchmark-improving {
+  background: linear-gradient(145deg, rgba(241, 209, 158, 0.2), rgba(255, 255, 255, 0.94));
+}
+
+.benchmark-archive-note {
+  margin-top: 0;
+}
+
 .command-meta-strip {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));

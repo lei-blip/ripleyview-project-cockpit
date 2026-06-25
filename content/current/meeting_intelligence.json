@@ -26,6 +26,48 @@
       "value": "Sharper diagnosis must become named artefacts, including Newport threshold proof, before next week."
     }
   ],
+  "benchmark_window": {
+    "kicker": "Benchmark movement",
+    "title": "The cockpit should show what moved since the last approved benchmark.",
+    "intro": "This is the project-memory bridge between the 22 Jun Sally sync release and Sally's 25 Jun post-PCG benchmark. It makes the carry-through visible instead of expecting Lei or the team to remember it unaided.",
+    "current_benchmark": {
+      "label": "Current benchmark",
+      "value": "25 Jun 2026 Sally post-PCG benchmark",
+      "note": "Retained internal PCG review, action register, email evidence layer and Newport structure meeting."
+    },
+    "prior_benchmark": {
+      "label": "Prior benchmark",
+      "value": "22 Jun 2026 Sally sync release",
+      "note": "Ad hoc benchmark prepared before the 25 Jun internal PCG cycle sharpened the live blockers."
+    },
+    "archive_note": "Historical benchmark states remain archived in content snapshots so closure, ageing and recycled issues can be checked against the prior approved package."
+  },
+  "movement_since_prior": [
+    {
+      "tone": "closed",
+      "label": "Closed / banked",
+      "title": "Old pressure was taken out where the project had genuinely moved.",
+      "body": "NAP submission and payment stayed banked, simple BG scans stayed closed, and street-lighting softened toward archive-only treatment instead of remaining falsely red."
+    },
+    {
+      "tone": "raised",
+      "label": "Sharpened / raised",
+      "title": "Stage 3, Golding and ecology all became more exact.",
+      "body": "The week replaced broad status language with one Dean artefact, one integrated Golding brief requirement, and one written ecology-path consequence test."
+    },
+    {
+      "tone": "uncertain",
+      "label": "Still uncertain",
+      "title": "The cockpit now names what is unresolved instead of bluffing certainty.",
+      "body": "Dean acceptance, Golding brief completion, written BG status, ecology note timing and Newport threshold mechanics still need proof before they can be treated as controlled."
+    },
+    {
+      "tone": "improving",
+      "label": "Control signal",
+      "title": "Accountability improved, especially through Zoltan, but the standard is still being forced into place.",
+      "body": "The meeting meaning was not only harder pressure. It also showed that reinforced accountability is starting to change behaviour, which matters if the next cycle converts that uplift into visible proof."
+    }
+  ],
   "meetings": [
     {
       "id": "meeting_1",

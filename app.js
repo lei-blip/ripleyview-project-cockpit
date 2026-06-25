@@ -287,10 +287,57 @@ function commandReadCards(read) {
       <span class="command-card-mark">${escapeHtml(index + 1)}</span>
       <div>
         <strong>${escapeHtml(label)}</strong>
-        <p>${escapeHtml(fallback[index])}</p>
+        <p>${escapeHtml(questions[index] || fallback[index])}</p>
       </div>
     </article>
   `).join("");
+}
+
+function benchmarkToneClass(tone) {
+  if (tone === "closed") return "benchmark-closed";
+  if (tone === "raised") return "benchmark-raised";
+  if (tone === "uncertain") return "benchmark-uncertain";
+  if (tone === "improving") return "benchmark-improving";
+  return "";
+}
+
+function renderBenchmarkBridge() {
+  const bridge = meetingIntelligence.benchmark_window || {};
+  const movement = meetingIntelligence.movement_since_prior || [];
+  if (!bridge.title && !movement.length) return "";
+
+  const benchmarks = [bridge.current_benchmark, bridge.prior_benchmark].filter(Boolean);
+
+  return `
+    <section class="benchmark-bridge" aria-labelledby="benchmarkBridgeTitle">
+      <div class="benchmark-bridge-head">
+        <div>
+          <p class="context-line">${escapeHtml(bridge.kicker || "Benchmark movement")}</p>
+          <h2 id="benchmarkBridgeTitle">${escapeHtml(bridge.title || "What changed since the prior benchmark")}</h2>
+        </div>
+        <p>${escapeHtml(bridge.intro || "")}</p>
+      </div>
+      <div class="benchmark-pill-row">
+        ${benchmarks.map((item) => `
+          <article class="benchmark-pill">
+            <span>${escapeHtml(item.label)}</span>
+            <strong>${escapeHtml(item.value)}</strong>
+            <p>${escapeHtml(item.note || "")}</p>
+          </article>
+        `).join("")}
+      </div>
+      <div class="benchmark-card-grid">
+        ${movement.map((item) => `
+          <article class="benchmark-card ${benchmarkToneClass(item.tone)}">
+            <span>${escapeHtml(item.label)}</span>
+            <strong>${escapeHtml(item.title)}</strong>
+            <p>${escapeHtml(item.body)}</p>
+          </article>
+        `).join("")}
+      </div>
+      ${bridge.archive_note ? `<p class="benchmark-archive-note">${escapeHtml(bridge.archive_note)}</p>` : ""}
+    </section>
+  `;
 }
 
 function commandAssetIcon(icon) {
@@ -500,6 +547,8 @@ function renderDashboard() {
           <p>${escapeHtml(read.body)}</p>
         </div>
       </article>
+
+      ${renderBenchmarkBridge()}
 
       <div class="command-main-grid">
         <section class="command-read-stack" aria-label="Current command read">
@@ -854,6 +903,8 @@ function renderMeetings() {
       <p class="section-intro">${escapeHtml(heading.intro)}</p>
       ${summaryMarkup(summary)}
     </section>
+
+    ${renderBenchmarkBridge()}
 
     <section class="meeting-cycle">
       ${meetings.map((meeting) => `

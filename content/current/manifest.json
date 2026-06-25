@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0.0",
   "release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
-  "release_status": "live_published",
+  "release_status": "staging_preview",
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "source_date": "2026-06-25",
   "source_event_date": "2026-06-25",
   "sally_benchmark_date": "2026-06-25",
   "draft_prepared_date": "2026-06-25",
-  "published_date": "2026-06-25",
+  "published_date": "",
   "last_updated": "2026-06-25",
   "update_type": "post_meeting",
   "content_files": {

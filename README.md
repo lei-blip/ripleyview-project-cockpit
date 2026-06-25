@@ -25,14 +25,8 @@ release-ready.
 ## Folder Structure
 
 ```text
-index.html
-  Static cockpit entry point served from the repository root.
-
-app.js / styles.css
-  Cockpit behaviour and visual system.
-
-assets/ and team/
-  Packaged fonts, imagery, logo and team photos used by the cockpit.
+app/
+  Static cockpit app.
 
 content/current/
   Approved local current content loaded by the app.
@@ -59,8 +53,11 @@ publishing/
 - Read-only cockpit.
 - No database.
 - No editing interface.
-- Run through local HTTP or server hosting. Do not open `index.html` directly through `file://`, because the cockpit loads modular JSON content through the manifest.
-- Required logos, fonts and images are packaged inside `assets/` and `team/` so the cockpit repo is self-contained for preview deployment.
+- Run through local HTTP or server hosting. Do not open `app/index.html`
+  directly through `file://`, because the cockpit loads modular JSON content
+  through the manifest.
+- Required logos, fonts and images are packaged inside `app/assets/` so the
+  cockpit folder is self-contained for preview deployment.
 - No direct live publishing without Lei's approval.
 - No silent overwrite of current content.
 - No content update from Scott's memory alone.

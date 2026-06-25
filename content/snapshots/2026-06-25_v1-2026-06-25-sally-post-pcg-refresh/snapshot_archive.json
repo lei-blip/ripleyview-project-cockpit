@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "archive_type": "cockpit_current_snapshot",
+  "archived_at": "2026-06-25T08:32:52Z",
+  "archive_reason": "Before v1-2026-06-25-sally-post-pcg-refresh preview sync",
+  "snapshot_name": "2026-06-25_v1-2026-06-25-sally-post-pcg-refresh",
+  "source_directory": "content/current",
+  "archived_release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
+  "archived_release_status": "live_published",
+  "archived_source_date": "2026-06-25",
+  "archived_last_updated": "2026-06-25",
+  "archived_update_type": "post_meeting"
+}

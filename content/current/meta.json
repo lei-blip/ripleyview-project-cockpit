@@ -4,7 +4,7 @@
   "product": "RipleyView Project Cockpit",
   "mantra": "If people could see what I see, the project would move differently.",
   "release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
-  "release_status": "live_published",
+  "release_status": "staging_preview",
   "source_layer": {
     "label": "Sally knowledge benchmark",
     "date": "25 Jun 2026",
@@ -14,7 +14,7 @@
   "source_event_date": "2026-06-25",
   "sally_benchmark_date": "2026-06-25",
   "draft_prepared_date": "2026-06-25",
-  "published_date": "2026-06-25",
+  "published_date": "",
   "view_config": {
     "dashboard": {
       "pageContext": "Ripley View project control",
