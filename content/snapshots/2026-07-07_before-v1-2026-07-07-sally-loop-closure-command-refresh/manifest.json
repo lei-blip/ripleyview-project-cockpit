@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
+  "release_status": "staging_preview",
+  "project": "Ripley View",
+  "product": "RipleyView Project Cockpit",
+  "source_date": "2026-06-25",
+  "source_event_date": "2026-06-25",
+  "sally_benchmark_date": "2026-06-25",
+  "draft_prepared_date": "2026-06-25",
+  "published_date": "",
+  "last_updated": "2026-06-25",
+  "update_type": "post_meeting",
+  "content_files": {
+    "cover": "./cover.json",
+    "meta": "./meta.json",
+    "command_view": "./command_view.json",
+    "northern_stars": "./northern_stars.json",
+    "sally_read": "./sally_read.json",
+    "pressure_queue": "./pressure_queue.json",
+    "control_lanes": "./control_lanes.json",
+    "proof_ledger": "./proof_ledger.json",
+    "meeting_intelligence": "./meeting_intelligence.json",
+    "team_read": "./team_read.json"
+  }
+}

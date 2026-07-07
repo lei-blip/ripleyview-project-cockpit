@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "section": "meeting_intelligence",
+  "update_type": "post_meeting",
+  "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
+  "source_date": "2026-06-25",
+  "source_event_date": "2026-06-25",
+  "sally_benchmark_date": "2026-06-25",
+  "visibility": "project_team",
+  "heading": {
+    "kicker": "Source layer",
+    "title": "This update comes from the 25 Jun internal PCG cycle.",
+    "intro": "The cockpit truth date has moved from Sally's 22 Jun ad hoc benchmark to the retained 25 Jun internal post-PCG review, supported by the internal action register, the 18-25 Jun email evidence layer, and the retained 24 Jun Newport structure meeting."
+  },
+  "summary": [
+    {
+      "label": "Latest source",
+      "value": "Sally knowledge benchmark on 25 Jun 2026, including the retained 24 Jun Newport structure meeting."
+    },
+    {
+      "label": "Prior baseline",
+      "value": "22 Jun Sally sync benchmark and current cockpit release."
+    },
+    {
+      "label": "Next cycle test",
+      "value": "Sharper diagnosis must become named artefacts, including Newport threshold proof, before next week."
+    }
+  ],
+  "benchmark_window": {
+    "kicker": "Benchmark movement",
+    "title": "The cockpit should show what moved since the last approved benchmark.",
+    "intro": "This is the project-memory bridge between the 22 Jun Sally sync release and Sally's 25 Jun post-PCG benchmark. It makes the carry-through visible instead of expecting Lei or the team to remember it unaided.",
+    "current_benchmark": {
+      "label": "Current benchmark",
+      "value": "25 Jun 2026 Sally post-PCG benchmark",
+      "note": "Retained internal PCG review, action register, email evidence layer and Newport structure meeting."
+    },
+    "prior_benchmark": {
+      "label": "Prior benchmark",
+      "value": "22 Jun 2026 Sally sync release",
+      "note": "Ad hoc benchmark prepared before the 25 Jun internal PCG cycle sharpened the live blockers."
+    },
+    "archive_note": "Historical benchmark states remain archived in content snapshots so closure, ageing and recycled issues can be checked against the prior approved package."
+  },
+  "movement_since_prior": [
+    {
+      "tone": "closed",
+      "label": "Closed / banked",
+      "title": "Old pressure was taken out where the project had genuinely moved.",
+      "body": "NAP submission and payment stayed banked, simple BG scans stayed closed, and street-lighting softened toward archive-only treatment instead of remaining falsely red."
+    },
+    {
+      "tone": "raised",
+      "label": "Sharpened / raised",
+      "title": "Stage 3, Golding and ecology all became more exact.",
+      "body": "The week replaced broad status language with one Dean artefact, one integrated Golding brief requirement, and one written ecology-path consequence test."
+    },
+    {
+      "tone": "uncertain",
+      "label": "Still uncertain",
+      "title": "The cockpit now names what is unresolved instead of bluffing certainty.",
+      "body": "Dean acceptance, Golding brief completion, written BG status, ecology note timing and Newport threshold mechanics still need proof before they can be treated as controlled."
+    },
+    {
+      "tone": "improving",
+      "label": "Control signal",
+      "title": "Accountability improved, especially through Zoltan, but the standard is still being forced into place.",
+      "body": "The meeting meaning was not only harder pressure. It also showed that reinforced accountability is starting to change behaviour, which matters if the next cycle converts that uplift into visible proof."
+    }
+  ],
+  "meetings": [
+    {
+      "id": "meeting_1",
+      "date": "22 Jun",
+      "title": "Sally / Scott ad hoc benchmark",
+      "type": "Sally benchmark",
+      "summary": "Closed old NAP and BG scan pressure and elevated protected plants into the cockpit.",
+      "risk": "That benchmark was sharper than 18 Jun, but still pre-25 Jun PCG.",
+      "source": "22 Jun Sally sync pack",
+      "source_date": "2026-06-22",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-06-22",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_2",
+      "date": "23 Jun",
+      "title": "Golding tender-pricing review",
+      "type": "Meeting / review",
+      "summary": "Sharpened the Golding challenge position and pushed pricing, programme and ecology into one internal-control stream.",
+      "risk": "Without one integrated brief, the team can still arrive at the next Golding discussion fragmented.",
+      "source": "23 Jun review referenced in 25 Jun post-PCG note",
+      "source_date": "2026-06-23",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_3",
+      "date": "24 Jun",
+      "title": "Newport / NPW Fund One restructure meeting",
+      "type": "Strategic capital meeting",
+      "summary": "Moved the structure discussion from a narrow June distribution problem to an accrued-value plus redemption-first candidate model, with Newport still needing to confirm the legal threshold.",
+      "risk": "Do not overstate this as a closed restructure; vote, trustee, disclosure, accounting and compliance mechanics still need Newport / adviser confirmation.",
+      "source": "24 Jun Newport executive summary and scope-clarification note",
+      "source_date": "2026-06-24",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_4",
+      "date": "25 Jun",
+      "title": "Internal weekly PCG",
+      "type": "Read AI retained review",
+      "summary": "A stronger control meeting that turned several vague blockers into exact missing artefacts and recognised accountability improvement under heavier reinforcement.",
+      "risk": "Progress still exceeds closure; the next test is whether sharper diagnosis becomes proof.",
+      "source": "25 Jun internal PCG post-meeting review",
+      "source_date": "2026-06-25",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_5",
+      "date": "18-25 Jun",
+      "title": "Ripley View email evidence layer",
+      "type": "Email verification",
+      "summary": "Cross-checked Dean / UES, Golding, MNG, Peter Lovegrove, Ryan / drilling, Jason / CAD and ecology threads.",
+      "risk": "Several items improved, but the email layer still shows where advice, issued packs or final artefacts are missing.",
+      "source": "18-25 Jun email review cited in 25 Jun post-PCG note",
+      "source_date": "2026-06-25",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_items": [
+    {
+      "id": "closed_1",
+      "title": "NAP submission and payment step banked",
+      "body": "The NAP has been submitted and paid. Keep receipt / issue as a watch, but do not drag the preparation step back into red pressure.",
+      "source": "25 Jun internal PCG post-meeting review",
+      "source_date": "2026-06-25",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "closed_2",
+      "title": "Street-lighting item now looks archivable",
+      "body": "Street-lighting / Arcadis should remain only as an evidence-check row unless the file set later proves otherwise.",
+      "source": "25 Jun internal action register and post-PCG review",
+      "source_date": "2026-06-25",
+      "confidence": "medium",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    },
+    {
+      "id": "closed_3",
+      "title": "Simple BG scans stay out of open pressure",
+      "body": "The broader BG swap remains live, but the basic scan collection step should remain closed as its own proof item.",
+      "source": "25 Jun post-PCG review and prior 22 Jun benchmark continuity",
+      "source_date": "2026-06-25",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting",
+      "last_updated": "2026-06-25",
+      "fact_or_interpretation": "interpretation",
+      "sensitive": false
+    }
+  ],
+  "closed_cycle_heading": {
+    "kicker": "Closed / softened / banked",
+    "title": "This cycle's movement"
+  },
+  "next_meeting_test": {
+    "kicker": "Next meeting test",
+    "title": "What should not come back soft",
+    "items": [
+      "Stage 3 should return as a Dean package result or same-day escalation, not a broad Dean delay story.",
+      "Golding should return as one internal brief before the next external session.",
+      "Ecology should return as a written path and programme consequence, not just a survey update.",
+      "Fisher Road should return as advice or fallback position, not 'still chasing'.",
+      "The accountability improvement should be visible in proof, not only in tone."
+      ,
+      "The Newport structure thesis should return as one checked mechanism path, not a vague restructure label."
+    ]
+  }
+}

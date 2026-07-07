@@ -1,39 +1,39 @@
 {
   "schema_version": "1.0.0",
   "section": "sally_read",
-  "update_type": "post_meeting",
-  "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-  "source_date": "2026-06-25",
-  "source_event_date": "2026-06-25",
-  "sally_benchmark_date": "2026-06-25",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
   "visibility": "project_team",
   "diagnosis": {
-    "kicker": "Virtual Sally's current read",
-    "title": "The project is learning faster. The red items are still red until evidenced.",
-    "body": "Virtual Sally's 25 Jun benchmark is stronger than the 22 Jun sync because the project now understands more clearly what kind of closure is missing. Stage 3 is no longer broad Dean chasing, Golding is no longer a generic contractor problem, and ecology is no longer background noise. The next step is to turn that sharper diagnosis into one named artefact, one owner, one date and one escalation path."
+    "kicker": "Virtual Sally’s current read",
+    "title": "Loop maturity is now the operating test.",
+    "body": "The project is moving, but 2 Jul changed the standard. Better diagnosis is no longer the point; the point is whether every live item has a response path, escalation, replacement, written return artefact or close-out proof."
   },
   "warning": {
     "kicker": "Live pressure point",
-    "title": "Progress is improving. Closure still needs to catch up.",
-    "body": "The accountability standard is improving under Lei's heavier reinforcement, especially in Zoltan's close-out and communication discipline. That matters. But several items still come through as movement without one final artefact, so the cockpit should not overstate control yet.",
+    "title": "Ampflo timing turned electrical readiness into a red item.",
+    "body": "The 10 August earliest-start advice is not a small scheduling note. It can affect Stage 4-8 design synchronisation unless an earlier or parallel answer is found.",
     "sensitive": false,
     "visibility": "project_team"
   },
   "briefing_strip": [
     {
       "label": "What improved",
-      "title": "Stage 3, Golding and the records structure all became more concrete.",
-      "body": "The NAP has been submitted and paid, the Golding issue is sharper, and Zoltan's records/checklist structure is a real step away from personal memory as the operating system."
+      "title": "The team is seeing the control problem more clearly.",
+      "body": "Contractor optionality, ecology lanes and Stage 3 evidence are now being named more precisely."
     },
     {
       "label": "What rose",
-      "title": "Ecology is now a real programme-control item.",
-      "body": "The endangered-plant issue now needs a written path because it can affect clearing timing, Golding assumptions and the next contractor conversation."
+      "title": "Electrical timing and consultant handover are now red control issues.",
+      "body": "Ampflo timing and Sean / SCG technical alignment both affect whether Stage 4-8 readiness becomes controllable."
     },
     {
-      "label": "Sally's stance",
-      "title": "Recognise the improvement. Keep demanding visible proof.",
-      "body": "The right morale balance this week is positive but firm: good movement, especially from Zoltan, but not enough yet to let red items leave pressure without evidence."
+      "label": "Sally’s stance",
+      "title": "Positive, but sharper.",
+      "body": "Recognise improvement, then ask for the receipt. If there is no response, escalate, replace the path or record the blocker."
     }
   ]
 }

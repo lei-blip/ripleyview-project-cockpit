@@ -1,80 +1,80 @@
 {
   "schema_version": "1.0.0",
   "section": "command_view",
-  "update_type": "post_meeting",
-  "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-  "source_date": "2026-06-25",
-  "source_event_date": "2026-06-25",
-  "sally_benchmark_date": "2026-06-25",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
   "visibility": "project_team",
   "current_project_read": {
     "kicker": "Current project read",
-    "title": "Sharper diagnosis has arrived. Closure still has to catch up.",
-    "body": "The 25 Jun internal PCG was a stronger control meeting than 18 Jun because the project converted several vague blockers into exact missing artefacts. Stage 3 now turns on one Dean package, Golding now needs one internal brief, ecology is a live programme-control issue, and the accountability standard is improving under heavier reinforcement.",
+    "title": "The project is moving. The next control test is whether movement becomes proof.",
+    "body": "The 2 Jul internal PCG shifted the live read from diagnosis to loop maturity. Ampflo’s 10 August earliest-start advice now threatens Stage 4-8 design readiness unless an earlier or parallel electrical path is found. Ecology must stay split, contractor optionality must be protected, and Stage 3 needs one consolidated evidence trail rather than scattered partial movement.",
     "operating_questions": [
-      "Which exact artefact closes Stage 3 this week?",
-      "Has Golding been converted into one internal brief?",
-      "Can the team now state the ecology path in writing?",
-      "Which red item still lacks an escalation path?"
+      "What is the written response path to Ampflo’s 10 August timing?",
+      "Has protected-plant / clearing-permit status been converted into a written path?",
+      "Does Stage 3 now have one evidence trail across UU, NAP, bonding and Medha / Arcadis?",
+      "Which live item is still only chased rather than escalated, replaced or closed?"
     ]
   },
   "control_status": {
     "kicker": "Control status",
-    "title": "25 Jun Sally benchmark",
+    "title": "7 Jul Sally benchmark",
     "metric_labels": {
       "critical": "Red items requiring pressure",
       "evidence_due": "Open proof records",
       "northern_stars": "Northern Stars visible"
     },
-    "body": "The cockpit is only getting smarter if better diagnosis becomes better proof. This cycle's test is whether clarified issues now land as documents, advice, issued packs or visible escalation."
+    "body": "The cockpit is not treating movement as closure. The current standard is loop status: open, chased, no response, escalated, replaced or closed."
   },
   "north_star_signal": {
     "kicker": "North Star signal",
-    "title": "Stage 3 is narrower. Ecology and Golding now define the next confidence test.",
-    "body": "NAP submission and payment are banked, but Stage 3 still depends on the corrected Dean package. Construction readiness now depends on ecology realism, PMT consequence and whether Golding is controlled internally before the next external conversation.",
+    "title": "Stage 4-8 readiness now carries the loudest red signal.",
+    "body": "Stage 3 remains exposed until the evidence trail lands, but the new strategic pressure is Stage 4-8 readiness: electrical timing, ecology clarity, acoustic-wall interface, contractor optionality and consultant accountability all need written proof.",
     "action_label": "Open Northern Star"
   },
   "pressure_summary": {
     "kicker": "Executive pressure points",
     "title": "What needs pressure before the next cycle",
-    "body": "This is not the full action register. It is the small set of items where one missing artefact, one weak authority position or one passive carry-forward can still change settlement confidence, construction readiness or finance posture.",
+    "body": "This is not the full register. It is the short list where one delayed response, missing artefact or unsynchronised technical position can still affect settlement confidence, construction readiness or capital communication discipline.",
     "limit": 6
   },
   "meeting_prep_signals": {
     "kicker": "Meeting prep signals",
-    "title": "Use the cockpit to stop next week coming back soft.",
+    "title": "Use the cockpit to test loop maturity.",
     "questions": {
       "label": "Questions for next PCG",
       "items": [
-        "Has the Dean roads-and-stormwater package been accepted as submission-ready?",
-        "Is there now one internal Golding brief, not four fragmented threads?",
-        "Can the team state the ecology path, programme consequence and next written note?",
-        "Which repeated red item now has a real escalation path rather than another chase?"
+        "What is the earlier or parallel path for Ampflo / electrical masterplan work?",
+        "Can the team state the protected-plant permit position and clearing sequence in writing?",
+        "Has Golding been kept as one option inside a broader contractor strategy?",
+        "Is Sean aligned on the instruction, evidence base and external message before anything goes to consultants or authorities?"
       ]
     },
     "proof_gaps": {
       "label": "Proof gaps to test",
       "items": [
-        "Corrected Stage 3 Dean package",
-        "Golding internal control brief",
-        "Ecology survey/path note and programme consequence",
-        "Stage 1-3 BG status note and swap logic",
-        "Fisher Road advice trail or fallback position"
+        "Electrical masterplan response path",
+        "Protected-plant survey and permit view",
+        "Stage 3 consolidated evidence trail",
+        "Contractor-control brief with alternatives",
+        "Sean / SCG aligned written return and outbound position"
       ]
     },
     "ageing": {
       "label": "Items ageing across cycles",
       "items": [
-        "Critical repeat items still active: 5",
-        "Likely closed / archivable items retained for memory: 1",
-        "New control emphasis: accountability improvement under reinforcement",
-        "Top consequence risk: ecology pathway clarity"
+        "Stage 3 close-out has repeat-count pressure",
+        "Protected plants / clearing has moved to no-response risk",
+        "Fisher Road remains live until meeting outcome and design consequence are written",
+        "Investor communication remains internal until Newport approves the sequence"
       ]
     }
   },
   "team_focus": {
     "kicker": "Team focus",
-    "title": "Recognise the improvement. Keep pushing for proof."
+    "title": "Recognise improvement. Demand loop closure."
   },
   "recursive_pattern": {
     "kicker": "Recursive pattern",

@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "section": "northern_stars",
-  "update_type": "post_meeting",
-  "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-  "source_date": "2026-06-25",
-  "source_event_date": "2026-06-25",
-  "sally_benchmark_date": "2026-06-25",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
   "visibility": "project_team",
   "primer": {
     "kicker": "RipleyView vocabulary",
     "title": "Project Northern Star",
-    "body": "The 25 Jun benchmark keeps the rule unchanged: proof at the bottom must change confidence at the top. This cycle's shift is that Stage 3, Golding and ecology are now more specific, so the Northern Star layer should be more specific too.",
+    "body": "The 7 Jul benchmark keeps the cockpit hierarchy intact but changes the loudest signal: Stage 4-8 construction readiness is now exposed by Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant technical alignment.",
     "philosophy_tags": [
       "Strategic risk",
       "Proof movement",
@@ -18,8 +18,8 @@
       "Construction readiness",
       "Capital runway"
     ],
-    "side_title": "A sharper diagnosis matters.",
-    "side_body": "Only if it changes the star.",
+    "side_title": "Movement only matters when it lands.",
+    "side_body": "Proof changes the star.",
     "lane_tags": [
       "Revenue",
       "Construction",
@@ -30,7 +30,7 @@
   "detail_heading": {
     "kicker": "Unlock map",
     "title": "What Must Become True",
-    "body": "Each star expands into strategic context, current blocker, proof and sub-milestones. The 25 Jun refresh keeps the same hierarchy but replaces broad blocker language with the exact artefacts now missing."
+    "body": "Each star expands into strategic context, current blocker, proof and sub-milestones. The 7 Jul refresh distinguishes operational proof from sensitive capital communication work."
   },
   "read_layer": {
     "how_to_read": {
@@ -40,23 +40,23 @@
     },
     "current_hierarchy": {
       "kicker": "Current hierarchy",
-      "title": "Revenue still first. Construction readiness now depends on ecology realism and cleaner control discipline.",
+      "title": "Stage 3 needs one evidence trail. Stage 4-8 now needs a faster readiness response.",
       "items": [
         {
           "title": "Near-term unlock",
-          "body": "Stage 3 settlement net of Stage 3B, now hinging on one Dean close-out artefact plus acoustic, bond and final submission proof."
+          "body": "Stage 3 settlement net of Stage 3B, now hinging on one consolidated evidence trail rather than scattered NAP, UU, bonding and Medha / Arcadis movement."
         },
         {
           "title": "Next delivery front",
-          "body": "Stages 4-8 construction readiness, now driven by ecology pathway clarity, PMT consequence, Fisher Road advice and contractor control quality."
+          "body": "Stages 4-8 construction readiness, now driven by electrical timing, ecology clarity, acoustic-wall interface, contractor optionality and consultant technical alignment."
         },
         {
           "title": "Capital runway",
-          "body": "Balance-land refinance / BG swap logic remains visible because the live Council / Westpac pathway is still practical and unfinished."
+          "body": "Balance-land refinance remains a capital runway item: legal documents are signed, but Labassa Capital's revised drawdown / cash-out position needs written resolution."
         },
         {
-          "title": "Capital structure",
-          "body": "Equity restructure is now an active strategic workstream after the 24 Jun Newport meeting, even though it is still not the immediate operating pressure of the 25 Jun cycle."
+          "title": "Equity restructure",
+          "body": "The restructuring direction is clearer, but tax, trustee, legal, accounting and investor-communication treatment remain verification gates."
         }
       ]
     }
@@ -68,51 +68,41 @@
       "status": "Exposed",
       "statusTone": "critical",
       "unlock": "Near-term title, settlement and cashflow unlock.",
-      "why": "The NAP submission/payment step is now banked, but Stage 3 confidence still depends on the corrected Dean roads-and-stormwater package, the accepted close-out path, acoustic-wall response, and clean remaining proof.",
-      "blocker": "The unresolved issue is no longer generic Stage 3 chasing. It is the corrected Dean package, plus final close-out evidence around acoustic response, bond path and submission readiness.",
-      "proof": "Updated Dean package accepted as submission-ready; NAP receipt/issue noted; acoustic-wall response or escalation path; and a lodged-ready Stage 3 close-out pack.",
-      "miniMilestone": "Turn Stage 3 from a broad workstream into one accepted package and one finished close-out path.",
-      "context": "The 25 Jun internal PCG materially advanced Stage 3 understanding. The live test is now whether the narrowed Dean artefact actually lands.",
+      "why": "Stage 3 remains a near-term cashflow unlock, but the proof still needs to land as one consolidated evidence trail across NAP / Urban Utilities, bonding, UCWB, Dean / UES and Medha / Arcadis.",
+      "blocker": "The blocker is not one conversation. It is the absence of one close-out evidence trail that shows what is lodged, paid, signed, accepted and still outstanding.",
+      "proof": "Final NAP / UU sequence, Medha / Arcadis bonding form sign-off, payment confirmation, BG / bonding logistics and a single Stage 3 evidence trail.",
+      "miniMilestone": "Turn Stage 3 from scattered close-out movement into one settlement-ready evidence chain.",
+      "context": "The 2 Jul PCG showed Stage 3 movement, including Dean / UU clarification, but Sally will not soften the star until the evidence trail is visible.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "NAP submitted and paid",
-          "detail": "The preparation step is no longer the blocker; future movement is receipt / issue and residual dependency confirmation."
-        },
-        {
-          "status": "banked",
-          "title": "Golding remaining-works program exists",
-          "detail": "The team now has a more concrete Stage 3 close-out picture than it had at the 22 Jun sync."
+          "title": "Dean / UU sequence clarified",
+          "detail": "The two-NAP issue and simple fee replacement are clearer, but this is movement rather than full closure."
         },
         {
           "status": "critical",
-          "title": "Dean corrected package",
-          "detail": "The exact roads-and-stormwater summary / schedule format is still needed for clean UCWB submission confidence."
+          "title": "Consolidated evidence trail",
+          "detail": "Stage 3 must show NAP, UU, bonding, Medha / Arcadis and payment proof in one chain."
         },
         {
           "status": "chasing",
-          "title": "Acoustic-wall response path",
-          "detail": "Craig / GC Civil still needs a response, meeting date or escalation route."
-        },
-        {
-          "status": "watch",
-          "title": "Stage 1-3 BG close-out logic",
-          "detail": "The Council / Westpac security pathway is clearer but still unfinished and should stay separate from Hembrow / Atrio release history."
+          "title": "Medha / Arcadis sign-off",
+          "detail": "Final bonding form sign-off remains a live close-out proof."
         },
         {
           "status": "next",
           "title": "Council seal, title, settlement",
-          "detail": "Once the package is accepted, move focus to lodgement, title registration and settlement readiness."
+          "detail": "Once the evidence trail lands, move focus to lodgement, title registration and settlement readiness."
         }
       ],
-      "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-      "source_date": "2026-06-25",
-      "source_event_date": "2026-06-25",
-      "sally_benchmark_date": "2026-06-25",
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "post_meeting",
-      "last_updated": "2026-06-25",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "revenue_north_star"
@@ -122,52 +112,57 @@
       "title": "Stages 4-8 construction readiness",
       "status": "Critical watch",
       "statusTone": "critical",
-      "unlock": "The western-end delivery front and early works pathway.",
-      "why": "The 25 Jun meeting confirmed that ecology is no longer a side issue. Construction readiness now turns on whether the ecology path becomes written and whether Golding, PMT consequence and Fisher Road are controlled as decision-ready artefacts.",
-      "blocker": "Ecology / endangered-plant path unresolved; Fisher Road advice still pending; PMT count and lot-yield consequence not yet written; and Golding still needs one integrated internal brief.",
-      "proof": "Survey result and ecology path note; Peter Lovegrove advice or fallback position; updated PMT / lot-yield note; and the internal Golding control brief.",
-      "miniMilestone": "Convert environmental, contractor and design uncertainty into one written control position before the next Golding and PCG cycle.",
-      "context": "The 25 Jun cycle did not make construction readiness safer by closing many items. It made it more governable by clarifying the exact missing artefacts and by elevating ecology to a live programme item.",
+      "unlock": "The western-end delivery front and early works sequence.",
+      "why": "Stage 4-8 readiness is now exposed by a sharper combination of Ampflo electrical timing, protected-plant / clearing uncertainty, Douglas Drive acoustic-wall ecology, contractor optionality and consultant technical alignment.",
+      "blocker": "Ampflo’s 10 August earliest-start advice; protected-plant / clearing permit uncertainty; acoustic-wall ecology corrections and programme consequence; risk of practical Golding dependency; and Sean / SCG work not yet gated by clear written accountability.",
+      "proof": "Earlier electrical response path or accepted programme effect; protected-plant survey and permit view; corrected Douglas Drive ecology report and programme consequence; contractor-control brief with alternatives; consultant fee / time commitment table; aligned written return and outbound positions for substantial Sean / SCG tasks.",
+      "miniMilestone": "Convert Stage 4-8 readiness from conversation into written response paths before the next design and contractor decisions harden.",
+      "context": "The 2 Jul PCG did not make Stage 4-8 safer by closing these items. It made the risk hierarchy clearer and more controllable.",
       "subMilestones": [
         {
-          "status": "banked",
-          "title": "Issue is now recognised properly",
-          "detail": "Ecology has crossed from background survey noise into programme-control territory."
+          "status": "critical",
+          "title": "Ampflo electrical response path",
+          "detail": "10 August is the current earliest-start advice unless an earlier or parallel path is found."
         },
         {
           "status": "critical",
-          "title": "Ecology pathway and programme consequence",
-          "detail": "The 1 Jul survey and follow-on memo need to produce a covered / permit-driven / unresolved position in writing."
-        },
-        {
-          "status": "critical",
-          "title": "Golding internal control brief",
-          "detail": "Pricing anomalies, permit dependencies, programme logic and ecology assumptions need one internal brief before the next Golding session."
-        },
-        {
-          "status": "chasing",
-          "title": "Fisher Road / draft-condition advice",
-          "detail": "The team needs Peter Lovegrove's view or a fallback internal position before the Tuesday 30 Jun meeting."
-        },
-        {
-          "status": "chasing",
-          "title": "PMT / lot-yield consequence",
-          "detail": "The latest CAD movement exists, but the actual lot-impact note still needs to land."
+          "title": "Protected plants / clearing permit",
+          "detail": "Survey result, permit view and consultant loop closure are needed before clearing assumptions can be trusted."
         },
         {
           "status": "watch",
-          "title": "Drilling economics",
-          "detail": "The work is moving toward decision-ready economics but has not yet produced the commercial lens."
+          "title": "Acoustic-wall ecology interface",
+          "detail": "Douglas Drive ecology now has a report, but correction and programme consequence sit with Stage 4-8 construction readiness rather than Stage 3 settlement."
+        },
+        {
+          "status": "critical",
+          "title": "Contractor optionality",
+          "detail": "Golding remains important, but alternate contractor appetite and control brief must preserve leverage."
+        },
+        {
+          "status": "chasing",
+          "title": "Fisher Road / Condition 22(a)",
+          "detail": "Draft wording and ICC meeting push are progress, but design consequence and meeting outcome still need proof."
+        },
+        {
+          "status": "watch",
+          "title": "Sewer alignment and offsets",
+          "detail": "Trenching versus boring, EPBC and offset consequences need a written options view."
+        },
+        {
+          "status": "watch",
+          "title": "Consultant commitments",
+          "detail": "Stages 5-8 need fee proposals, time commitments and delivery dates before civil base work outruns inputs."
         }
       ],
-      "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-      "source_date": "2026-06-25",
-      "source_event_date": "2026-06-25",
-      "sally_benchmark_date": "2026-06-25",
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "post_meeting",
-      "last_updated": "2026-06-25",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "construction_north_star"
@@ -175,44 +170,44 @@
     {
       "label": "Capital North Star",
       "title": "Balance-land refinance positioning",
-      "status": "Watch",
+      "status": "Active negotiation",
       "statusTone": "open",
-      "unlock": "Cash runway before full construction funding.",
-      "why": "The live capital issue in this cycle is not missing scans. It is whether the Stage 1-3 BG swap / reduction logic becomes a written, executable Council / Westpac pathway and whether residual bond visibility becomes cleaner.",
-      "blocker": "Written BG logistics note, reference set, Westpac / Council swap pathway and reduction-letter logic are still unfinished.",
-      "proof": "BG status note with counts and missing items, Council / Westpac swap path, and any accepted reduction-letter pathway.",
-      "miniMilestone": "Separate practical BG logistics from vague financial reassurance.",
-      "context": "The 25 Jun post-PCG review sharpened the distinction between the live Council / Westpac incomplete-works security item and the already-closed Hembrow / Atrio release matter.",
+      "unlock": "Labassa Capital balance-land refinance cash-out capacity and capital runway.",
+      "why": "The balance-land refinance is a separate capital runway item from the Newport / Ripley View Income Fund restructure. Legal documents are signed off, but Labassa Capital has changed the drawdown schedule and deferred cash-out until Stage 3 is settled.",
+      "blocker": "No cash-out is currently available until Jimmy / Lei and Labassa Capital settle the revised drawdown position, including what percentage of cash-out will be honoured, what remains undrawn, and whether undrawn amounts carry no interest.",
+      "proof": "Written Labassa Capital confirmation to Jimmy / Lei of the cash-out amount, timing, undrawn balance treatment and no-interest treatment on any undrawn amount.",
+      "miniMilestone": "Get the revised Labassa Capital drawdown position into writing so the refinance can be treated as real runway rather than assumed runway.",
+      "context": "Latest position: Labassa Capital appears prepared to honour some cash-out but not to the full extent. The nitty-gritty now matters: release percentage, remaining undrawn balance, timing after Stage 3 and interest treatment.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "BG scans no longer stand as the open issue",
-          "detail": "The simple scans should remain closed as a separate proof item."
+          "title": "Legal documents signed off",
+          "detail": "The legal-document step for the balance-land refinance is no longer the live blocker."
         },
         {
           "status": "critical",
-          "title": "Stage 1-3 BG status note",
-          "detail": "The team still needs one written note covering counts, gaps, swap logic and next appointment steps."
+          "title": "Drawdown schedule revised",
+          "detail": "Labassa Capital has deferred the cash-out position until Stage 3 settlement, so the cash runway cannot be assumed until the revised mechanics are confirmed."
         },
         {
-          "status": "watch",
-          "title": "Residual bond visibility",
-          "detail": "The bond picture is improving structurally but is still not fully legible in one place."
+          "status": "chasing",
+          "title": "Partial cash-out negotiation",
+          "detail": "Jimmy / Lei are working through whether Labassa Capital will release a percentage of the cash-out and leave the balance undrawn."
         },
         {
-          "status": "watch",
-          "title": "Broader refinance runway",
-          "detail": "The finance layer remains visible, but no new structure movement was confirmed in the 25 Jun cycle."
+          "status": "critical",
+          "title": "Undrawn-interest treatment",
+          "detail": "Any undrawn portion needs written confirmation that interest will not be charged until actually drawn."
         }
       ],
-      "source": "25 Jun internal PCG post-meeting review, internal action register, and 18-25 Jun email evidence",
-      "source_date": "2026-06-25",
-      "source_event_date": "2026-06-25",
-      "sally_benchmark_date": "2026-06-25",
-      "confidence": "medium",
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "post_meeting",
-      "last_updated": "2026-06-25",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "capital_north_star"
@@ -220,46 +215,41 @@
     {
       "label": "Structure North Star",
       "title": "Equity restructure to stop liquidity bleed",
-      "status": "Watch",
+      "status": "Needs verification",
       "statusTone": "open",
       "unlock": "Fund One behaviour that follows project liquidity rather than fixed payment dates.",
-      "why": "The 24 Jun Newport meeting sharpened the candidate structure model: move Fund One from fixed six-monthly distribution pressure toward accrued-value plus progressive redemption mechanics. That is real strategic movement, but the legal threshold and implementation path remain unresolved.",
-      "blocker": "Newport still needs to confirm whether the change is a narrower distribution-frequency / redemption-mechanics pathway or a fuller Fund One restructure, and what vote, trustee, disclosure, accounting and compliance steps apply.",
-      "proof": "Written Newport / adviser pathway confirming the correct mechanism, approvals and communication path for an accrued-value plus redemption-first Fund One model.",
-      "miniMilestone": "Turn the structure issue from a vague restructure idea into one verified Newport implementation path.",
-      "context": "The cockpit should now show that the structure problem has a clearer candidate model, while still making it explicit that Fund Two is only timing support and not proof by itself.",
+      "why": "The commercial structure is clearer: move legacy Fund One away from fixed distribution pressure toward capitalised NAV / redemption mechanics. The implementation still depends on Newport, trustee, tax, accounting and legal confirmation.",
+      "blocker": "Formal resolution wording, June distribution tax treatment, present-entitlement risk, and Fund Two preferred-return / loan-security mechanics.",
+      "proof": "Gavin / Newport confirmation of the formal process; accountant / tax adviser confirmation; legal confirmation of Fund Two security and return mechanics; investor communication sequence.",
+      "miniMilestone": "Turn the restructure from commercial logic into an approved trustee communication and execution path.",
+      "context": "This is real strategic work, but not dashboard-safe beyond Lei-only context until the formal position is ready.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "Problem diagnosed",
-          "detail": "Fixed-income cashflow remains misaligned with a slower authority-led development pace."
+          "title": "Commercial logic clarified",
+          "detail": "Capital rotation means using project cash flow and external capital to progressively redeem existing Fund One units."
         },
         {
-          "status": "watch",
-          "title": "Candidate model sharpened",
-          "detail": "The leading concept is now accrued return recognised through unit value with future cash applied as progressive redemption rather than ordinary fixed distributions."
+          "status": "verify",
+          "title": "Formal notice mechanics",
+          "detail": "Resolution remains Fund One mechanics only; explanatory memorandum carries capital-rotation logic."
         },
         {
-          "status": "critical",
-          "title": "Newport threshold check",
-          "detail": "Gavin / Newport still need to confirm whether this is a narrower mechanics change or a full Fund One restructure, and what approval path applies."
-        },
-        {
-          "status": "next",
-          "title": "Implementation path and investor optics",
-          "detail": "Once the threshold is known, the team needs one clean pathway covering accrued-value treatment, redemption cadence, communication logic and Fund Two's timing-support role."
+          "status": "verify",
+          "title": "Fund Two structure",
+          "detail": "Loan/security over Class D and investor preferred-return language require legal/tax/accounting confirmation."
         }
       ],
-      "source": "24 Jun Newport / NPW restructure meeting, 24 Jun Newport scope-clarification note, and 25 Jun Sally benchmarked project knowledge",
-      "source_date": "2026-06-25",
-      "source_event_date": "2026-06-24",
-      "sally_benchmark_date": "2026-06-25",
-      "confidence": "medium",
-      "visibility": "project_team",
-      "update_type": "post_meeting",
-      "last_updated": "2026-06-25",
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
+      "visibility": "lei_only",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
       "fact_or_interpretation": "strategic_judgement",
-      "sensitive": false,
+      "sensitive": true,
       "id": "structure_north_star"
     }
   ]

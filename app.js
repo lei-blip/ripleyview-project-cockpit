@@ -301,12 +301,30 @@ function benchmarkToneClass(tone) {
   return "";
 }
 
+function benchmarkPillItems(bridge) {
+  const normalise = (item, fallbackLabel) => {
+    if (!item) return null;
+    if (typeof item === "string") return { label: fallbackLabel, value: item };
+    if (typeof item !== "object") return null;
+    const label = item.label || fallbackLabel;
+    const value = item.value || item.date || item.title || "";
+    const note = item.note || item.body || "";
+    if (!label && !value && !note) return null;
+    return { label, value, note };
+  };
+
+  return [
+    normalise(bridge.prior_benchmark, "Prior benchmark"),
+    normalise(bridge.current_benchmark, "Current benchmark")
+  ].filter((item) => item && (item.label || item.value || item.note));
+}
+
 function renderBenchmarkBridge() {
   const bridge = meetingIntelligence.benchmark_window || {};
   const movement = meetingIntelligence.movement_since_prior || [];
   if (!bridge.title && !movement.length) return "";
 
-  const benchmarks = [bridge.current_benchmark, bridge.prior_benchmark].filter(Boolean);
+  const benchmarks = benchmarkPillItems(bridge);
 
   return `
     <section class="benchmark-bridge" aria-labelledby="benchmarkBridgeTitle">
@@ -317,7 +335,7 @@ function renderBenchmarkBridge() {
         </div>
         <p>${escapeHtml(bridge.intro || "")}</p>
       </div>
-      <div class="benchmark-pill-row">
+      ${benchmarks.length ? `<div class="benchmark-pill-row">
         ${benchmarks.map((item) => `
           <article class="benchmark-pill">
             <span>${escapeHtml(item.label)}</span>
@@ -325,7 +343,7 @@ function renderBenchmarkBridge() {
             <p>${escapeHtml(item.note || "")}</p>
           </article>
         `).join("")}
-      </div>
+      </div>` : ""}
       <div class="benchmark-card-grid">
         ${movement.map((item) => `
           <article class="benchmark-card ${benchmarkToneClass(item.tone)}">

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "archive_type": "cockpit_current_snapshot",
+  "archived_at": "2026-07-07T05:21:06.352Z",
+  "archive_reason": "Before",
+  "snapshot_name": "2026-07-07_before-v1-2026-07-07-sally-loop-closure-command-refresh",
+  "source_directory": "content/current",
+  "archived_release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
+  "archived_release_status": "staging_preview",
+  "archived_source_date": "2026-06-25",
+  "archived_last_updated": "2026-06-25",
+  "archived_update_type": "post_meeting"
+}

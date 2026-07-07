@@ -3,91 +3,92 @@
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "mantra": "If people could see what I see, the project would move differently.",
-  "release_tag": "v1-2026-06-25-sally-post-pcg-refresh",
+  "release_tag": "v1-2026-07-07-sally-loop-closure-command-refresh",
   "release_status": "staging_preview",
   "source_layer": {
     "label": "Sally knowledge benchmark",
-    "date": "25 Jun 2026",
-    "note": "25 Jun internal PCG retained post-meeting review, durable action register, 18-25 Jun email evidence, and Scott/Sally sync"
+    "date": "7 Jul 2026",
+    "note": "2 Jul internal PCG retained post-meeting review, internal action register, 7 Jul Scott/Sally sync, and investor-communication timing judgement."
   },
-  "current_dashboard_date": "25 Jun 2026",
-  "source_event_date": "2026-06-25",
-  "sally_benchmark_date": "2026-06-25",
-  "draft_prepared_date": "2026-06-25",
+  "current_dashboard_date": "7 Jul 2026",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
+  "draft_prepared_date": "2026-07-07",
   "published_date": "",
   "view_config": {
     "dashboard": {
       "pageContext": "Ripley View project control",
       "pageTitle": "Project Command View",
       "heroKicker": "Sally Sharp",
-      "heroTitle": "Sharper diagnosis. Proof still outstanding.",
-      "heroBody": "Information benchmarked against Sally's project knowledge on 25 Jun 2026. The cockpit now reflects a stronger internal PCG cycle: Stage 3 is narrower and more governable, Golding needs one internal brief, ecology is a real programme issue, and the accountability standard is improving without yet being landed.",
+      "heroTitle": "The project is moving. The next control test is proof.",
+      "heroBody": "Information benchmarked against Sally's project knowledge on 7 Jul 2026. The 2 Jul PCG shifted the cockpit from sharper diagnosis to loop closure: Ampflo timing is now a critical Stage 4-8 design-readiness risk, acoustic-wall ecology sits with construction readiness, contractor optionality must be protected, and investor communication stays internal until Newport's sequence is settled.",
       "meterLabel": "Control confidence",
-      "meterValue": "Improving",
-      "meterFill": "76%"
+      "meterValue": "Sharper, exposed",
+      "meterFill": "74%"
     },
     "northstar": {
       "pageContext": "Strategic milestone layer",
       "pageTitle": "Strategic Milestone Layer",
       "heroKicker": "RipleyView vocabulary",
-      "heroTitle": "Sharper proof should now move the next few stars.",
-      "heroBody": "The 25 Jun benchmark keeps the hierarchy intact but rewrites the live blockers: Stage 3 depends on one Dean artefact, construction readiness depends on ecology realism and PMT consequence, and BG logistics remain practical rather than strategic theory.",
+      "heroTitle": "Stage 4-8 readiness now carries the loudest signal.",
+      "heroBody": "The 7 Jul benchmark keeps Stage 3 in evidence-trail mode, escalates Stage 4-8 readiness around Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant accountability, and separates Labassa Capital balance-land refinance from the equity restructure.",
       "meterLabel": "Strategic clarity",
-      "meterValue": "Sharper",
-      "meterFill": "78%"
+      "meterValue": "Escalated",
+      "meterFill": "80%"
     },
     "sally": {
       "pageContext": "Compounding project intelligence",
       "pageTitle": "Sally's Project Read",
       "heroKicker": "Virtual Sally live read",
-      "heroTitle": "The project is learning faster. The red items are still red until evidenced.",
-      "heroBody": "Virtual Sally's 25 Jun benchmark recognises real improvement, especially in Zoltan's close-out discipline and the meeting's sharper control posture. The next test is whether that sharper diagnosis becomes documents, notes, advice and proof before the next cycle.",
+      "heroTitle": "Loop maturity is now the operating test.",
+      "heroBody": "The team is improving, but the next lift is harder: every live item needs a response path, escalation, replacement, return artefact or close-out proof. Movement is no longer enough.",
       "meterLabel": "Live control test",
-      "meterValue": "25 Jun",
-      "meterFill": "87%"
+      "meterValue": "7 Jul",
+      "meterFill": "88%"
     },
     "actions": {
       "pageContext": "Red item control",
       "pageTitle": "Pressure Queue",
       "heroKicker": "Pressure queue",
-      "heroTitle": "The queue is now about exact missing artefacts, not generic follow-up.",
-      "heroBody": "The top queue has been reset against Sally's 25 Jun benchmark. Stage 3 Dean close-out, Golding internal control, ecology path, BG swap logistics and acoustic-wall response now define where waiting is most expensive.",
+      "heroTitle": "Waiting is now most expensive around electrical, ecology and evidence trails.",
+      "heroBody": "The top queue has been reset against Sally’s 7 Jul benchmark. Ampflo timing, protected plants, contractor optionality, Stage 3 evidence, Sean / SCG technical alignment and Labassa Capital drawdown confirmation now define the pressure map.",
       "meterLabel": "Critical load",
-      "meterValue": "5 red",
-      "meterFill": "63%"
+      "meterValue": "6 red",
+      "meterFill": "72%"
     },
     "workstreams": {
       "pageContext": "Lane control",
       "pageTitle": "Control Lanes",
       "heroKicker": "Operating lanes",
-      "heroTitle": "Stage 3 close-out, ecology, contractor control and securities are carrying the week.",
-      "heroBody": "The lane view now shows that Stage 3 and ecology have become more specific while Golding, Fisher Road, PMT consequence and BG logistics still need visible proof or escalation.",
+      "heroTitle": "Electrical timing, ecology split and contractor optionality are carrying the week.",
+      "heroBody": "The lane view now separates ecology risks, upgrades electrical readiness, splits balance-land refinance from equity restructure, and keeps capital communication internal rather than blending it into operational delivery.",
       "meterLabel": "Coverage",
-      "meterValue": "Mapped",
-      "meterFill": "82%"
+      "meterValue": "Re-ranked",
+      "meterFill": "84%"
     },
     "evidence": {
       "pageContext": "Evidence control",
       "pageTitle": "Proof Ledger",
       "heroKicker": "Proof ledger",
-      "heroTitle": "Shaper diagnosis only matters when the artefact lands.",
-      "heroBody": "The Proof Ledger now names the exact receipts that close Stage 3, unlock the next Golding discussion, clarify ecology, and stop repeated red items returning soft.",
+      "heroTitle": "Every live item needs the receipt that lets it leave pressure.",
+      "heroBody": "The Proof Ledger now names the response paths, survey outcomes, written gates, Labassa Capital drawdown confirmation and Newport-approved communication sequence needed before the cockpit can soften the red items.",
       "meterLabel": "Open evidence",
-      "meterValue": "10 due",
-      "meterFill": "73%"
+      "meterValue": "9 due",
+      "meterFill": "76%"
     },
     "meetings": {
       "pageContext": "Source layer",
       "pageTitle": "Meeting Intelligence",
       "heroKicker": "Source layer",
-      "heroTitle": "This refresh comes from the 25 Jun internal PCG cycle.",
-      "heroBody": "The cockpit has moved from the 22 Jun ad hoc benchmark to the 25 Jun retained post-PCG review, supported by the internal action register and the 18-25 Jun email layer.",
+      "heroTitle": "This refresh comes from the 2 Jul PCG and 7 Jul Scott/Sally sync.",
+      "heroBody": "The cockpit has moved from the 25 Jun benchmark to the 7 Jul command read, with capital communication risk kept internal until Newport’s sequence is approved.",
       "meterLabel": "Cycle quality",
-      "meterValue": "Post-PCG",
-      "meterFill": "81%"
+      "meterValue": "Command sync",
+      "meterFill": "83%"
     }
   },
   "counts": {
-    "closed_cycle": 3
-  }
+    "closed_cycle": 2
+  },
+  "last_updated": "2026-07-07"
 }
