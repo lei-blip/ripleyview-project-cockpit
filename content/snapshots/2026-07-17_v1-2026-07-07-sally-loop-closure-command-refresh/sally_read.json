@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "section": "sally_read",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
+  "visibility": "project_team",
+  "diagnosis": {
+    "kicker": "Virtual Sally’s current read",
+    "title": "Loop maturity is now the operating test.",
+    "body": "The project is moving, but 2 Jul changed the standard. Better diagnosis is no longer the point; the point is whether every live item has a response path, escalation, replacement, written return artefact or close-out proof."
+  },
+  "warning": {
+    "kicker": "Live pressure point",
+    "title": "Ampflo timing turned electrical readiness into a red item.",
+    "body": "The 10 August earliest-start advice is not a small scheduling note. It can affect Stage 4-8 design synchronisation unless an earlier or parallel answer is found.",
+    "sensitive": false,
+    "visibility": "project_team"
+  },
+  "briefing_strip": [
+    {
+      "label": "What improved",
+      "title": "The team is seeing the control problem more clearly.",
+      "body": "Contractor optionality, ecology lanes and Stage 3 evidence are now being named more precisely."
+    },
+    {
+      "label": "What rose",
+      "title": "Electrical timing and consultant handover are now red control issues.",
+      "body": "Ampflo timing and Sean / SCG technical alignment both affect whether Stage 4-8 readiness becomes controllable."
+    },
+    {
+      "label": "Sally’s stance",
+      "title": "Positive, but sharper.",
+      "body": "Recognise improvement, then ask for the receipt. If there is no response, escalate, replace the path or record the blocker."
+    }
+  ]
+}

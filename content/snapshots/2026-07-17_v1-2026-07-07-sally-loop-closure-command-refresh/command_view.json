@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "section": "command_view",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
+  "visibility": "project_team",
+  "current_project_read": {
+    "kicker": "Current project read",
+    "title": "The project is moving. The next control test is whether movement becomes proof.",
+    "body": "The 2 Jul internal PCG shifted the live read from diagnosis to loop maturity. Ampflo’s 10 August earliest-start advice now threatens Stage 4-8 design readiness unless an earlier or parallel electrical path is found. Ecology must stay split, contractor optionality must be protected, and Stage 3 needs one consolidated evidence trail rather than scattered partial movement.",
+    "operating_questions": [
+      "What is the written response path to Ampflo’s 10 August timing?",
+      "Has protected-plant / clearing-permit status been converted into a written path?",
+      "Does Stage 3 now have one evidence trail across UU, NAP, bonding and Medha / Arcadis?",
+      "Which live item is still only chased rather than escalated, replaced or closed?"
+    ]
+  },
+  "control_status": {
+    "kicker": "Control status",
+    "title": "7 Jul Sally benchmark",
+    "metric_labels": {
+      "critical": "Red items requiring pressure",
+      "evidence_due": "Open proof records",
+      "northern_stars": "Northern Stars visible"
+    },
+    "body": "The cockpit is not treating movement as closure. The current standard is loop status: open, chased, no response, escalated, replaced or closed."
+  },
+  "north_star_signal": {
+    "kicker": "North Star signal",
+    "title": "Stage 4-8 readiness now carries the loudest red signal.",
+    "body": "Stage 3 remains exposed until the evidence trail lands, but the new strategic pressure is Stage 4-8 readiness: electrical timing, ecology clarity, acoustic-wall interface, contractor optionality and consultant accountability all need written proof.",
+    "action_label": "Open Northern Star"
+  },
+  "pressure_summary": {
+    "kicker": "Executive pressure points",
+    "title": "What needs pressure before the next cycle",
+    "body": "This is not the full register. It is the short list where one delayed response, missing artefact or unsynchronised technical position can still affect settlement confidence, construction readiness or capital communication discipline.",
+    "limit": 6
+  },
+  "meeting_prep_signals": {
+    "kicker": "Meeting prep signals",
+    "title": "Use the cockpit to test loop maturity.",
+    "questions": {
+      "label": "Questions for next PCG",
+      "items": [
+        "What is the earlier or parallel path for Ampflo / electrical masterplan work?",
+        "Can the team state the protected-plant permit position and clearing sequence in writing?",
+        "Has Golding been kept as one option inside a broader contractor strategy?",
+        "Is Sean aligned on the instruction, evidence base and external message before anything goes to consultants or authorities?"
+      ]
+    },
+    "proof_gaps": {
+      "label": "Proof gaps to test",
+      "items": [
+        "Electrical masterplan response path",
+        "Protected-plant survey and permit view",
+        "Stage 3 consolidated evidence trail",
+        "Contractor-control brief with alternatives",
+        "Sean / SCG aligned written return and outbound position"
+      ]
+    },
+    "ageing": {
+      "label": "Items ageing across cycles",
+      "items": [
+        "Stage 3 close-out has repeat-count pressure",
+        "Protected plants / clearing has moved to no-response risk",
+        "Fisher Road remains live until meeting outcome and design consequence are written",
+        "Investor communication remains internal until Newport approves the sequence"
+      ]
+    }
+  },
+  "team_focus": {
+    "kicker": "Team focus",
+    "title": "Recognise improvement. Demand loop closure."
+  },
+  "recursive_pattern": {
+    "kicker": "Recursive pattern",
+    "title": "What Virtual Sally is watching",
+    "limit": 3
+  }
+}

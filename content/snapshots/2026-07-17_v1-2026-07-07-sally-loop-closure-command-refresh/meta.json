@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Ripley View",
+  "product": "RipleyView Project Cockpit",
+  "mantra": "If people could see what I see, the project would move differently.",
+  "release_tag": "v1-2026-07-07-sally-loop-closure-command-refresh",
+  "release_status": "staging_preview",
+  "source_layer": {
+    "label": "Sally knowledge benchmark",
+    "date": "7 Jul 2026",
+    "note": "2 Jul internal PCG retained post-meeting review, internal action register, 7 Jul Scott/Sally sync, and investor-communication timing judgement."
+  },
+  "current_dashboard_date": "7 Jul 2026",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
+  "draft_prepared_date": "2026-07-07",
+  "published_date": "",
+  "view_config": {
+    "dashboard": {
+      "pageContext": "Ripley View project control",
+      "pageTitle": "Project Command View",
+      "heroKicker": "Sally Sharp",
+      "heroTitle": "The project is moving. The next control test is proof.",
+      "heroBody": "Information benchmarked against Sally's project knowledge on 7 Jul 2026. The 2 Jul PCG shifted the cockpit from sharper diagnosis to loop closure: Ampflo timing is now a critical Stage 4-8 design-readiness risk, acoustic-wall ecology sits with construction readiness, contractor optionality must be protected, and investor communication stays internal until Newport's sequence is settled.",
+      "meterLabel": "Control confidence",
+      "meterValue": "Sharper, exposed",
+      "meterFill": "74%"
+    },
+    "northstar": {
+      "pageContext": "Strategic milestone layer",
+      "pageTitle": "Strategic Milestone Layer",
+      "heroKicker": "RipleyView vocabulary",
+      "heroTitle": "Stage 4-8 readiness now carries the loudest signal.",
+      "heroBody": "The 7 Jul benchmark keeps Stage 3 in evidence-trail mode, escalates Stage 4-8 readiness around Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant accountability, and separates Labassa Capital balance-land refinance from the equity restructure.",
+      "meterLabel": "Strategic clarity",
+      "meterValue": "Escalated",
+      "meterFill": "80%"
+    },
+    "sally": {
+      "pageContext": "Compounding project intelligence",
+      "pageTitle": "Sally's Project Read",
+      "heroKicker": "Virtual Sally live read",
+      "heroTitle": "Loop maturity is now the operating test.",
+      "heroBody": "The team is improving, but the next lift is harder: every live item needs a response path, escalation, replacement, return artefact or close-out proof. Movement is no longer enough.",
+      "meterLabel": "Live control test",
+      "meterValue": "7 Jul",
+      "meterFill": "88%"
+    },
+    "actions": {
+      "pageContext": "Red item control",
+      "pageTitle": "Pressure Queue",
+      "heroKicker": "Pressure queue",
+      "heroTitle": "Waiting is now most expensive around electrical, ecology and evidence trails.",
+      "heroBody": "The top queue has been reset against Sally’s 7 Jul benchmark. Ampflo timing, protected plants, contractor optionality, Stage 3 evidence, Sean / SCG technical alignment and Labassa Capital drawdown confirmation now define the pressure map.",
+      "meterLabel": "Critical load",
+      "meterValue": "6 red",
+      "meterFill": "72%"
+    },
+    "workstreams": {
+      "pageContext": "Lane control",
+      "pageTitle": "Control Lanes",
+      "heroKicker": "Operating lanes",
+      "heroTitle": "Electrical timing, ecology split and contractor optionality are carrying the week.",
+      "heroBody": "The lane view now separates ecology risks, upgrades electrical readiness, splits balance-land refinance from equity restructure, and keeps capital communication internal rather than blending it into operational delivery.",
+      "meterLabel": "Coverage",
+      "meterValue": "Re-ranked",
+      "meterFill": "84%"
+    },
+    "evidence": {
+      "pageContext": "Evidence control",
+      "pageTitle": "Proof Ledger",
+      "heroKicker": "Proof ledger",
+      "heroTitle": "Every live item needs the receipt that lets it leave pressure.",
+      "heroBody": "The Proof Ledger now names the response paths, survey outcomes, written gates, Labassa Capital drawdown confirmation and Newport-approved communication sequence needed before the cockpit can soften the red items.",
+      "meterLabel": "Open evidence",
+      "meterValue": "9 due",
+      "meterFill": "76%"
+    },
+    "meetings": {
+      "pageContext": "Source layer",
+      "pageTitle": "Meeting Intelligence",
+      "heroKicker": "Source layer",
+      "heroTitle": "This refresh comes from the 2 Jul PCG and 7 Jul Scott/Sally sync.",
+      "heroBody": "The cockpit has moved from the 25 Jun benchmark to the 7 Jul command read, with capital communication risk kept internal until Newport’s sequence is approved.",
+      "meterLabel": "Cycle quality",
+      "meterValue": "Command sync",
+      "meterFill": "83%"
+    }
+  },
+  "counts": {
+    "closed_cycle": 2
+  },
+  "last_updated": "2026-07-07"
+}

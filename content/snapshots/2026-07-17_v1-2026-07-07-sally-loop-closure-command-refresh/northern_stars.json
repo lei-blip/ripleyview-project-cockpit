@@ -1,0 +1,256 @@
+{
+  "schema_version": "1.0.0",
+  "section": "northern_stars",
+  "update_type": "ad_hoc_command",
+  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+  "source_date": "2026-07-07",
+  "source_event_date": "2026-07-02 / 2026-07-07",
+  "sally_benchmark_date": "2026-07-07",
+  "visibility": "project_team",
+  "primer": {
+    "kicker": "RipleyView vocabulary",
+    "title": "Project Northern Star",
+    "body": "The 7 Jul benchmark keeps the cockpit hierarchy intact but changes the loudest signal: Stage 4-8 construction readiness is now exposed by Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant technical alignment.",
+    "philosophy_tags": [
+      "Strategic risk",
+      "Proof movement",
+      "Revenue needle",
+      "Construction readiness",
+      "Capital runway"
+    ],
+    "side_title": "Movement only matters when it lands.",
+    "side_body": "Proof changes the star.",
+    "lane_tags": [
+      "Revenue",
+      "Construction",
+      "Capital",
+      "Structure"
+    ]
+  },
+  "detail_heading": {
+    "kicker": "Unlock map",
+    "title": "What Must Become True",
+    "body": "Each star expands into strategic context, current blocker, proof and sub-milestones. The 7 Jul refresh distinguishes operational proof from sensitive capital communication work."
+  },
+  "read_layer": {
+    "how_to_read": {
+      "kicker": "How to read this layer",
+      "title": "The cockpit reports proof. The Northern Star explains consequence.",
+      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, the balance-land finance runway or the equity restructure. A narrower blocker should create a narrower star blocker. A newly elevated programme issue should move the confidence signal above it."
+    },
+    "current_hierarchy": {
+      "kicker": "Current hierarchy",
+      "title": "Stage 3 needs one evidence trail. Stage 4-8 now needs a faster readiness response.",
+      "items": [
+        {
+          "title": "Near-term unlock",
+          "body": "Stage 3 settlement net of Stage 3B, now hinging on one consolidated evidence trail rather than scattered NAP, UU, bonding and Medha / Arcadis movement."
+        },
+        {
+          "title": "Next delivery front",
+          "body": "Stages 4-8 construction readiness, now driven by electrical timing, ecology clarity, acoustic-wall interface, contractor optionality and consultant technical alignment."
+        },
+        {
+          "title": "Capital runway",
+          "body": "Balance-land refinance remains a capital runway item: legal documents are signed, but Labassa Capital's revised drawdown / cash-out position needs written resolution."
+        },
+        {
+          "title": "Equity restructure",
+          "body": "The restructuring direction is clearer, but tax, trustee, legal, accounting and investor-communication treatment remain verification gates."
+        }
+      ]
+    }
+  },
+  "items": [
+    {
+      "label": "Revenue North Star",
+      "title": "Stage 3 settlement net of Stage 3B",
+      "status": "Exposed",
+      "statusTone": "critical",
+      "unlock": "Near-term title, settlement and cashflow unlock.",
+      "why": "Stage 3 remains a near-term cashflow unlock, but the proof still needs to land as one consolidated evidence trail across NAP / Urban Utilities, bonding, UCWB, Dean / UES and Medha / Arcadis.",
+      "blocker": "The blocker is not one conversation. It is the absence of one close-out evidence trail that shows what is lodged, paid, signed, accepted and still outstanding.",
+      "proof": "Final NAP / UU sequence, Medha / Arcadis bonding form sign-off, payment confirmation, BG / bonding logistics and a single Stage 3 evidence trail.",
+      "miniMilestone": "Turn Stage 3 from scattered close-out movement into one settlement-ready evidence chain.",
+      "context": "The 2 Jul PCG showed Stage 3 movement, including Dean / UU clarification, but Sally will not soften the star until the evidence trail is visible.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Dean / UU sequence clarified",
+          "detail": "The two-NAP issue and simple fee replacement are clearer, but this is movement rather than full closure."
+        },
+        {
+          "status": "critical",
+          "title": "Consolidated evidence trail",
+          "detail": "Stage 3 must show NAP, UU, bonding, Medha / Arcadis and payment proof in one chain."
+        },
+        {
+          "status": "chasing",
+          "title": "Medha / Arcadis sign-off",
+          "detail": "Final bonding form sign-off remains a live close-out proof."
+        },
+        {
+          "status": "next",
+          "title": "Council seal, title, settlement",
+          "detail": "Once the evidence trail lands, move focus to lodgement, title registration and settlement readiness."
+        }
+      ],
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "revenue_north_star"
+    },
+    {
+      "label": "Construction North Star",
+      "title": "Stages 4-8 construction readiness",
+      "status": "Critical watch",
+      "statusTone": "critical",
+      "unlock": "The western-end delivery front and early works sequence.",
+      "why": "Stage 4-8 readiness is now exposed by a sharper combination of Ampflo electrical timing, protected-plant / clearing uncertainty, Douglas Drive acoustic-wall ecology, contractor optionality and consultant technical alignment.",
+      "blocker": "Ampflo’s 10 August earliest-start advice; protected-plant / clearing permit uncertainty; acoustic-wall ecology corrections and programme consequence; risk of practical Golding dependency; and Sean / SCG work not yet gated by clear written accountability.",
+      "proof": "Earlier electrical response path or accepted programme effect; protected-plant survey and permit view; corrected Douglas Drive ecology report and programme consequence; contractor-control brief with alternatives; consultant fee / time commitment table; aligned written return and outbound positions for substantial Sean / SCG tasks.",
+      "miniMilestone": "Convert Stage 4-8 readiness from conversation into written response paths before the next design and contractor decisions harden.",
+      "context": "The 2 Jul PCG did not make Stage 4-8 safer by closing these items. It made the risk hierarchy clearer and more controllable.",
+      "subMilestones": [
+        {
+          "status": "critical",
+          "title": "Ampflo electrical response path",
+          "detail": "10 August is the current earliest-start advice unless an earlier or parallel path is found."
+        },
+        {
+          "status": "critical",
+          "title": "Protected plants / clearing permit",
+          "detail": "Survey result, permit view and consultant loop closure are needed before clearing assumptions can be trusted."
+        },
+        {
+          "status": "watch",
+          "title": "Acoustic-wall ecology interface",
+          "detail": "Douglas Drive ecology now has a report, but correction and programme consequence sit with Stage 4-8 construction readiness rather than Stage 3 settlement."
+        },
+        {
+          "status": "critical",
+          "title": "Contractor optionality",
+          "detail": "Golding remains important, but alternate contractor appetite and control brief must preserve leverage."
+        },
+        {
+          "status": "chasing",
+          "title": "Fisher Road / Condition 22(a)",
+          "detail": "Draft wording and ICC meeting push are progress, but design consequence and meeting outcome still need proof."
+        },
+        {
+          "status": "watch",
+          "title": "Sewer alignment and offsets",
+          "detail": "Trenching versus boring, EPBC and offset consequences need a written options view."
+        },
+        {
+          "status": "watch",
+          "title": "Consultant commitments",
+          "detail": "Stages 5-8 need fee proposals, time commitments and delivery dates before civil base work outruns inputs."
+        }
+      ],
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "construction_north_star"
+    },
+    {
+      "label": "Capital North Star",
+      "title": "Balance-land refinance positioning",
+      "status": "Active negotiation",
+      "statusTone": "open",
+      "unlock": "Labassa Capital balance-land refinance cash-out capacity and capital runway.",
+      "why": "The balance-land refinance is a separate capital runway item from the Newport / Ripley View Income Fund restructure. Legal documents are signed off, but Labassa Capital has changed the drawdown schedule and deferred cash-out until Stage 3 is settled.",
+      "blocker": "No cash-out is currently available until Jimmy / Lei and Labassa Capital settle the revised drawdown position, including what percentage of cash-out will be honoured, what remains undrawn, and whether undrawn amounts carry no interest.",
+      "proof": "Written Labassa Capital confirmation to Jimmy / Lei of the cash-out amount, timing, undrawn balance treatment and no-interest treatment on any undrawn amount.",
+      "miniMilestone": "Get the revised Labassa Capital drawdown position into writing so the refinance can be treated as real runway rather than assumed runway.",
+      "context": "Latest position: Labassa Capital appears prepared to honour some cash-out but not to the full extent. The nitty-gritty now matters: release percentage, remaining undrawn balance, timing after Stage 3 and interest treatment.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Legal documents signed off",
+          "detail": "The legal-document step for the balance-land refinance is no longer the live blocker."
+        },
+        {
+          "status": "critical",
+          "title": "Drawdown schedule revised",
+          "detail": "Labassa Capital has deferred the cash-out position until Stage 3 settlement, so the cash runway cannot be assumed until the revised mechanics are confirmed."
+        },
+        {
+          "status": "chasing",
+          "title": "Partial cash-out negotiation",
+          "detail": "Jimmy / Lei are working through whether Labassa Capital will release a percentage of the cash-out and leave the balance undrawn."
+        },
+        {
+          "status": "critical",
+          "title": "Undrawn-interest treatment",
+          "detail": "Any undrawn portion needs written confirmation that interest will not be charged until actually drawn."
+        }
+      ],
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
+      "id": "capital_north_star"
+    },
+    {
+      "label": "Structure North Star",
+      "title": "Equity restructure to stop liquidity bleed",
+      "status": "Needs verification",
+      "statusTone": "open",
+      "unlock": "Fund One behaviour that follows project liquidity rather than fixed payment dates.",
+      "why": "The commercial structure is clearer: move legacy Fund One away from fixed distribution pressure toward capitalised NAV / redemption mechanics. The implementation still depends on Newport, trustee, tax, accounting and legal confirmation.",
+      "blocker": "Formal resolution wording, June distribution tax treatment, present-entitlement risk, and Fund Two preferred-return / loan-security mechanics.",
+      "proof": "Gavin / Newport confirmation of the formal process; accountant / tax adviser confirmation; legal confirmation of Fund Two security and return mechanics; investor communication sequence.",
+      "miniMilestone": "Turn the restructure from commercial logic into an approved trustee communication and execution path.",
+      "context": "This is real strategic work, but not dashboard-safe beyond Lei-only context until the formal position is ready.",
+      "subMilestones": [
+        {
+          "status": "banked",
+          "title": "Commercial logic clarified",
+          "detail": "Capital rotation means using project cash flow and external capital to progressively redeem existing Fund One units."
+        },
+        {
+          "status": "verify",
+          "title": "Formal notice mechanics",
+          "detail": "Resolution remains Fund One mechanics only; explanatory memorandum carries capital-rotation logic."
+        },
+        {
+          "status": "verify",
+          "title": "Fund Two structure",
+          "detail": "Loan/security over Class D and investor preferred-return language require legal/tax/accounting confirmation."
+        }
+      ],
+      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
+      "source_date": "2026-07-07",
+      "source_event_date": "2026-07-02 / 2026-07-07",
+      "sally_benchmark_date": "2026-07-07",
+      "confidence": "medium-high",
+      "visibility": "lei_only",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-07-07",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": true,
+      "id": "structure_north_star"
+    }
+  ]
+}

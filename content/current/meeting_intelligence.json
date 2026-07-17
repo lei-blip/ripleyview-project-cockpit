@@ -1,161 +1,158 @@
 {
   "schema_version": "1.0.0",
   "section": "meeting_intelligence",
-  "update_type": "ad_hoc_command",
-  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-  "source_date": "2026-07-07",
-  "source_event_date": "2026-07-02 / 2026-07-07",
-  "sally_benchmark_date": "2026-07-07",
+  "update_type": "post_meeting_command_refresh",
+  "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence; Lei 17 Jul two-stage capital / JV revenue-share briefing",
+  "source_date": "2026-07-17",
+  "source_event_date": "2026-07-16 / 2026-07-17",
+  "sally_benchmark_date": "2026-07-17",
   "visibility": "project_team",
   "heading": {
     "kicker": "Source layer",
-    "title": "This update comes from the 2 Jul PCG and 7 Jul Scott/Sally sync.",
-    "intro": "The cockpit truth date moves from Sally’s 25 Jun benchmark to her 7 Jul command read. The capital communication item is deliberately visibility-restricted."
+    "title": "This refresh combines the 16 Jul project-control meetings with Lei's 17 Jul capital-structure briefing.",
+    "intro": "The cockpit truth date moves from Sally's 7 Jul benchmark to her approved 16 Jul post-meeting read. Meeting movement is separated from written or statutory closure."
   },
   "summary": [
     {
       "label": "Latest source",
-      "value": "Sally knowledge benchmark on 7 Jul 2026."
+      "value": "Sally knowledge benchmark on 17 Jul 2026."
     },
     {
       "label": "Prior baseline",
-      "value": "25 Jun cockpit benchmark and current staging preview."
+      "value": "7 Jul local-review cockpit."
     },
     {
       "label": "Visibility limit",
-      "value": "Capital / investor communication remains Lei-only pending Newport approval."
+      "value": "Individual performance and unverified contract interpretation remain Lei-only."
     }
   ],
   "benchmark_window": {
     "kicker": "Benchmark window",
-    "title": "25 Jun to 7 Jul command sync",
-    "intro": "The update compares the 25 Jun cockpit to the 2 Jul retained internal PCG and 7 Jul investor-communication timing judgement.",
-    "current_benchmark": "7 Jul 2026",
-    "prior_benchmark": "25 Jun 2026",
-    "archive_note": "25 Jun current content was archived before this local refresh."
+    "title": "7 Jul to 17 Jul command refresh",
+    "intro": "The update combines the 16 Jul Golding/internal PCG source layer with Lei's 17 Jul distinction between stopping Fund One leakage and separately restoring depleted capital.",
+    "current_benchmark": "17 Jul 2026",
+    "prior_benchmark": "7 Jul 2026",
+    "archive_note": "No archive or current-content replacement has occurred; this is a dated local draft."
   },
   "movement_since_prior": [
     {
       "tone": "raised",
-      "label": "Raised",
-      "title": "Ampflo timing is now a critical Stage 4-8 readiness risk.",
-      "body": "The 2 Jul post-meeting email evidence put the electrical masterplan revision into red pressure because 10 August may be too late unless an earlier path exists."
-    },
-    {
-      "tone": "raised",
-      "label": "Split",
-      "title": "Ecology now has multiple lanes.",
-      "body": "Protected plants / clearing permit, Douglas Drive acoustic-wall ecology and KFF offset review should not be collapsed into one environmental line."
+      "label": "Reframed",
+      "title": "Ampflo is now a scope-and-programme control issue.",
+      "body": "New proposals are paused pending reconciliation with the signed 2025 CSA; Ampflo acceptance and progressive dates remain outstanding."
     },
     {
       "tone": "moved",
       "label": "Moved",
-      "title": "Contractor control became optionality control.",
-      "body": "The issue is not only Golding. It is preserving leverage and alternate contractor paths before the next procurement move."
+      "title": "Golding tender control became specific.",
+      "body": "Rates, provisional sums, topsoil, mulch, environmental responsibility and sequencing were tested, but no written return has landed."
+    },
+    {
+      "tone": "moved",
+      "label": "Banked",
+      "title": "Parallel design progress became written behaviour.",
+      "body": "Zoltan instructed Tract to proceed with Stage 5A/5B street trees and manage later electrical changes as a variation."
+    },
+    {
+      "tone": "raised",
+      "label": "Still exposed",
+      "title": "Critical receipts remain absent.",
+      "body": "Clearing, Fisher Road, Stage 4C and Stage 5A/5B cannot soften on verbal timing alone."
     },
     {
       "tone": "restricted",
-      "label": "Restricted",
-      "title": "Capital communication is real but not dashboard-safe.",
-      "body": "Lei’s 7 Jul judgement is that a standalone investor project update may invite liquidity questions before the restructure sequence is ready."
+      "label": "Lei-only",
+      "title": "The Structure Star now has two capital phases.",
+      "body": "Fund Two may stop further leakage; a separate JV revenue-share raise is proposed to restore depleted capital and reduce related-party loans, subject to full modelling and adviser review."
     }
   ],
   "meetings": [
     {
-      "id": "meeting_2026-07-02",
-      "date": "2 Jul 2026",
+      "id": "meeting_2026-07-16_golding",
+      "date": "16 Jul 2026",
+      "title": "Golding tender review",
+      "type": "Read AI / signed-off Sally conversion",
+      "summary": "The team tested rates, provisional sums, topsoil, mulch, environmental assumptions, acoustic-wall access and sequencing in detail.",
+      "risk": "Constructive acknowledgement is not a tender amendment; written commercial and methodology returns remain open.",
+      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
+      "source_date": "2026-07-16",
+      "source_event_date": "2026-07-16",
+      "sally_benchmark_date": "2026-07-16",
+      "confidence": "medium-high",
+      "visibility": "project_team",
+      "update_type": "post_meeting_command_refresh",
+      "last_updated": "2026-07-17",
+      "fact_or_interpretation": "fact",
+      "sensitive": false
+    },
+    {
+      "id": "meeting_2026-07-16_internal_pcg",
+      "date": "16 Jul 2026",
       "title": "Internal weekly PCG",
       "type": "Read AI / retained Sally post-meeting review",
-      "summary": "The meeting exposed the need for stronger loop closure, Sean / SCG technical alignment, contractor optionality, ecology lane separation and response to Ampflo’s 10 August electrical timing.",
-      "risk": "Movement must become written artefacts; consultant silence cannot remain normal.",
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "summary": "The team paused Ampflo proposals pending CSA reconciliation, reinforced parallel progress and converted Stage 3, drilling and submission issues into more specific proof asks.",
+      "risk": "Critical receipts, programmes and comparison artefacts remain absent.",
+      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
+      "source_date": "2026-07-16",
+      "source_event_date": "2026-07-16",
+      "sally_benchmark_date": "2026-07-16",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
+      "update_type": "post_meeting_command_refresh",
+      "last_updated": "2026-07-17",
       "fact_or_interpretation": "fact",
       "sensitive": false
     },
     {
-      "id": "sync_2026-07-07",
-      "date": "7 Jul 2026",
+      "id": "sync_2026-07-17",
+      "date": "17 Jul 2026",
       "title": "Scott / Sally cockpit sync",
-      "type": "Ad hoc command sync",
-      "summary": "Sally and Scott reconciled the 2 Jul PCG and 7 Jul investor-communication judgement into a cockpit update proposal.",
-      "risk": "Capital strategy must remain internal until Newport approves investor communication.",
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "type": "Post-meeting command sync",
+      "summary": "Sally and Scott reconciled the signed-off review into a source-controlled cockpit update direction.",
+      "risk": "No current overwrite or publication is approved by the sync itself.",
+      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
+      "source_date": "2026-07-16",
+      "source_event_date": "2026-07-16",
+      "sally_benchmark_date": "2026-07-16",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
+      "update_type": "post_meeting_command_refresh",
+      "last_updated": "2026-07-17",
       "fact_or_interpretation": "fact",
       "sensitive": false
     },
     {
-      "id": "communication_2026-07-07",
-      "date": "7 Jul 2026",
-      "title": "Investor update timing judgement",
-      "type": "Lei direct strategic update",
-      "summary": "A standalone project update may create liquidity and distribution questions before the restructure position is ready. If the restructure direction can settle quickly, one integrated project + fund update is cleaner.",
-      "risk": "Not capital-partner-visible until Newport approves sequence.",
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "id": "briefing_2026-07-17_capital",
+      "date": "17 Jul 2026",
+      "title": "Lei capital-structure briefing",
+      "type": "Direct strategic briefing",
+      "summary": "Lei separated stopping Fund One leakage from restoring depleted capital and proposed testing a JV revenue-share top-up raise to reduce related-party loans.",
+      "risk": "Concept only: no quantified gap, modelled waterfall, term sheet or adviser validation yet.",
+      "source": "Lei direct two-stage capital / JV revenue-share briefing, 17 Jul 2026",
+      "source_date": "2026-07-17",
+      "source_event_date": "2026-07-17",
+      "sally_benchmark_date": "2026-07-17",
       "confidence": "medium",
       "visibility": "lei_only",
       "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
-      "fact_or_interpretation": "strategic_judgement",
+      "last_updated": "2026-07-17",
+      "fact_or_interpretation": "lei_proposed_structure",
       "sensitive": true
     }
   ],
-  "closed_cycle_items": [
-    {
-      "id": "closed_1",
-      "title": "Loop-status field added to the control pack",
-      "body": "The 2 Jul pack created the loop-status language Sally now wants carried into the cockpit: open, chased, no response, escalated, replaced, closed.",
-      "source": "2 Jul internal PCG post-meeting review",
-      "source_date": "2026-07-07",
-      "confidence": "medium-high",
-      "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
-      "fact_or_interpretation": "fact",
-      "sensitive": false
-    },
-    {
-      "id": "closed_2",
-      "title": "Douglas Drive report received but not fully closed",
-      "body": "Report receipt is banked, but correction, Paul review and VMP / programme consequence remain live.",
-      "source": "2 Jul internal PCG post-meeting review",
-      "source_date": "2026-07-07",
-      "confidence": "medium-high",
-      "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
-      "fact_or_interpretation": "fact",
-      "sensitive": false
-    }
-  ],
+  "closed_cycle_items": [],
   "closed_cycle_heading": {
-    "kicker": "Closed / banked this cycle",
-    "title": "Only bank what has evidence."
+    "kicker": "Banked movement",
+    "title": "Bank progress in the source read, not as unresolved pressure."
   },
   "next_meeting_test": {
     "kicker": "Next meeting test",
-    "title": "Make every live item declare its loop status.",
+    "title": "Ask for the artefact before accepting the status.",
     "items": [
-      "No consultant silence accepted without escalation or replacement.",
-      "No substantial Sean / SCG technical position without an agreed instruction, evidence base and outbound message.",
-      "No ecology item reported without its lane.",
-      "No Stage 3 item called closed without receipt, sign-off, payment or lodgement proof."
+      "No Ampflo signature without written scope reconciliation and programme.",
+      "No Golding commercial movement without the written return.",
+      "No permit or submission called lodged without a receipt.",
+      "No consultant called mobilised without a start and next deliverable."
     ]
   }
 }

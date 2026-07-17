@@ -3,92 +3,91 @@
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
   "mantra": "If people could see what I see, the project would move differently.",
-  "release_tag": "v1-2026-07-07-sally-loop-closure-command-refresh",
+  "release_tag": "v1-2026-07-17-post-pcg-capital-structure-refresh",
   "release_status": "staging_preview",
   "source_layer": {
     "label": "Sally knowledge benchmark",
-    "date": "7 Jul 2026",
-    "note": "2 Jul internal PCG retained post-meeting review, internal action register, 7 Jul Scott/Sally sync, and investor-communication timing judgement."
+    "date": "17 Jul 2026",
+    "note": "16 Jul Golding/internal PCG source layer plus Lei's 17 Jul two-stage capital and JV revenue-share restructure briefing."
   },
-  "current_dashboard_date": "7 Jul 2026",
-  "source_event_date": "2026-07-02 / 2026-07-07",
-  "sally_benchmark_date": "2026-07-07",
-  "draft_prepared_date": "2026-07-07",
+  "current_dashboard_date": "17 Jul 2026",
+  "source_event_date": "2026-07-16 / 2026-07-17",
+  "sally_benchmark_date": "2026-07-17",
+  "draft_prepared_date": "2026-07-17",
   "published_date": "",
   "view_config": {
     "dashboard": {
       "pageContext": "Ripley View project control",
       "pageTitle": "Project Command View",
       "heroKicker": "Sally Sharp",
-      "heroTitle": "The project is moving. The next control test is proof.",
-      "heroBody": "Information benchmarked against Sally's project knowledge on 7 Jul 2026. The 2 Jul PCG shifted the cockpit from sharper diagnosis to loop closure: Ampflo timing is now a critical Stage 4-8 design-readiness risk, acoustic-wall ecology sits with construction readiness, contractor optionality must be protected, and investor communication stays internal until Newport's sequence is settled.",
+      "heroTitle": "Commercial challenge improved. The next control test is written proof.",
+      "heroBody": "Information benchmarked against Sally's project knowledge on 17 Jul 2026. Operationally, Ampflo, Golding, clearing and lodgement proof remain the immediate gates. Lei's separate capital briefing now distinguishes stopping Fund One leakage from restoring depleted capital through a proposed, still-unverified JV revenue-share raise.",
       "meterLabel": "Control confidence",
-      "meterValue": "Sharper, exposed",
-      "meterFill": "74%"
+      "meterValue": "Sharper, still exposed",
+      "meterFill": "76%"
     },
     "northstar": {
       "pageContext": "Strategic milestone layer",
       "pageTitle": "Strategic Milestone Layer",
       "heroKicker": "RipleyView vocabulary",
-      "heroTitle": "Stage 4-8 readiness now carries the loudest signal.",
-      "heroBody": "The 7 Jul benchmark keeps Stage 3 in evidence-trail mode, escalates Stage 4-8 readiness around Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant accountability, and separates Labassa Capital balance-land refinance from the equity restructure.",
+      "heroTitle": "Stage 4-8 leads operational pressure; the Structure Star now has two distinct capital phases.",
+      "heroBody": "The 17 Jul benchmark keeps Stage 4-8 at Critical watch and reframes equity structure as two jobs: stop further Fund One leakage, then raise separately modelled JV capital to restore the depleted base and reduce related-party loans.",
       "meterLabel": "Strategic clarity",
-      "meterValue": "Escalated",
-      "meterFill": "80%"
+      "meterValue": "Two-stage structure",
+      "meterFill": "82%"
     },
     "sally": {
       "pageContext": "Compounding project intelligence",
       "pageTitle": "Sally's Project Read",
       "heroKicker": "Virtual Sally live read",
-      "heroTitle": "Loop maturity is now the operating test.",
-      "heroBody": "The team is improving, but the next lift is harder: every live item needs a response path, escalation, replacement, return artefact or close-out proof. Movement is no longer enough.",
+      "heroTitle": "Same-day decisions improved. Receipts and written returns must now land.",
+      "heroBody": "Operational return artefacts remain the immediate test. At capital level, Fund Two may stop further leakage but does not replace capital already consumed; a separate JV revenue-share raise now requires economic and governance modelling.",
       "meterLabel": "Live control test",
-      "meterValue": "7 Jul",
-      "meterFill": "88%"
+      "meterValue": "17 Jul",
+      "meterFill": "90%"
     },
     "actions": {
       "pageContext": "Red item control",
       "pageTitle": "Pressure Queue",
       "heroKicker": "Pressure queue",
-      "heroTitle": "Waiting is now most expensive around electrical, ecology and evidence trails.",
-      "heroBody": "The top queue has been reset against Sally’s 7 Jul benchmark. Ampflo timing, protected plants, contractor optionality, Stage 3 evidence, Sean / SCG technical alignment and Labassa Capital drawdown confirmation now define the pressure map.",
+      "heroTitle": "Waiting is most expensive around Ampflo, clearing, contractor interfaces and lodgements.",
+      "heroBody": "The queue now follows the live-only register. It excludes closed and duplicate items and ranks the evidence gates that can still affect Stage 3 settlement or Stage 4-8 construction readiness.",
       "meterLabel": "Critical load",
       "meterValue": "6 red",
-      "meterFill": "72%"
+      "meterFill": "74%"
     },
     "workstreams": {
       "pageContext": "Lane control",
       "pageTitle": "Control Lanes",
       "heroKicker": "Operating lanes",
-      "heroTitle": "Electrical timing, ecology split and contractor optionality are carrying the week.",
-      "heroBody": "The lane view now separates ecology risks, upgrades electrical readiness, splits balance-land refinance from equity restructure, and keeps capital communication internal rather than blending it into operational delivery.",
+      "heroTitle": "Contract scope, contractor interfaces and authority proof are carrying the week.",
+      "heroBody": "The lane view now links each operational lane to its displayed pressure items while preserving live internal action IDs inside the records.",
       "meterLabel": "Coverage",
-      "meterValue": "Re-ranked",
-      "meterFill": "84%"
+      "meterValue": "Re-mapped",
+      "meterFill": "88%"
     },
     "evidence": {
       "pageContext": "Evidence control",
       "pageTitle": "Proof Ledger",
       "heroKicker": "Proof ledger",
-      "heroTitle": "Every live item needs the receipt that lets it leave pressure.",
-      "heroBody": "The Proof Ledger now names the response paths, survey outcomes, written gates, Labassa Capital drawdown confirmation and Newport-approved communication sequence needed before the cockpit can soften the red items.",
+      "heroTitle": "Movement leaves pressure only when the exact receipt lands.",
+      "heroBody": "The ledger names the Ampflo reconciliation, Golding return, joint wall methodology, permit and submission receipts, mobilisation matrix and decision packs still required.",
       "meterLabel": "Open evidence",
-      "meterValue": "9 due",
-      "meterFill": "76%"
+      "meterValue": "13 due",
+      "meterFill": "72%"
     },
     "meetings": {
       "pageContext": "Source layer",
       "pageTitle": "Meeting Intelligence",
       "heroKicker": "Source layer",
-      "heroTitle": "This refresh comes from the 2 Jul PCG and 7 Jul Scott/Sally sync.",
-      "heroBody": "The cockpit has moved from the 25 Jun benchmark to the 7 Jul command read, with capital communication risk kept internal until Newport’s sequence is approved.",
+      "heroTitle": "This refresh comes from the 16 Jul Golding review and internal PCG.",
+      "heroBody": "The meetings improved commercial challenge and parallel progress, but acknowledgements and verbal next-day dates remain open until written returns and receipts arrive.",
       "meterLabel": "Cycle quality",
-      "meterValue": "Command sync",
-      "meterFill": "83%"
+      "meterValue": "Post-PCG refresh",
+      "meterFill": "86%"
     }
   },
   "counts": {
-    "closed_cycle": 2
-  },
-  "last_updated": "2026-07-07"
+    "closed_cycle": 0
+  }
 }

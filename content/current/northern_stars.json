@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "section": "northern_stars",
-  "update_type": "ad_hoc_command",
-  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-  "source_date": "2026-07-07",
-  "source_event_date": "2026-07-02 / 2026-07-07",
-  "sally_benchmark_date": "2026-07-07",
+  "update_type": "post_meeting_command_refresh",
+  "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence; Lei 17 Jul two-stage capital / JV revenue-share briefing",
+  "source_date": "2026-07-17",
+  "source_event_date": "2026-07-16 / 2026-07-17",
+  "sally_benchmark_date": "2026-07-17",
   "visibility": "project_team",
   "primer": {
     "kicker": "RipleyView vocabulary",
     "title": "Project Northern Star",
-    "body": "The 7 Jul benchmark keeps the cockpit hierarchy intact but changes the loudest signal: Stage 4-8 construction readiness is now exposed by Ampflo timing, ecology lane separation, acoustic-wall interface, contractor optionality and consultant technical alignment.",
+    "body": "The 17 Jul benchmark keeps Stage 4-8 as the loudest operational signal and adds a sharper capital distinction: Fund Two can help stop further Fund One leakage, but a separate top-up raise is needed to restore the depleted capital base.",
     "philosophy_tags": [
       "Strategic risk",
       "Proof movement",
@@ -30,25 +30,25 @@
   "detail_heading": {
     "kicker": "Unlock map",
     "title": "What Must Become True",
-    "body": "Each star expands into strategic context, current blocker, proof and sub-milestones. The 7 Jul refresh distinguishes operational proof from sensitive capital communication work."
+    "body": "Each star shows the consequence of its underlying proof. The Structure Star now separates fund-mechanics repair from the proposed JV revenue-share capital raise needed to rebuild the equity base."
   },
   "read_layer": {
     "how_to_read": {
       "kicker": "How to read this layer",
       "title": "The cockpit reports proof. The Northern Star explains consequence.",
-      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, the balance-land finance runway or the equity restructure. A narrower blocker should create a narrower star blocker. A newly elevated programme issue should move the confidence signal above it."
+      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, capital runway or equity structure. The capital structure read now separates stopping leakage from replenishing capital already consumed."
     },
     "current_hierarchy": {
       "kicker": "Current hierarchy",
-      "title": "Stage 3 needs one evidence trail. Stage 4-8 now needs a faster readiness response.",
+      "title": "Stage 3 is narrower. Stage 4-8 now needs contractual answers, contractor methodology and receipts.",
       "items": [
         {
           "title": "Near-term unlock",
-          "body": "Stage 3 settlement net of Stage 3B, now hinging on one consolidated evidence trail rather than scattered NAP, UU, bonding and Medha / Arcadis movement."
+          "body": "Stage 3 settlement net of Stage 3B: cash component reported complete; FY27 notice, LandPartners/Jared source file, NAP timing and accurate security control remain."
         },
         {
           "title": "Next delivery front",
-          "body": "Stages 4-8 construction readiness, now driven by electrical timing, ecology clarity, acoustic-wall interface, contractor optionality and consultant technical alignment."
+          "body": "Stages 4-8 construction readiness: Ampflo reconciliation/programme, eastern clearing proof, Golding/acoustic methodology, statutory lodgements and consultant mobilisation."
         },
         {
           "title": "Capital runway",
@@ -56,7 +56,7 @@
         },
         {
           "title": "Equity restructure",
-          "body": "The restructuring direction is clearer, but tax, trustee, legal, accounting and investor-communication treatment remain verification gates."
+          "body": "Two-stage equity restructure: first stop further Fund One leakage; then quantify and restore the depleted capital base through a proposed JV revenue-share raise that reduces related-party loans."
         }
       ]
     }
@@ -68,41 +68,41 @@
       "status": "Exposed",
       "statusTone": "critical",
       "unlock": "Near-term title, settlement and cashflow unlock.",
-      "why": "Stage 3 remains a near-term cashflow unlock, but the proof still needs to land as one consolidated evidence trail across NAP / Urban Utilities, bonding, UCWB, Dean / UES and Medha / Arcadis.",
-      "blocker": "The blocker is not one conversation. It is the absence of one close-out evidence trail that shows what is lodged, paid, signed, accepted and still outstanding.",
-      "proof": "Final NAP / UU sequence, Medha / Arcadis bonding form sign-off, payment confirmation, BG / bonding logistics and a single Stage 3 evidence trail.",
-      "miniMilestone": "Turn Stage 3 from scattered close-out movement into one settlement-ready evidence chain.",
-      "context": "The 2 Jul PCG showed Stage 3 movement, including Dean / UU clarification, but Sally will not soften the star until the evidence trail is visible.",
+      "why": "Stage 3 remains the near-term cashflow unlock. The cash component is reported complete, but the remaining close-out controls are the FY27 infrastructure-charge notice decision, LandPartners/Jared source-file release, NAP timing and accurate security control.",
+      "blocker": "The remaining evidence is still fragmented across the FY27 notice decision, source file, NAP/UU sequence and security table.",
+      "proof": "Written FY27 recommendation and payment action, released source file, NAP timeframe, reconciled plan-sealing map and current security table.",
+      "miniMilestone": "Convert the reported cash movement into a settlement-ready remaining-actions pack.",
+      "context": "The 16 Jul PCG separated the reported paid cash component from the remaining Stage 3 controls. The star stays Exposed until the narrower evidence pack lands.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "Dean / UU sequence clarified",
-          "detail": "The two-NAP issue and simple fee replacement are clearer, but this is movement rather than full closure."
+          "title": "Cash component reported complete",
+          "detail": "Bank as reported movement; retain documentary proof in the ledger."
         },
         {
           "status": "critical",
-          "title": "Consolidated evidence trail",
-          "detail": "Stage 3 must show NAP, UU, bonding, Medha / Arcadis and payment proof in one chain."
+          "title": "FY27 notice and source file",
+          "detail": "LandPartners recommendation and Jared file release remain immediate controls."
         },
         {
           "status": "chasing",
-          "title": "Medha / Arcadis sign-off",
-          "detail": "Final bonding form sign-off remains a live close-out proof."
+          "title": "NAP and services date",
+          "detail": "Dean must provide a specific NAP timeframe and remaining services path."
         },
         {
           "status": "next",
-          "title": "Council seal, title, settlement",
-          "detail": "Once the evidence trail lands, move focus to lodgement, title registration and settlement readiness."
+          "title": "Security control and settlement map",
+          "detail": "Keep the current bank guarantee unchanged and correct the live security table."
         }
       ],
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
+      "source_date": "2026-07-16",
+      "source_event_date": "2026-07-16",
+      "sally_benchmark_date": "2026-07-16",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
+      "update_type": "post_meeting_command_refresh",
+      "last_updated": "2026-07-17",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "revenue_north_star"
@@ -113,56 +113,51 @@
       "status": "Critical watch",
       "statusTone": "critical",
       "unlock": "The western-end delivery front and early works sequence.",
-      "why": "Stage 4-8 readiness is now exposed by a sharper combination of Ampflo electrical timing, protected-plant / clearing uncertainty, Douglas Drive acoustic-wall ecology, contractor optionality and consultant technical alignment.",
-      "blocker": "Ampflo’s 10 August earliest-start advice; protected-plant / clearing permit uncertainty; acoustic-wall ecology corrections and programme consequence; risk of practical Golding dependency; and Sean / SCG work not yet gated by clear written accountability.",
-      "proof": "Earlier electrical response path or accepted programme effect; protected-plant survey and permit view; corrected Douglas Drive ecology report and programme consequence; contractor-control brief with alternatives; consultant fee / time commitment table; aligned written return and outbound positions for substantial Sean / SCG tasks.",
-      "miniMilestone": "Convert Stage 4-8 readiness from conversation into written response paths before the next design and contractor decisions harden.",
-      "context": "The 2 Jul PCG did not make Stage 4-8 safer by closing these items. It made the risk hierarchy clearer and more controllable.",
+      "why": "Stage 4-8 readiness remains the loudest operational signal. The 16 Jul evidence replaces the broad Ampflo timing concern with a contract-scope and programme issue, while clearing, Golding/GC Civil methodology, statutory lodgements and consultant mobilisation remain unproved.",
+      "blocker": "Ampflo CSA reconciliation and delivery programme; eastern clearing receipt; Golding written return and acoustic-wall methodology; Fisher Road, Stage 4C and Stage 5A/5B lodgement proof; consultant mobilisation; corrected trunk-sewer rehabilitation scope.",
+      "proof": "Ampflo reconciliation and progressive dates; permit/submission receipts; Golding commercial return; joint wall/drain methodology; mobilisation matrix; corrected sewer/planting package.",
+      "miniMilestone": "Land the first four evidence gates before contractor assumptions and statutory timing harden.",
+      "context": "The team improved commercial judgement and parallel progress on 16 Jul. The star does not soften until movement becomes written contractual, contractor and lodgement proof.",
       "subMilestones": [
         {
           "status": "critical",
-          "title": "Ampflo electrical response path",
-          "detail": "10 August is the current earliest-start advice unless an earlier or parallel path is found."
+          "title": "Ampflo scope and programme",
+          "detail": "Do not sign possible duplicate scope; secure written reconciliation, active scope and progressive issue dates."
         },
         {
           "status": "critical",
-          "title": "Protected plants / clearing permit",
-          "detail": "Survey result, permit view and consultant loop closure are needed before clearing assumptions can be trusted."
-        },
-        {
-          "status": "watch",
-          "title": "Acoustic-wall ecology interface",
-          "detail": "Douglas Drive ecology now has a report, but correction and programme consequence sit with Stage 4-8 construction readiness rather than Stage 3 settlement."
+          "title": "Eastern clearing permit",
+          "detail": "Receipt, offset basis, assessment timing and earliest lawful clearing date remain absent."
         },
         {
           "status": "critical",
-          "title": "Contractor optionality",
-          "detail": "Golding remains important, but alternate contractor appetite and control brief must preserve leverage."
+          "title": "Golding and acoustic-wall methodology",
+          "detail": "Written commercial return and one Golding/GC Civil access, drain, wall, spoil and permit sequence are required."
+        },
+        {
+          "status": "critical",
+          "title": "Statutory lodgement proof",
+          "detail": "Fisher Road, Stage 4C and Stage 5A/5B need separate receipts and responsibility clarity."
         },
         {
           "status": "chasing",
-          "title": "Fisher Road / Condition 22(a)",
-          "detail": "Draft wording and ICC meeting push are progress, but design consequence and meeting outcome still need proof."
+          "title": "Consultant mobilisation",
+          "detail": "SCG is active; Ampflo is disputed; Opticomm, AGIG and wider Tract mobilisation need dated evidence."
         },
         {
           "status": "watch",
-          "title": "Sewer alignment and offsets",
-          "detail": "Trenching versus boring, EPBC and offset consequences need a written options view."
-        },
-        {
-          "status": "watch",
-          "title": "Consultant commitments",
-          "detail": "Stages 5-8 need fee proposals, time commitments and delivery dates before civil base work outruns inputs."
+          "title": "Rehabilitation and drilling decisions",
+          "detail": "Correct trunk-sewer planting quantities and complete drilling/dewatering/lot-map comparisons."
         }
       ],
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
+      "source_date": "2026-07-16",
+      "source_event_date": "2026-07-16",
+      "sally_benchmark_date": "2026-07-16",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
+      "update_type": "post_meeting_command_refresh",
+      "last_updated": "2026-07-17",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "construction_north_star"
@@ -214,41 +209,51 @@
     },
     {
       "label": "Structure North Star",
-      "title": "Equity restructure to stop liquidity bleed",
+      "title": "Stop capital leakage, then rebuild the equity base",
       "status": "Needs verification",
       "statusTone": "open",
-      "unlock": "Fund One behaviour that follows project liquidity rather than fixed payment dates.",
-      "why": "The commercial structure is clearer: move legacy Fund One away from fixed distribution pressure toward capitalised NAV / redemption mechanics. The implementation still depends on Newport, trustee, tax, accounting and legal confirmation.",
-      "blocker": "Formal resolution wording, June distribution tax treatment, present-entitlement risk, and Fund Two preferred-return / loan-security mechanics.",
-      "proof": "Gavin / Newport confirmation of the formal process; accountant / tax adviser confirmation; legal confirmation of Fund Two security and return mechanics; investor communication sequence.",
-      "miniMilestone": "Turn the restructure from commercial logic into an approved trustee communication and execution path.",
-      "context": "This is real strategic work, but not dashboard-safe beyond Lei-only context until the formal position is ready.",
+      "unlock": "A two-stage capital structure that stops further Fund One leakage and restores the capital already consumed without recreating fixed-payment pressure.",
+      "why": "Fund Two and revised Fund One mechanics can stop or reduce ongoing liquidity leakage, but they do not recover the fuel already lost. Lei's proposed second step is a separate top-up raise through one or more joint ventures where new capital receives an agreed revenue share rather than an ordinary profit share.",
+      "blocker": "The depleted-capital amount is not yet quantified and the JV economics are not modelled. Revenue-share base, rate, cap, duration, priority, stage/lot perimeter, governance, security, senior-debt interaction and treatment of Fund One, Fund Two, Class D and related-party loans remain unresolved.",
+      "proof": "Quantified leakage and top-up requirement; sources-and-uses schedule; modelled cash waterfall; JV term sheet defining revenue share, cap, duration, priority and exit; related-party loan reduction schedule; trustee, legal, tax, accounting, stamp-duty, compliance and investor review.",
+      "miniMilestone": "Separate the fund-level leakage fix from a decision-ready JV top-up structure and show exactly how new capital reduces shareholder-related loans.",
+      "context": "Lei's quarry/fuel analogy is the strategic frame: Fund Two can stop the leak, but it cannot put the lost fuel back. The proposed JV revenue-share raise is a commercial concept, not an approved transaction, and remains Lei-only until its economics and governance are validated.",
       "subMilestones": [
         {
-          "status": "banked",
-          "title": "Commercial logic clarified",
-          "detail": "Capital rotation means using project cash flow and external capital to progressively redeem existing Fund One units."
+          "status": "chasing",
+          "title": "Phase 1 - stop further leakage",
+          "detail": "Complete the Fund One distribution/redemption mechanics and define Fund Two's intermediate capital-rotation role without creating another fixed cash drain."
+        },
+        {
+          "status": "critical",
+          "title": "Quantify the capital already consumed",
+          "detail": "Reconcile fund leakage, project working-capital use and accumulated shareholder/related-party loans to establish the real top-up requirement."
         },
         {
           "status": "verify",
-          "title": "Formal notice mechanics",
-          "detail": "Resolution remains Fund One mechanics only; explanatory memorandum carries capital-rotation logic."
+          "title": "Phase 2 - JV revenue-share raise",
+          "detail": "Define the JV perimeter and model the revenue-share base, cap, duration, priority, downside and exit rather than relying on the JV label."
         },
         {
           "status": "verify",
-          "title": "Fund Two structure",
-          "detail": "Loan/security over Class D and investor preferred-return language require legal/tax/accounting confirmation."
+          "title": "Reduce related-party loans",
+          "detail": "Show the amount and timing by which new capital repays, subordinates, converts or otherwise reduces shareholder-related loans."
+        },
+        {
+          "status": "verify",
+          "title": "Make the capital structure logical",
+          "detail": "Validate the full waterfall and governance across senior debt, Fund One, Fund Two, Class D, existing equity, JV capital and related-party balances."
         }
       ],
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
-      "confidence": "medium-high",
+      "source": "Lei direct two-stage capital / JV revenue-share briefing, 17 Jul 2026; earlier Fund One/Fund Two source layer retained",
+      "source_date": "2026-07-17",
+      "source_event_date": "2026-07-17",
+      "sally_benchmark_date": "2026-07-17",
+      "confidence": "medium",
       "visibility": "lei_only",
       "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
-      "fact_or_interpretation": "strategic_judgement",
+      "last_updated": "2026-07-17",
+      "fact_or_interpretation": "lei_proposed_structure",
       "sensitive": true,
       "id": "structure_north_star"
     }

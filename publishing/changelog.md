@@ -1,5 +1,33 @@
 # RipleyView Cockpit Changelog
 
+## 2026-07-17 - v1-2026-07-17-post-pcg-capital-structure-refresh
+
+Status: approved cockpit update prepared for GitHub review branch and Vercel
+Preview. Production promotion remains subject to Lei's approval of the exact
+Preview.
+
+Changes:
+
+- Advanced the Sally benchmark from 7 July to 17 July 2026 using the signed-off
+  16 July Golding/internal PCG source layer and Lei's 17 July capital briefing.
+- Reframed Ampflo from a stale timing headline into CSA scope reconciliation
+  plus a progressive electrical delivery programme.
+- Converted Golding into separate written-commercial-return and joint
+  Golding/GC Civil acoustic-wall methodology controls.
+- Added exact clearing, Fisher Road, Stage 4C and Stage 5A/5B receipt gates.
+- Added consultant mobilisation, trunk-sewer rehabilitation and drilling
+  decision controls.
+- Kept Stage 4-8 at `Critical watch` and Stage 3 at `Exposed`, while narrowing
+  their blocker and proof hierarchies.
+- Reframed the Structure Northern Star into two phases: stop further Fund One
+  leakage, then restore depleted capital through a separately modelled JV
+  revenue-share raise intended to reduce related-party loans.
+- Kept the JV structure, individual performance commentary and sensitive
+  contract interpretation Lei-only and explicitly subject to verification.
+- Removed closed and duplicate action mappings from active pressure and fixed
+  lane-to-pressure linking.
+- Archived the exact prior current package before promoting this release.
+
 ## 2026-06-25 - v1-2026-06-25-sally-post-pcg-refresh
 
 Status: approved 25 Jun cockpit release prepared for preview-first publication.

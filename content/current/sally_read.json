@@ -1,39 +1,44 @@
 {
   "schema_version": "1.0.0",
   "section": "sally_read",
-  "update_type": "ad_hoc_command",
-  "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-  "source_date": "2026-07-07",
-  "source_event_date": "2026-07-02 / 2026-07-07",
-  "sally_benchmark_date": "2026-07-07",
+  "update_type": "post_meeting_command_refresh",
+  "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence; Lei 17 Jul two-stage capital / JV revenue-share briefing",
+  "source_date": "2026-07-17",
+  "source_event_date": "2026-07-16 / 2026-07-17",
+  "sally_benchmark_date": "2026-07-17",
   "visibility": "project_team",
   "diagnosis": {
-    "kicker": "Virtual Sally’s current read",
-    "title": "Loop maturity is now the operating test.",
-    "body": "The project is moving, but 2 Jul changed the standard. Better diagnosis is no longer the point; the point is whether every live item has a response path, escalation, replacement, written return artefact or close-out proof."
+    "kicker": "Virtual Sally's current read",
+    "title": "Same-day decisions improved. Return artefacts are now the test.",
+    "body": "The 16 Jul meetings showed better commercial judgement and faster written follow-through. The remaining gap is narrower: Ampflo reconciliation, Golding's written return, critical receipts, consultant mobilisation and decision-ready comparison packs."
   },
   "warning": {
     "kicker": "Live pressure point",
-    "title": "Ampflo timing turned electrical readiness into a red item.",
-    "body": "The 10 August earliest-start advice is not a small scheduling note. It can affect Stage 4-8 design synchronisation unless an earlier or parallel answer is found.",
+    "title": "Do not let the Ampflo contract challenge replace the delivery programme.",
+    "body": "The team was right not to sign possible duplicate scope. Closure still requires Ampflo's written reconciliation, confirmed active scope, start date and progressive file releases.",
     "sensitive": false,
     "visibility": "project_team"
   },
   "briefing_strip": [
     {
       "label": "What improved",
-      "title": "The team is seeing the control problem more clearly.",
-      "body": "Contractor optionality, ecology lanes and Stage 3 evidence are now being named more precisely."
+      "title": "Commercial challenge and parallel progress became more decisive.",
+      "body": "Golding was tested in detail; Ampflo proposals were paused; Tract received a written proceed instruction."
     },
     {
       "label": "What rose",
-      "title": "Electrical timing and consultant handover are now red control issues.",
-      "body": "Ampflo timing and Sean / SCG technical alignment both affect whether Stage 4-8 readiness becomes controllable."
+      "title": "Contractor methodology and statutory receipts are now first-order gates.",
+      "body": "Wall/drain sequencing, clearing and submission receipts can directly affect programme and variation exposure."
     },
     {
-      "label": "Sally’s stance",
-      "title": "Positive, but sharper.",
-      "body": "Recognise improvement, then ask for the receipt. If there is no response, escalate, replace the path or record the blocker."
+      "label": "Sally's stance",
+      "title": "Bank the decision. Keep pressure on the proof.",
+      "body": "A good meeting or same-day email is movement; closure still needs the return artefact, receipt or accepted programme."
+    },
+    {
+      "label": "Capital structure",
+      "title": "Stopping leakage does not restore the fuel already lost.",
+      "body": "Fund Two can support the Fund One leakage fix. A separate, fully modelled JV revenue-share raise is needed to restore depleted capital and reduce related-party loans."
     }
   ]
 }
