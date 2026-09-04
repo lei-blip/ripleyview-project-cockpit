@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
   "section": "northern_stars",
-  "update_type": "post_meeting_command_refresh",
-  "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence; Lei 17 Jul two-stage capital / JV revenue-share briefing",
-  "source_date": "2026-07-17",
-  "source_event_date": "2026-07-16 / 2026-07-17",
-  "sally_benchmark_date": "2026-07-17",
+  "update_type": "ad_hoc_command",
+  "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+  "source_date": "2026-09-04",
+  "source_event_date": "2026-08-21 / 2026-09-04",
+  "sally_benchmark_date": "2026-09-04",
   "visibility": "project_team",
   "primer": {
     "kicker": "RipleyView vocabulary",
     "title": "Project Northern Star",
-    "body": "The 17 Jul benchmark keeps Stage 4-8 as the loudest operational signal and adds a sharper capital distinction: Fund Two can help stop further Fund One leakage, but a separate top-up raise is needed to restore the depleted capital base.",
+    "body": "The 4 September benchmark keeps construction readiness at Critical watch. The hierarchy now starts with lawful clearing and an honest programme, followed by comparable tenders and accepted technical records.",
     "philosophy_tags": [
       "Strategic risk",
       "Proof movement",
@@ -19,7 +19,7 @@
       "Capital runway"
     ],
     "side_title": "Movement only matters when it lands.",
-    "side_body": "Proof changes the star.",
+    "side_body": "Receipt is not acceptance.",
     "lane_tags": [
       "Revenue",
       "Construction",
@@ -30,33 +30,37 @@
   "detail_heading": {
     "kicker": "Unlock map",
     "title": "What Must Become True",
-    "body": "Each star shows the consequence of its underlying proof. The Structure Star now separates fund-mechanics repair from the proposed JV revenue-share capital raise needed to rebuild the equity base."
+    "body": "Every operational item now traces from an exact proof gate through a control lane to its strategic consequence."
   },
   "read_layer": {
     "how_to_read": {
       "kicker": "How to read this layer",
-      "title": "The cockpit reports proof. The Northern Star explains consequence.",
-      "body": "Pressure items should be judged by whether they move Stage 3 settlement, Stages 4-8 construction readiness, capital runway or equity structure. The capital structure read now separates stopping leakage from replenishing capital already consumed."
+      "title": "The proof ledger shows the receipt. The star shows the consequence.",
+      "body": "A meeting, email or contractor return is movement. Status changes only when the permit, accepted response, reconciled comparison, executed contract or authority record lands."
     },
     "current_hierarchy": {
       "kicker": "Current hierarchy",
-      "title": "Stage 3 is narrower. Stage 4-8 now needs contractual answers, contractor methodology and receipts.",
+      "title": "Lawful clearing and programme truth now lead the command sequence.",
       "items": [
         {
-          "title": "Near-term unlock",
-          "body": "Stage 3 settlement net of Stage 3B: cash component reported complete; FY27 notice, LandPartners/Jared source file, NAP timing and accurate security control remain."
+          "title": "1. Clear lawfully",
+          "body": "Obtain the protected-plant permit and its conditions."
         },
         {
-          "title": "Next delivery front",
-          "body": "Stages 4-8 construction readiness: Ampflo reconciliation/programme, eastern clearing proof, Golding/acoustic methodology, statutory lodgements and consultant mobilisation."
+          "title": "2. Reset the programme",
+          "body": "Reissue one civil, wall and rehabilitation sequence around the real clearing date."
         },
         {
-          "title": "Capital runway",
-          "body": "Balance-land refinance remains a capital runway item: legal documents are signed, but Labassa Capital's revised drawdown / cash-out position needs written resolution."
+          "title": "3. Reconcile tenders",
+          "body": "Put Golding and Stratum on one design, quantity and responsibility basis."
         },
         {
-          "title": "Equity restructure",
-          "body": "Two-stage equity restructure: first stop further Fund One leakage; then quantify and restore the depleted capital base through a proposed JV revenue-share raise that reduces related-party loans."
+          "title": "4. Close technical gates",
+          "body": "Land TMR, Fisher, Josie, MU4 and electrical evidence."
+        },
+        {
+          "title": "5. Protect Stage 3 records",
+          "body": "Close plan sealing and keep Stage 3B inside the original construction maintenance footprint."
         }
       ]
     }
@@ -64,197 +68,198 @@
   "items": [
     {
       "label": "Revenue North Star",
-      "title": "Stage 3 settlement net of Stage 3B",
+      "title": "Stage 3 close-out with Stage 3B record integrity",
       "status": "Exposed",
       "statusTone": "critical",
-      "unlock": "Near-term title, settlement and cashflow unlock.",
-      "why": "Stage 3 remains the near-term cashflow unlock. The cash component is reported complete, but the remaining close-out controls are the FY27 infrastructure-charge notice decision, LandPartners/Jared source-file release, NAP timing and accurate security control.",
-      "blocker": "The remaining evidence is still fragmented across the FY27 notice decision, source file, NAP/UU sequence and security table.",
-      "proof": "Written FY27 recommendation and payment action, released source file, NAP timeframe, reconciled plan-sealing map and current security table.",
-      "miniMilestone": "Convert the reported cash movement into a settlement-ready remaining-actions pack.",
-      "context": "The 16 Jul PCG separated the reported paid cash component from the remaining Stage 3 controls. The star stays Exposed until the narrower evidence pack lands.",
+      "unlock": "Plan sealing, settlement and a clean later title path for Stage 3B.",
+      "why": "Stage 3 remains the near-term revenue unlock. Council timing and fee reconciliation remain exposed, while the Stage 3B survey/title carve-out must not fracture the original Stage 3 maintenance record.",
+      "blocker": "Plan-sealing response timing, outstanding-fee clarity and the absence of a Stage 3B-inclusive civil maintenance package.",
+      "proof": "Council outcome and fee schedule; inspection, as-constructed, certification and maintenance records for the whole original Stage 3 footprint.",
+      "miniMilestone": "Land the Council close-out path and the Stage 3B-inclusive maintenance package.",
+      "context": "Stage 3B is separated only for the present survey, plan-sealing and title process because of the acoustic fence. The completed civil works were delivered across the original Stage 3 construction footprint.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "Cash component reported complete",
-          "detail": "Bank as reported movement; retain documentary proof in the ledger."
+          "title": "Stage 3B position issued",
+          "detail": "Paul accepted ownership and Dean acknowledged Lei's 2 September maintenance instruction."
         },
         {
           "status": "critical",
-          "title": "FY27 notice and source file",
-          "detail": "LandPartners recommendation and Jared file release remain immediate controls."
+          "title": "Council plan-sealing path",
+          "detail": "Obtain status, fee reconciliation and a dated issue outcome."
         },
         {
-          "status": "chasing",
-          "title": "NAP and services date",
-          "detail": "Dean must provide a specific NAP timeframe and remaining services path."
+          "status": "critical",
+          "title": "Civil maintenance record",
+          "detail": "Include Stage 3B roads, stormwater and Josie Street pram ramps in the original Stage 3 package."
         },
         {
-          "status": "next",
-          "title": "Security control and settlement map",
-          "detail": "Keep the current bank guarantee unchanged and correct the live security table."
+          "status": "watch",
+          "title": "Later Stage 3B title path",
+          "detail": "Keep the record ready for acoustic-fence completion and later plan sealing."
         }
       ],
-      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
-      "source_date": "2026-07-16",
-      "source_event_date": "2026-07-16",
-      "sally_benchmark_date": "2026-07-16",
+      "meta": {
+        "confidence": "medium-high",
+        "fact_or_interpretation": "strategic_judgement"
+      },
+      "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+      "source_date": "2026-09-04",
+      "source_event_date": "2026-08-21 / 2026-09-04",
+      "sally_benchmark_date": "2026-09-04",
       "confidence": "medium-high",
       "visibility": "project_team",
-      "update_type": "post_meeting_command_refresh",
-      "last_updated": "2026-07-17",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-09-04",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "revenue_north_star"
     },
     {
       "label": "Construction North Star",
-      "title": "Stages 4-8 construction readiness",
+      "title": "Stages 4-8 lawful and coordinated construction readiness",
       "status": "Critical watch",
       "statusTone": "critical",
-      "unlock": "The western-end delivery front and early works sequence.",
-      "why": "Stage 4-8 readiness remains the loudest operational signal. The 16 Jul evidence replaces the broad Ampflo timing concern with a contract-scope and programme issue, while clearing, Golding/GC Civil methodology, statutory lodgements and consultant mobilisation remain unproved.",
-      "blocker": "Ampflo CSA reconciliation and delivery programme; eastern clearing receipt; Golding written return and acoustic-wall methodology; Fisher Road, Stage 4C and Stage 5A/5B lodgement proof; consultant mobilisation; corrected trunk-sewer rehabilitation scope.",
-      "proof": "Ampflo reconciliation and progressive dates; permit/submission receipts; Golding commercial return; joint wall/drain methodology; mobilisation matrix; corrected sewer/planting package.",
-      "miniMilestone": "Land the first four evidence gates before contractor assumptions and statutory timing harden.",
-      "context": "The team improved commercial judgement and parallel progress on 16 Jul. The star does not soften until movement becomes written contractual, contractor and lodgement proof.",
+      "unlock": "A credible first-start sequence across clearing, bulk earthworks, wall, roads and rehabilitation.",
+      "why": "Readiness is no longer a single consultant or tender question. The controlling sequence is lawful clearing, an honest integrated programme, comparable tenders and accepted service, geotechnical, staging and TMR evidence.",
+      "blocker": "Clearing permit; programme reset; Golding/Stratum reconciliation; TMR plan; Fisher services; Josie advice; MU4 alignment; progressive electrical dates.",
+      "proof": "Permit, accepted programme, reconciled tender comparison, approved TMR plan, written AGIG/Ampflo positions, Ryan advice, coordinated stage overlay and submission receipts.",
+      "miniMilestone": "Land the permit and reissue the integrated programme before contractor assumptions harden.",
+      "context": "Counterparties are engaging and several returns have landed. Confidence cannot soften until those returns are reconciled, accepted and connected to one programme.",
       "subMilestones": [
         {
           "status": "critical",
-          "title": "Ampflo scope and programme",
-          "detail": "Do not sign possible duplicate scope; secure written reconciliation, active scope and progressive issue dates."
+          "title": "Clearing permit and programme",
+          "detail": "This is the first physical gate and now leads the milestone hierarchy."
         },
         {
           "status": "critical",
-          "title": "Eastern clearing permit",
-          "detail": "Receipt, offset basis, assessment timing and earliest lawful clearing date remain absent."
+          "title": "Comparable tender decision",
+          "detail": "Review Golding's return and time-bound Stratum on the same basis."
         },
         {
           "status": "critical",
-          "title": "Golding and acoustic-wall methodology",
-          "detail": "Written commercial return and one Golding/GC Civil access, drain, wall, spoil and permit sequence are required."
-        },
-        {
-          "status": "critical",
-          "title": "Statutory lodgement proof",
-          "detail": "Fisher Road, Stage 4C and Stage 5A/5B need separate receipts and responsibility clarity."
+          "title": "TMR and Fisher services",
+          "detail": "Obtain the wall-clearing approval and convert the high-pressure gas fact into a design position."
         },
         {
           "status": "chasing",
-          "title": "Consultant mobilisation",
-          "detail": "SCG is active; Ampflo is disputed; Opticomm, AGIG and wider Tract mobilisation need dated evidence."
+          "title": "Josie and MU4 evidence",
+          "detail": "Land Ryan's letter and one coordinated rehabilitation/staging markup."
         },
         {
           "status": "watch",
-          "title": "Rehabilitation and drilling decisions",
-          "detail": "Correct trunk-sewer planting quantities and complete drilling/dewatering/lot-map comparisons."
+          "title": "Electrical programme",
+          "detail": "Bank the Stage 4A/5C package only after receipt and keep progressive design dates visible."
         }
       ],
-      "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
-      "source_date": "2026-07-16",
-      "source_event_date": "2026-07-16",
-      "sally_benchmark_date": "2026-07-16",
-      "confidence": "medium-high",
+      "meta": {
+        "confidence": "high",
+        "fact_or_interpretation": "strategic_judgement"
+      },
+      "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+      "source_date": "2026-09-04",
+      "source_event_date": "2026-08-21 / 2026-09-04",
+      "sally_benchmark_date": "2026-09-04",
+      "confidence": "high",
       "visibility": "project_team",
-      "update_type": "post_meeting_command_refresh",
-      "last_updated": "2026-07-17",
+      "update_type": "ad_hoc_command",
+      "last_updated": "2026-09-04",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "construction_north_star"
     },
     {
       "label": "Capital North Star",
-      "title": "Balance-land refinance positioning",
-      "status": "Active negotiation",
+      "title": "Stage 4-8 funding readiness",
+      "status": "Active preparation",
       "statusTone": "open",
-      "unlock": "Labassa Capital balance-land refinance cash-out capacity and capital runway.",
-      "why": "The balance-land refinance is a separate capital runway item from the Newport / Ripley View Income Fund restructure. Legal documents are signed off, but Labassa Capital has changed the drawdown schedule and deferred cash-out until Stage 3 is settled.",
-      "blocker": "No cash-out is currently available until Jimmy / Lei and Labassa Capital settle the revised drawdown position, including what percentage of cash-out will be honoured, what remains undrawn, and whether undrawn amounts carry no interest.",
-      "proof": "Written Labassa Capital confirmation to Jimmy / Lei of the cash-out amount, timing, undrawn balance treatment and no-interest treatment on any undrawn amount.",
-      "miniMilestone": "Get the revised Labassa Capital drawdown position into writing so the refinance can be treated as real runway rather than assumed runway.",
-      "context": "Latest position: Labassa Capital appears prepared to honour some cash-out but not to the full extent. The nitty-gritty now matters: release percentage, remaining undrawn balance, timing after Stage 3 and interest treatment.",
+      "unlock": "A financeable construction package supported by evidence rather than modelled capacity alone.",
+      "why": "A limited balance-land advance is banked and funding preparation is materially stronger. Full Stage 4-8 construction funding remains subject to lender terms, diligence and commitment.",
+      "blocker": "No approved senior/mezzanine construction facilities or fully reconciled sources-and-uses package are evidenced.",
+      "proof": "Facility availability, written proposals, term sheets, diligence list and an approved sources-and-uses plan.",
+      "miniMilestone": "Convert preparation into written lender terms without presenting modelling as commitment.",
+      "context": "This team-safe read intentionally excludes confidential facility figures, investor correspondence and proposed structure mechanics.",
       "subMilestones": [
         {
           "status": "banked",
-          "title": "Legal documents signed off",
-          "detail": "The legal-document step for the balance-land refinance is no longer the live blocker."
+          "title": "Limited facility movement",
+          "detail": "A balance-land advance is evidenced in the source record."
+        },
+        {
+          "status": "banked",
+          "title": "Decision preparation",
+          "detail": "Feasibility, funding, LVR and bonding work is substantially developed."
         },
         {
           "status": "critical",
-          "title": "Drawdown schedule revised",
-          "detail": "Labassa Capital has deferred the cash-out position until Stage 3 settlement, so the cash runway cannot be assumed until the revised mechanics are confirmed."
+          "title": "Construction funding terms",
+          "detail": "No full Stage 4-8 commitment should be inferred."
         },
         {
-          "status": "chasing",
-          "title": "Partial cash-out negotiation",
-          "detail": "Jimmy / Lei are working through whether Labassa Capital will release a percentage of the cash-out and leave the balance undrawn."
-        },
-        {
-          "status": "critical",
-          "title": "Undrawn-interest treatment",
-          "detail": "Any undrawn portion needs written confirmation that interest will not be charged until actually drawn."
+          "status": "verify",
+          "title": "Diligence and legal close",
+          "detail": "Lender, legal and tax evidence remains required."
         }
       ],
-      "source": "2 Jul internal PCG retained review, internal action register, 7 Jul Scott/Sally sync, and 7 Jul investor-communication timing judgement",
-      "source_date": "2026-07-07",
-      "source_event_date": "2026-07-02 / 2026-07-07",
-      "sally_benchmark_date": "2026-07-07",
+      "meta": {
+        "confidence": "medium-high",
+        "fact_or_interpretation": "strategic_judgement"
+      },
+      "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+      "source_date": "2026-09-04",
+      "source_event_date": "2026-08-21 / 2026-09-04",
+      "sally_benchmark_date": "2026-09-04",
       "confidence": "medium-high",
       "visibility": "project_team",
       "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-07",
+      "last_updated": "2026-09-04",
       "fact_or_interpretation": "strategic_judgement",
       "sensitive": false,
       "id": "capital_north_star"
     },
     {
       "label": "Structure North Star",
-      "title": "Stop capital leakage, then rebuild the equity base",
+      "title": "Capital structure governance",
       "status": "Needs verification",
       "statusTone": "open",
-      "unlock": "A two-stage capital structure that stops further Fund One leakage and restores the capital already consumed without recreating fixed-payment pressure.",
-      "why": "Fund Two and revised Fund One mechanics can stop or reduce ongoing liquidity leakage, but they do not recover the fuel already lost. Lei's proposed second step is a separate top-up raise through one or more joint ventures where new capital receives an agreed revenue share rather than an ordinary profit share.",
-      "blocker": "The depleted-capital amount is not yet quantified and the JV economics are not modelled. Revenue-share base, rate, cap, duration, priority, stage/lot perimeter, governance, security, senior-debt interaction and treatment of Fund One, Fund Two, Class D and related-party loans remain unresolved.",
-      "proof": "Quantified leakage and top-up requirement; sources-and-uses schedule; modelled cash waterfall; JV term sheet defining revenue share, cap, duration, priority and exit; related-party loan reduction schedule; trustee, legal, tax, accounting, stamp-duty, compliance and investor review.",
-      "miniMilestone": "Separate the fund-level leakage fix from a decision-ready JV top-up structure and show exactly how new capital reduces shareholder-related loans.",
-      "context": "Lei's quarry/fuel analogy is the strategic frame: Fund Two can stop the leak, but it cannot put the lost fuel back. The proposed JV revenue-share raise is a commercial concept, not an approved transaction, and remains Lei-only until its economics and governance are validated.",
+      "unlock": "A documented structure that supports project delivery without creating unsupported liquidity claims.",
+      "why": "Governance, documentation and investor communication work is progressing. Final outcomes remain subject to formal approvals, executed documents and adviser review.",
+      "blocker": "Final approvals, executed documents and legally verified mechanics are not evidenced in the team-visible source layer.",
+      "proof": "Approved resolutions, executed documents and legal, tax and trustee confirmation.",
+      "miniMilestone": "Keep proposal, approval, commitment and completed action clearly separated.",
+      "context": "Detailed investor, voting and structure information remains restricted and is not displayed in this project-team view.",
       "subMilestones": [
         {
           "status": "chasing",
-          "title": "Phase 1 - stop further leakage",
-          "detail": "Complete the Fund One distribution/redemption mechanics and define Fund Two's intermediate capital-rotation role without creating another fixed cash drain."
-        },
-        {
-          "status": "critical",
-          "title": "Quantify the capital already consumed",
-          "detail": "Reconcile fund leakage, project working-capital use and accumulated shareholder/related-party loans to establish the real top-up requirement."
+          "title": "Governance process",
+          "detail": "Formal process and documentation continue."
         },
         {
           "status": "verify",
-          "title": "Phase 2 - JV revenue-share raise",
-          "detail": "Define the JV perimeter and model the revenue-share base, cap, duration, priority, downside and exit rather than relying on the JV label."
+          "title": "Executed terms",
+          "detail": "No structure is complete until approved and executed."
         },
         {
           "status": "verify",
-          "title": "Reduce related-party loans",
-          "detail": "Show the amount and timing by which new capital repays, subordinates, converts or otherwise reduces shareholder-related loans."
-        },
-        {
-          "status": "verify",
-          "title": "Make the capital structure logical",
-          "detail": "Validate the full waterfall and governance across senior debt, Fund One, Fund Two, Class D, existing equity, JV capital and related-party balances."
+          "title": "Adviser review",
+          "detail": "Legal, tax, trustee and accounting positions remain essential."
         }
       ],
-      "source": "Lei direct two-stage capital / JV revenue-share briefing, 17 Jul 2026; earlier Fund One/Fund Two source layer retained",
-      "source_date": "2026-07-17",
-      "source_event_date": "2026-07-17",
-      "sally_benchmark_date": "2026-07-17",
+      "meta": {
+        "confidence": "medium",
+        "fact_or_interpretation": "strategic_judgement"
+      },
+      "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+      "source_date": "2026-09-04",
+      "source_event_date": "2026-08-21 / 2026-09-04",
+      "sally_benchmark_date": "2026-09-04",
       "confidence": "medium",
-      "visibility": "lei_only",
+      "visibility": "project_team",
       "update_type": "ad_hoc_command",
-      "last_updated": "2026-07-17",
-      "fact_or_interpretation": "lei_proposed_structure",
-      "sensitive": true,
+      "last_updated": "2026-09-04",
+      "fact_or_interpretation": "strategic_judgement",
+      "sensitive": false,
       "id": "structure_north_star"
     }
   ]

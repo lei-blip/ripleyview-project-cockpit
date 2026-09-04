@@ -1,5 +1,31 @@
 # RipleyView Cockpit Changelog
 
+## 2026-09-04 - v1-2026-09-04-sally-delivery-control-refresh
+
+Status: approved local cockpit update prepared for a cockpit-only GitHub branch
+and Vercel Preview. Production promotion remains subject to Lei's approval of
+the exact Preview.
+
+Changes:
+
+- Advanced the Sally knowledge benchmark from 17 July to 4 September 2026 using
+  the reconciled late-August and early-September PCG, technical-meeting and
+  project-email source layer.
+- Re-ranked the command hierarchy around the protected-plant clearing permit
+  and the integrated programme reset.
+- Added current tender, Fisher Road, Josie Street, TMR, MU4 staging, TEC and
+  Stage 3B maintenance controls with explicit proof and roll-up paths.
+- Separated banked counterpart responses from open technical, commercial and
+  authority acceptance.
+- Kept detailed investor, funding and individual-performance intelligence out
+  of the project-team dashboard.
+- Activated the `Daily Dose of John` card with a deterministic 14-day rotation
+  sourced from the current working manuscript. The full card distinguishes the
+  book principle from editorial synthesis and connects it to today's Ripley
+  work.
+- Preserved the prior deployed current package before replacement and retained
+  preview-first release control.
+
 ## 2026-07-17 - v1-2026-07-17-post-pcg-capital-structure-refresh
 
 Status: approved cockpit update prepared for GitHub review branch and Vercel

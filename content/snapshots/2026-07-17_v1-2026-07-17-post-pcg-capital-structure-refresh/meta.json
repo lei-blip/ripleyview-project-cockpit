@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Ripley View",
+  "product": "RipleyView Project Cockpit",
+  "mantra": "If people could see what I see, the project would move differently.",
+  "release_tag": "v1-2026-07-17-post-pcg-capital-structure-refresh",
+  "release_status": "staging_preview",
+  "source_layer": {
+    "label": "Sally knowledge benchmark",
+    "date": "17 Jul 2026",
+    "note": "16 Jul Golding/internal PCG source layer plus Lei's 17 Jul two-stage capital and JV revenue-share restructure briefing."
+  },
+  "current_dashboard_date": "17 Jul 2026",
+  "source_event_date": "2026-07-16 / 2026-07-17",
+  "sally_benchmark_date": "2026-07-17",
+  "draft_prepared_date": "2026-07-17",
+  "published_date": "",
+  "view_config": {
+    "dashboard": {
+      "pageContext": "Ripley View project control",
+      "pageTitle": "Project Command View",
+      "heroKicker": "Sally Sharp",
+      "heroTitle": "Commercial challenge improved. The next control test is written proof.",
+      "heroBody": "Information benchmarked against Sally's project knowledge on 17 Jul 2026. Operationally, Ampflo, Golding, clearing and lodgement proof remain the immediate gates. Lei's separate capital briefing now distinguishes stopping Fund One leakage from restoring depleted capital through a proposed, still-unverified JV revenue-share raise.",
+      "meterLabel": "Control confidence",
+      "meterValue": "Sharper, still exposed",
+      "meterFill": "76%"
+    },
+    "northstar": {
+      "pageContext": "Strategic milestone layer",
+      "pageTitle": "Strategic Milestone Layer",
+      "heroKicker": "RipleyView vocabulary",
+      "heroTitle": "Stage 4-8 leads operational pressure; the Structure Star now has two distinct capital phases.",
+      "heroBody": "The 17 Jul benchmark keeps Stage 4-8 at Critical watch and reframes equity structure as two jobs: stop further Fund One leakage, then raise separately modelled JV capital to restore the depleted base and reduce related-party loans.",
+      "meterLabel": "Strategic clarity",
+      "meterValue": "Two-stage structure",
+      "meterFill": "82%"
+    },
+    "sally": {
+      "pageContext": "Compounding project intelligence",
+      "pageTitle": "Sally's Project Read",
+      "heroKicker": "Virtual Sally live read",
+      "heroTitle": "Same-day decisions improved. Receipts and written returns must now land.",
+      "heroBody": "Operational return artefacts remain the immediate test. At capital level, Fund Two may stop further leakage but does not replace capital already consumed; a separate JV revenue-share raise now requires economic and governance modelling.",
+      "meterLabel": "Live control test",
+      "meterValue": "17 Jul",
+      "meterFill": "90%"
+    },
+    "actions": {
+      "pageContext": "Red item control",
+      "pageTitle": "Pressure Queue",
+      "heroKicker": "Pressure queue",
+      "heroTitle": "Waiting is most expensive around Ampflo, clearing, contractor interfaces and lodgements.",
+      "heroBody": "The queue now follows the live-only register. It excludes closed and duplicate items and ranks the evidence gates that can still affect Stage 3 settlement or Stage 4-8 construction readiness.",
+      "meterLabel": "Critical load",
+      "meterValue": "6 red",
+      "meterFill": "74%"
+    },
+    "workstreams": {
+      "pageContext": "Lane control",
+      "pageTitle": "Control Lanes",
+      "heroKicker": "Operating lanes",
+      "heroTitle": "Contract scope, contractor interfaces and authority proof are carrying the week.",
+      "heroBody": "The lane view now links each operational lane to its displayed pressure items while preserving live internal action IDs inside the records.",
+      "meterLabel": "Coverage",
+      "meterValue": "Re-mapped",
+      "meterFill": "88%"
+    },
+    "evidence": {
+      "pageContext": "Evidence control",
+      "pageTitle": "Proof Ledger",
+      "heroKicker": "Proof ledger",
+      "heroTitle": "Movement leaves pressure only when the exact receipt lands.",
+      "heroBody": "The ledger names the Ampflo reconciliation, Golding return, joint wall methodology, permit and submission receipts, mobilisation matrix and decision packs still required.",
+      "meterLabel": "Open evidence",
+      "meterValue": "13 due",
+      "meterFill": "72%"
+    },
+    "meetings": {
+      "pageContext": "Source layer",
+      "pageTitle": "Meeting Intelligence",
+      "heroKicker": "Source layer",
+      "heroTitle": "This refresh comes from the 16 Jul Golding review and internal PCG.",
+      "heroBody": "The meetings improved commercial challenge and parallel progress, but acknowledgements and verbal next-day dates remain open until written returns and receipts arrive.",
+      "meterLabel": "Cycle quality",
+      "meterValue": "Post-PCG refresh",
+      "meterFill": "86%"
+    }
+  },
+  "counts": {
+    "closed_cycle": 0
+  }
+}

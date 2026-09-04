@@ -1,62 +1,47 @@
-# RipleyView Cockpit Draft Release Notes
+# RipleyView Cockpit Local Release Notes
 
 ## Release
 
-- Release tag: `v1-2026-07-17-post-pcg-capital-structure-refresh`
-- Status: `staging_preview`
-- Source event dates: 16-17 July 2026
-- Sally benchmark date: 17 July 2026
-- Scott draft prepared date: 17 July 2026
-- Published date: not published
-- Update type: post-meeting command refresh
+- Release tag: `v1-2026-09-04-sally-delivery-control-refresh`
+- Sally benchmark date: 4 Sep 2026
+- Source event window: 21 August to 4 September 2026
+- Draft prepared: 4 Sep 2026
+- Status: staging preview
 
-## Source Basis
+## Command Change
 
-- Signed-off 16 July internal weekly PCG post-meeting review.
-- Lei direct two-stage capital / JV revenue-share briefing, 17 July 2026.
-- Live-only internal action register refreshed after the Golding tender review and internal PCG.
-- Golding and internal PCG Read AI records, plus verified 9-16 July email evidence cited in Sally's review.
-- Sally-to-Scott sync pack and Scott/Sally challenge log prepared 17 July 2026.
+The command hierarchy now starts with the protected-plant clearing permit and an integrated programme reset. Tender reconciliation, TMR approval, Fisher Road services, Josie Street advice, MU4 staging and Stage 3B maintenance records sit behind that first gate.
 
-## Product Changes
+## Daily Dose of John
 
-- Reframed Ampflo from a stale 10 August timing headline to CSA scope reconciliation plus progressive delivery programme.
-- Kept Construction Northern Star at `Critical watch` but re-ranked its evidence gates.
-- Narrowed Stage 3 after the reported cash payment without softening its `Exposed` status.
-- Converted Golding into separate written-commercial-return and joint-methodology controls.
-- Added explicit clearing, Fisher Road, Stage 4C and Stage 5A/5B receipt gates.
-- Added consultant mobilisation, trunk-sewer rehabilitation and drilling decision controls.
-- Removed closed/duplicate action mappings from active pressure and corrected lane-to-pressure linking.
-- Kept individual performance assessments Lei-only.
-- Made no new change to balance-land refinance. Reframed the Structure Northern Star into two phases: stop further Fund One leakage, then separately restore depleted capital through a proposed JV revenue-share raise.
-- Added Lei-only capital pressure, lane and proof records for the top-up requirement, JV economics and related-party loan reduction.
+The Command Centre wisdom card is active. It rotates once per Melbourne calendar day through 14 source-labelled manuscript principles. Opening the card shows the teaching, today's Ripley application and a reflection question. Supporting text is clearly identified as editorial synthesis rather than a verbatim John quotation.
 
-## Hierarchy Check
+## Banked Movement
 
-Every displayed lane links to cockpit pressure IDs. Operational pressure retains its live internal register mapping and rolls into the Construction or Revenue Northern Star. The new Lei-only capital pressure rolls through the Capital / equity restructure lane into the Structure Northern Star. Balance-land refinance remains unchanged.
+- AGIG classification reported as high pressure at 200 kPa.
+- Golding temporary-fence markup received with approximate lengths.
+- Golding broader tender response received on 4 September.
+- Stratum confirmed review and SCG query work for the following week.
+- TEC meeting actions were issued and acknowledged with preliminary return dates.
+- Stage 3B maintenance logic was issued to the responsible parties and acknowledged.
 
-## Source Limitations
+## Still Open
 
-- The JV revenue-share raise is Lei's proposed commercial structure, not an agreed transaction. It requires a quantified gap, modelled waterfall, term sheet and adviser validation.
-- Ampflo's contractual coverage remains unverified until Ampflo responds in writing.
-- Golding meeting figures are not amended contract values.
-- Clearing, Fisher Road, Stage 4C and Stage 5A/5B lodgements remain unproved without receipts.
-- Stage 3 cash completion is reported and still requires a retained proof artefact before the star softens.
-- Final rehabilitation quantities, drilling/dewatering comparison and consultant mobilisation matrix remain outstanding.
+- Clearing permit and revised integrated programme.
+- Golding/Stratum like-for-like tender reconciliation.
+- Fisher Road engineering and streetlighting consequences.
+- Ryan advice and Sean's Council response for Josie Street.
+- MU4/stage-boundary overlay, TEC contract and TMR erosion/sediment approval.
+- Stage 3 plan sealing and Stage 3B-inclusive civil maintenance package.
+
+## Visibility
+
+Detailed investor correspondence, funding figures, proposed Fund structures, contractor-rate detail and individual-performance commentary are not included in the project-team dashboard.
 
 ## Sally Final Accuracy Review
 
-- Confirmed: no closed item remains in active pressure.
-- Confirmed: reported movement is separated from evidenced closure.
-- Confirmed: owners, live internal action mappings and proof gates match the approved sync pack.
-- Confirmed: operational proof cascades through pressure, lanes and Northern Stars.
-- Confirmed: individual performance and sensitive interpretation remain Lei-only.
-- JSON QA: passed across the full draft package.
-- Hierarchy QA: passed with no duplicate pressure IDs, broken lane links, broken proof links or unknown Northern Star links.
-- Desktop rendered QA: passed against the promoted 17 July package; benchmark, command read, benchmark bridge and Lei-only capital movement rendered correctly.
-- Mobile rendered QA: passed at a true 390 px viewport with no horizontal overflow; mobile navigation and the 17 July benchmark rendered correctly.
-- Outcome: local release QA passed and the package is ready for cockpit-only GitHub push and Vercel Preview.
+Passed for local review. Status, proof, owners, hierarchy and visibility match the 4 September sync pack, subject to the stated open evidence.
 
-## Release Guardrail
+## Release Control
 
-The prior `content/current` package was archived before this release replaced it. This package is approved for GitHub review-branch push and Vercel Preview only. Production promotion still requires Lei's separate approval of the exact Preview.
+The prior current package was archived before local replacement. No Git commit, push, Vercel preview or live promotion is authorised by this local update.

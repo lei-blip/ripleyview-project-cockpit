@@ -23,7 +23,8 @@
     "control_lanes",
     "proof_ledger",
     "meeting_intelligence",
-    "team_read"
+    "team_read",
+    "daily_wisdom"
   ],
   "update_type_values": [
     "prototype_converted_baseline",

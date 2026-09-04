@@ -207,6 +207,35 @@
       </dl>
     </dialog>
 
-    <script src="./app.js?v=20260707-benchmark-pill-fix-1"></script>
+    <dialog id="wisdomDialog" class="wisdom-dialog" aria-labelledby="wisdomTitle">
+      <button class="dialog-close wisdom-dialog-close" type="button" aria-label="Close Daily Dose of John">x</button>
+      <div class="wisdom-dialog-heading">
+        <span class="wisdom-dialog-avatar" aria-hidden="true">
+          <img src="./team/john.png" alt="" />
+        </span>
+        <div>
+          <p class="context-line" id="wisdomKicker"></p>
+          <h2 id="wisdomTitle"></h2>
+          <p class="wisdom-chapter" id="wisdomChapter"></p>
+        </div>
+      </div>
+      <div class="wisdom-dialog-body">
+        <section>
+          <small>The teaching</small>
+          <p id="wisdomTeaching"></p>
+        </section>
+        <section>
+          <small>For Ripley today</small>
+          <p id="wisdomApplication"></p>
+        </section>
+        <section class="wisdom-reflection">
+          <small>Carry this question</small>
+          <p id="wisdomQuestion"></p>
+        </section>
+      </div>
+      <p class="wisdom-source" id="wisdomSource"></p>
+    </dialog>
+
+    <script src="./app.js?v=20260904-daily-dose-1"></script>
   </body>
 </html>

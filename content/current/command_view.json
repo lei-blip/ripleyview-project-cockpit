@@ -1,80 +1,75 @@
 {
   "schema_version": "1.0.0",
   "section": "command_view",
-  "update_type": "post_meeting_command_refresh",
-  "source": "16 Jul Golding tender review, internal weekly PCG signed-off review, live-only action register, and verified 9-16 Jul email evidence",
-  "source_date": "2026-07-17",
-  "source_event_date": "2026-07-16 / 2026-07-17",
-  "sally_benchmark_date": "2026-07-17",
+  "update_type": "ad_hoc_command",
+  "source": "Sally 4 Sep 2026 source sync using 26 Aug and 3 Sep internal PCGs, 2 Sep Josie Street meeting, 3 Sep TEC rehabilitation meeting, and verified project email evidence through 4 Sep",
+  "source_date": "2026-09-04",
+  "source_event_date": "2026-08-21 / 2026-09-04",
+  "sally_benchmark_date": "2026-09-04",
   "visibility": "project_team",
   "current_project_read": {
     "kicker": "Current project read",
-    "title": "Commercial challenge improved. The next control test is written proof.",
-    "body": "The 16 Jul meetings sharpened the project rather than making it safe. Ampflo proposals are paused pending reconciliation with the signed 2025 CSA, Golding has a defined negotiation worklist but no written return, and critical clearing and lodgement receipts remain absent. Stage 3 is narrower after the reported cash payment, but its remaining close-out evidence is still fragmented.",
+    "title": "The project is moving. Integration proof now controls the start.",
+    "body": "Golding, Stratum, Ampflo, AGIG and TEC have all moved, but construction readiness remains exposed. The controlling path is now lawful clearing, one honest programme, comparable tender evidence and accepted technical records across Fisher Road, Josie Street, MU4, TMR and Stage 3B.",
     "operating_questions": [
-      "Has Ampflo reconciled the 2025 CSA and committed to active scope and progressive dates?",
-      "When will Golding return its written commercial response and joint acoustic-wall methodology with GC Civil?",
-      "Where are the clearing, Fisher Road, Stage 4C and Stage 5A/5B lodgement receipts?",
-      "Which consultant remains inactive without a dated mobilisation action?"
+      "What is the lawful clearing date, and where is the reissued integrated programme?",
+      "Can Golding and Stratum now be compared on one design, quantity and responsibility basis?",
+      "Which technical or authority gate still lacks the exact accepted record?"
     ]
   },
   "control_status": {
     "kicker": "Control status",
-    "title": "17 Jul Sally benchmark",
+    "title": "4 Sep Sally benchmark",
     "metric_labels": {
       "critical": "Red items requiring pressure",
       "evidence_due": "Open proof records",
       "northern_stars": "Northern Stars visible"
     },
-    "body": "The live-only register is now the control base. Closed, merged and parked items stay out of pressure; every displayed item carries a live action ID, exact exit proof and escalation trigger."
+    "body": "Information is benchmarked against Sally's project knowledge on 4 Sep 2026. Receipt and acknowledgement are shown as movement, not closure."
   },
   "north_star_signal": {
     "kicker": "North Star signal",
-    "title": "Stage 4-8 readiness remains critical, but the evidence hierarchy is clearer.",
-    "body": "The first-order gates are Ampflo scope/programme, eastern clearing proof, Golding/acoustic methodology and statutory lodgement receipts. Stage 3 remains exposed through its narrower FY27 notice, source-file, NAP and security controls.",
+    "title": "Construction remains critical because the start sequence is not yet evidence-complete.",
+    "body": "Clearing and programme truth now lead. Tender, TMR, Fisher, Josie, rehabilitation and Stage 3 records must align behind that first gate.",
     "action_label": "Open Northern Star"
   },
   "pressure_summary": {
     "kicker": "Executive pressure points",
     "title": "What needs pressure before the next cycle",
-    "body": "This is not the full action register. It is the consequence-ranked set where delayed contractual answers, contractor assumptions or missing receipts can still change settlement and construction confidence.",
-    "limit": 6
+    "body": "The queue ranks only consequence-bearing exceptions and states the exact record required before pressure can soften.",
+    "limit": 7
   },
   "meeting_prep_signals": {
     "kicker": "Meeting prep signals",
-    "title": "Test the artefact, not the verbal status.",
+    "title": "Ask for the artefact, not the reassurance.",
     "questions": {
       "label": "Questions for next PCG",
       "items": [
-        "What exactly does Ampflo accept under the 2025 CSA, and when will progressive files issue?",
-        "What did Golding change, defend or exclude in writing after the tender review?",
-        "Which critical submission or permit still lacks a receipt, and what escalation is active?",
-        "Does every Stage 4-8 consultant have an appointment state, start date and next deliverable?"
+        "What date can lawful clearing begin and when will the integrated programme be reissued?",
+        "What has been accepted, not merely received, in the Golding and Stratum tender paths?",
+        "What written AGIG, Ampflo, Ryan or TMR record is still missing?"
       ]
     },
     "proof_gaps": {
       "label": "Proof gaps to test",
       "items": [
-        "Ampflo CSA reconciliation and progressive programme",
-        "Golding written return and Golding/GC Civil joint methodology",
-        "Eastern clearing, Fisher Road, Stage 4C and Stage 5A/5B receipts",
-        "Consultant mobilisation matrix and corrected rehabilitation scope",
-        "Stage 3 FY27 decision, source file, NAP date and security table"
+        "Clearing permit and accepted programme",
+        "Reconciled tender comparison and koala-fence variation record",
+        "Fisher, Josie, MU4, TMR and Stage 3B accepted records"
       ]
     },
     "ageing": {
       "label": "Items ageing across cycles",
       "items": [
-        "Eastern clearing remains critical without lodgement proof",
-        "Stage 3 close-out remains split across notice, file, NAP and security controls",
-        "Acoustic-wall access and sequencing remain unresolved across Golding and GC Civil",
-        "Fisher Road compliance and Council engineering access must continue in parallel"
+        "Stage 3 close-out still depends on Council timing and coherent maintenance records",
+        "The programme remains nominal until clearing timing is lawful and real",
+        "Technical actions continue to stop one step before accepted close-out evidence"
       ]
     }
   },
   "team_focus": {
     "kicker": "Team focus",
-    "title": "Recognise the sharper decisions. Demand the return artefact."
+    "title": "Bank the response. Demand the accepted record."
   },
   "recursive_pattern": {
     "kicker": "Recursive pattern",

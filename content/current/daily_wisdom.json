@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0.0",
+  "section": "daily_wisdom",
+  "title": "Daily Dose of John",
+  "timezone": "Australia/Melbourne",
+  "rotation": "calendar_day",
+  "visibility": "project_team",
+  "source": "Ripley View Deep End Business School, current working manuscript Chapters 1-45",
+  "source_date": "2026-09-04",
+  "source_note": "The principle is drawn from the manuscript. Supporting teaching and application text is editorial synthesis, not a verbatim quotation from John.",
+  "items": [
+    {
+      "id": "john-dose-01",
+      "principle": "Chasing Is Movement. Control Is Direction.",
+      "chapter": "Chapter 1: The Bulldog In The Deep End",
+      "teaser": "Effort matters only when it is pointed at the real constraint.",
+      "teaching": "A busy operator can make enormous movement without changing the outcome. Control begins when effort is ranked against consequence, ownership and the evidence that will actually close the issue.",
+      "ripley_application": "Do not let secondary activity hide the controlling constraint. Today, permit and programme truth sit above the volume of emails, meetings and tender discussion.",
+      "reflection_question": "What are we chasing today that does not change the project outcome?",
+      "source_note": "Book principle from Chapter 1. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-02",
+      "principle": "Recognition Is Not Installation.",
+      "chapter": "Chapter 2: The Most Expensive Two Words",
+      "teaser": "Understanding a lesson once is not the same as changing how you operate.",
+      "teaching": "The expensive gap is between saying 'I know' and building the lesson into the next decision. Real learning becomes visible through a changed question, record, sequence or control.",
+      "ripley_application": "Convert each PCG lesson into a durable owner, date and proof requirement. If the same ambiguity returns next week, the lesson was recognised but not installed.",
+      "reflection_question": "Which lesson have we understood but still not built into the way we work?",
+      "source_note": "Book principle from Chapter 2. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-03",
+      "principle": "One Tender Should Make The Next Tender Smarter.",
+      "chapter": "Chapter 3: The 100-Year Developer",
+      "teaser": "Commercial work compounds when the comparison knowledge is retained.",
+      "teaching": "A tender is not only a price event. It reveals scope boundaries, quantity risks, rate benchmarks, methodology choices and contractor assumptions that should strengthen every later procurement decision.",
+      "ripley_application": "Use the Golding clarification history to sharpen the Stratum comparison, without confusing a contractor position with an accepted project position.",
+      "reflection_question": "What knowledge from the last tender is missing from the current comparison?",
+      "source_note": "Book principle from Chapter 3. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-04",
+      "principle": "What A Good Problem Leaves Behind.",
+      "chapter": "Chapter 4: The Judgement Money Cannot Buy",
+      "teaser": "A solved problem should leave better judgement, not only relief.",
+      "teaching": "The value of a difficult issue is not exhausted when it closes. The project has already paid for the lesson through time, pressure and professional cost; the operator should retain the judgement it produced.",
+      "ripley_application": "When Stage 3B maintenance is closed, preserve the construction-versus-title logic so the same record mismatch cannot reopen at later plan sealing.",
+      "reflection_question": "What should this problem leave behind after it is closed?",
+      "source_note": "Book principle from Chapter 4. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-05",
+      "principle": "Do Not Be A Point-Based Thinker.",
+      "chapter": "Chapter 5: Do Not Be A Point-Based Thinker",
+      "teaser": "The visible question is rarely the whole commercial system.",
+      "teaching": "A point answer deals with the sentence in front of you. A concept-based answer follows the connections into programme, authority, contract, cash, title, buyer trust and downstream risk.",
+      "ripley_application": "Treat Fisher Road services as an integrated design, ownership, programme and cost issue, not merely a gas-pressure classification or streetlighting answer.",
+      "reflection_question": "What does this answer connect to that is not written in the question?",
+      "source_note": "Book principle from Chapter 5. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-06",
+      "principle": "The Surface Answer Is Usually The Trap.",
+      "chapter": "Chapter 6: The Surface Answer Is Usually The Trap",
+      "teaser": "Comfortable answers often remove discomfort before they remove risk.",
+      "teaching": "A technically plausible response can still avoid the underlying responsibility, assumption or commercial consequence. The operator must test what the answer leaves untouched.",
+      "ripley_application": "AGIG's classification is useful evidence, but it does not close Fisher Road until design consequences, relocation responsibility and programme effects are recorded.",
+      "reflection_question": "What problem would remain even if we accepted the surface answer?",
+      "source_note": "Book principle from Chapter 6. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-07",
+      "principle": "What Don't They See?",
+      "chapter": "Chapter 7: What Don't They See?",
+      "teaser": "The expensive risk is often the part missing from the recommendation.",
+      "teaching": "Good judgement includes a missing-downside test. Before accepting a recommendation, ask which consequence, stakeholder, interface or future condition has not entered the frame.",
+      "ripley_application": "In the tender review, test not only price but also fencing, unsuitable material, wall interfaces, programme assumptions and responsibility boundaries.",
+      "reflection_question": "What is absent from this recommendation that could later become expensive?",
+      "source_note": "Book principle from Chapter 7. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-08",
+      "principle": "A PCG Is Not A Meeting.",
+      "chapter": "Chapter 9: A PCG Is Not A Meeting",
+      "teaser": "The room matters only if control survives after everyone leaves.",
+      "teaching": "A PCG is a control system. Its output is not discussion or professional-sounding progress; it is a disciplined record of decisions, owners, dates, blockers, proof and escalation.",
+      "ripley_application": "Use the next PCG to test what was accepted and what changed the programme, rather than replaying the list of conversations that occurred.",
+      "reflection_question": "What will exist after this meeting that did not exist before it?",
+      "source_note": "Book principle from Chapter 9. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-09",
+      "principle": "The Status Is Not The Proof.",
+      "chapter": "Chapter 12: Where Exactly Is It Stuck?",
+      "teaser": "A label can describe motion while hiding the missing close-out record.",
+      "teaching": "Words such as progressing, reviewed, acknowledged or on maintenance are not evidence by themselves. Control requires the exact artefact that proves the technical, contractual or authority outcome.",
+      "ripley_application": "Keep Stage 3B open until the inspection, as-constructed certification and Council-facing civil maintenance record cover the whole original Stage 3 construction footprint.",
+      "reflection_question": "If the status disappeared, what document would prove the outcome?",
+      "source_note": "Book principle from Chapter 12. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-10",
+      "principle": "The Meeting Starts With Last Week.",
+      "chapter": "Chapter 10: The Meeting Starts With Last Week",
+      "teaser": "Continuity is the difference between discussing work and controlling it.",
+      "teaching": "Last week's commitment is the first witness in the room. Starting there protects memory, exposes passive rollover and makes the next promise more credible.",
+      "ripley_application": "Begin the next internal PCG with last week's permit, programme, tender, Fisher, Josie and Stage 3B commitments and the evidence each owner said would return.",
+      "reflection_question": "Which promise from last week has not yet met its evidence test?",
+      "source_note": "Book principle from Chapter 10. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-11",
+      "principle": "The Moment Instructions Get Watered Down.",
+      "chapter": "Chapter 11: The Moment Instructions Get Watered Down",
+      "teaser": "The control point must survive every handover.",
+      "teaching": "An instruction often loses its purpose as it moves from meeting to email to consultant to contractor. The crux, reason, boundary and required evidence must travel together.",
+      "ripley_application": "Keep the Stage 3B logic intact: it is a survey and title carve-out, not a separate construction or maintenance history.",
+      "reflection_question": "What part of the original instruction is most likely to disappear in translation?",
+      "source_note": "Book principle from Chapter 11. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-12",
+      "principle": "Control The Air Supply.",
+      "chapter": "Chapter 13: Control The Air Supply",
+      "teaser": "Do not become dependent on one person, pathway or untested answer.",
+      "teaching": "Commercial control comes from holding the standard, information and alternatives needed to keep movement alive. Dependency becomes hostage risk when only one party can explain, price or progress the issue.",
+      "ripley_application": "Maintain comparable tender information and clear consultant responsibility so the project is not dependent on one contractor's framing of scope, quantity or methodology.",
+      "reflection_question": "Where are we relying on one party to define both the problem and the answer?",
+      "source_note": "Book principle from Chapter 13. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-13",
+      "principle": "Detail Is Your Defence When Pressure Comes.",
+      "chapter": "Chapter 16: Detail Is Your Defence When Pressure Comes",
+      "teaser": "Credibility under pressure is built before the difficult room begins.",
+      "teaching": "Detail is not bureaucracy when it protects the decision. A clear chronology, drawing, quantity, instruction and acceptance record prevents pressure from rewriting what happened.",
+      "ripley_application": "Keep the koala-fence markup tied to both variations, with alignment, location and length reconciled before any commercial conclusion is accepted.",
+      "reflection_question": "Which detail would we wish we had recorded if this issue became disputed tomorrow?",
+      "source_note": "Book principle from Chapter 16. Supporting text is editorial synthesis, not a verbatim John quotation."
+    },
+    {
+      "id": "john-dose-14",
+      "principle": "Step By Step Is Useless If You Do Not Know Why.",
+      "chapter": "Chapter 17: Step By Step Is Useless If You Do Not Know Why",
+      "teaser": "Sequence without purpose makes an operator fragile.",
+      "teaching": "A procedure can be followed perfectly while its commercial purpose is missed. Understanding why each step exists allows the operator to adapt when authorities, contracts or site conditions change.",
+      "ripley_application": "Treat the TMR erosion and sediment plan as a lawful pre-construction gate, not an administrative attachment that can be sequenced whenever convenient.",
+      "reflection_question": "Why does this step exist, and what risk returns if we treat it as paperwork?",
+      "source_note": "Book principle from Chapter 17. Supporting text is editorial synthesis, not a verbatim John quotation."
+    }
+  ]
+}

@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0.0",
-  "release_tag": "v1-2026-07-17-post-pcg-capital-structure-refresh",
+  "release_tag": "v1-2026-09-04-sally-delivery-control-refresh",
   "release_status": "staging_preview",
   "project": "Ripley View",
   "product": "RipleyView Project Cockpit",
-  "source_date": "2026-07-17",
-  "source_event_date": "2026-07-16 / 2026-07-17",
-  "sally_benchmark_date": "2026-07-17",
-  "draft_prepared_date": "2026-07-17",
+  "source_date": "2026-09-04",
+  "source_event_date": "2026-08-21 / 2026-09-04",
+  "sally_benchmark_date": "2026-09-04",
+  "draft_prepared_date": "2026-09-04",
   "published_date": "",
-  "last_updated": "2026-07-17",
-  "update_type": "post_meeting_command_refresh",
+  "last_updated": "2026-09-04",
+  "update_type": "ad_hoc_command",
   "content_files": {
     "cover": "./cover.json",
     "meta": "./meta.json",
@@ -21,6 +21,7 @@
     "control_lanes": "./control_lanes.json",
     "proof_ledger": "./proof_ledger.json",
     "meeting_intelligence": "./meeting_intelligence.json",
-    "team_read": "./team_read.json"
+    "team_read": "./team_read.json",
+    "daily_wisdom": "./daily_wisdom.json"
   }
 }

@@ -11,6 +11,7 @@ let controlLanes = {};
 let proofLedger = {};
 let meetingIntelligence = {};
 let teamRead = {};
+let dailyWisdom = {};
 
 let actions = [];
 let closedCycleItems = [];
@@ -28,6 +29,8 @@ const navButtons = document.querySelectorAll(".nav-item");
 const metricCards = document.querySelectorAll(".metric-card");
 const dialog = document.querySelector("#actionDialog");
 const closeDialog = document.querySelector(".dialog-close");
+const wisdomDialog = document.querySelector("#wisdomDialog");
+const closeWisdomDialog = document.querySelector(".wisdom-dialog-close");
 const menuToggle = document.querySelector("#menuToggle");
 const drawerClose = document.querySelector("#drawerClose");
 const navScrim = document.querySelector("#navScrim");
@@ -84,6 +87,7 @@ async function loadCockpitContent() {
   proofLedger = cockpitContent.proof_ledger;
   meetingIntelligence = cockpitContent.meeting_intelligence;
   teamRead = cockpitContent.team_read;
+  dailyWisdom = cockpitContent.daily_wisdom || {};
 
   actions = pressureQueue.items || [];
   northernStars = northernStarsContent.items || [];
@@ -177,6 +181,25 @@ function filteredActions(source = actions) {
 
 function formatTemplate(template, values) {
   return String(template || "").replace(/\{(\w+)\}/g, (_, key) => values[key] ?? "");
+}
+
+function todaysWisdom() {
+  const items = dailyWisdom.items || [];
+  if (!items.length) return null;
+
+  const now = new Date();
+  const dayNumber = Math.floor(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000);
+  const index = ((dayNumber % items.length) + items.length) % items.length;
+  return { item: items[index], index, total: items.length, date: now };
+}
+
+function wisdomDateLabel(date) {
+  return new Intl.DateTimeFormat("en-AU", {
+    timeZone: "Australia/Melbourne",
+    weekday: "long",
+    day: "numeric",
+    month: "long"
+  }).format(date);
 }
 
 function summaryMarkup(items = []) {
@@ -538,6 +561,7 @@ function renderNorthernStarModule() {
 }
 
 function renderDashboard() {
+  const wisdom = todaysWisdom();
   const red = actions.filter((action) => action.status === "Critical");
   const read = commandView.current_project_read || {};
   const signal = commandView.north_star_signal || {};
@@ -619,17 +643,17 @@ function renderDashboard() {
         </div>
       </section>
 
-      <section class="command-quick-actions" aria-label="John's Daily Wisdom coming soon">
-        <button class="command-soon-action" type="button" disabled aria-disabled="true">
+      <section class="command-quick-actions" aria-label="Daily Dose of John">
+        <button class="command-wisdom-action" data-daily-wisdom type="button" aria-haspopup="dialog">
           <span class="command-soon-avatar" aria-hidden="true">
             <img src="./team/john.png" alt="" loading="lazy" />
           </span>
           <span class="command-soon-copy">
-            <small>Coming soon</small>
-            <strong>John's Daily Wisdom</strong>
-            <span>Daily dose from John: distilled judgement, one sideways truth, and the calm look of someone who has seen this movie before.</span>
+            <small>${escapeHtml(wisdom ? `Daily Dose of John · ${wisdomDateLabel(wisdom.date)}` : "Daily Dose of John")}</small>
+            <strong>${escapeHtml(wisdom?.item.principle || "The next lesson is being prepared.")}</strong>
+            <span>${escapeHtml(wisdom?.item.teaser || dailyWisdom.empty_state || "A book principle, translated into today's project work.")}</span>
           </span>
-          <em>Warming up</em>
+          <em>${wisdom ? "Open card" : "Preparing"}</em>
         </button>
       </section>
     </section>
@@ -978,6 +1002,7 @@ function bindActionButtons() {
   viewContent.querySelectorAll("[data-action]").forEach((element) => {
     element.addEventListener("click", () => showAction(element.dataset.action));
   });
+  viewContent.querySelector("[data-daily-wisdom]")?.addEventListener("click", showDailyWisdom);
   viewContent.querySelectorAll("[data-view-target]").forEach((element) => {
     element.addEventListener("click", () => {
       activeView = element.dataset.viewTarget;
@@ -998,6 +1023,21 @@ function showAction(id) {
   document.querySelector("#dialogEvidence").textContent = action.evidence;
   document.querySelector("#dialogEscalation").textContent = action.escalation;
   dialog.showModal();
+}
+
+function showDailyWisdom() {
+  const wisdom = todaysWisdom();
+  if (!wisdom || !wisdomDialog) return;
+
+  const { item, index, total, date } = wisdom;
+  document.querySelector("#wisdomKicker").textContent = `Daily Dose of John · ${wisdomDateLabel(date)}`;
+  document.querySelector("#wisdomTitle").textContent = item.principle;
+  document.querySelector("#wisdomChapter").textContent = `${item.chapter} · Dose ${index + 1} of ${total}`;
+  document.querySelector("#wisdomTeaching").textContent = item.teaching;
+  document.querySelector("#wisdomApplication").textContent = item.ripley_application;
+  document.querySelector("#wisdomQuestion").textContent = item.reflection_question;
+  document.querySelector("#wisdomSource").textContent = item.source_note || dailyWisdom.source_note || "";
+  wisdomDialog.showModal();
 }
 
 function dismissCover() {
@@ -1140,6 +1180,10 @@ searchInput.addEventListener("input", renderActiveView);
 closeDialog.addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", (event) => {
   if (event.target === dialog) dialog.close();
+});
+closeWisdomDialog?.addEventListener("click", () => wisdomDialog.close());
+wisdomDialog?.addEventListener("click", (event) => {
+  if (event.target === wisdomDialog) wisdomDialog.close();
 });
 accessForm?.addEventListener("submit", handleAccessSubmit);
 accessCode?.addEventListener("keydown", handleAccessKeydown);

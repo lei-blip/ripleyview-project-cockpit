@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0.0",
+  "archive_type": "cockpit_current_snapshot",
+  "archived_at": "2026-09-04T06:54:06.399Z",
+  "archive_reason": "Before v1-2026-09-04-sally-delivery-control-refresh",
+  "snapshot_name": "2026-07-17_v1-2026-07-17-post-pcg-capital-structure-refresh",
+  "source_directory": "content/current",
+  "archived_release_tag": "v1-2026-07-17-post-pcg-capital-structure-refresh",
+  "archived_release_status": "staging_preview",
+  "archived_source_date": "2026-07-17",
+  "archived_last_updated": "2026-07-17",
+  "archived_update_type": "post_meeting_command_refresh"
+}

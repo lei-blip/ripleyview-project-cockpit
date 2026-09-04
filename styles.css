@@ -2652,7 +2652,8 @@ body[data-view="northstar"] .score-strip {
 }
 
 .command-soon-copy small,
-.command-soon-action em {
+.command-soon-action em,
+.command-wisdom-action em {
   color: var(--muted);
   font-size: 9px;
   font-style: normal;
@@ -2678,7 +2679,8 @@ body[data-view="northstar"] .score-strip {
   line-height: 1.34;
 }
 
-.command-soon-action em {
+.command-soon-action em,
+.command-wisdom-action em {
   position: absolute;
   top: 14px;
   right: 14px;
@@ -2703,6 +2705,19 @@ body[data-view="northstar"] .score-strip {
 
 .command-quick-actions button:not(:disabled):active {
   transform: translateY(1px);
+}
+
+.command-wisdom-action {
+  cursor: pointer;
+}
+
+.command-wisdom-action:hover .command-soon-copy strong,
+.command-wisdom-action:focus-visible .command-soon-copy strong,
+.command-wisdom-action:hover .command-soon-copy > span,
+.command-wisdom-action:focus-visible .command-soon-copy > span,
+.command-wisdom-action:hover .command-soon-copy small,
+.command-wisdom-action:focus-visible .command-soon-copy small {
+  color: #fffdf8;
 }
 
 .cockpit-grid,
@@ -3658,6 +3673,116 @@ dd {
   margin: 6px 0 0;
   color: #31362f;
   line-height: 1.45;
+}
+
+.wisdom-dialog {
+  width: min(720px, calc(100vw - 32px));
+  padding: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 88% 8%, rgba(241, 209, 158, 0.34), transparent 30%),
+    var(--paper);
+}
+
+.wisdom-dialog-heading {
+  display: grid;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 20px;
+  align-items: center;
+  padding: 28px 64px 24px 28px;
+  color: #fffdf8;
+  background: var(--green-800);
+}
+
+.wisdom-dialog-heading .context-line {
+  color: rgba(255, 253, 248, 0.64);
+}
+
+.wisdom-dialog-heading h2 {
+  max-width: 17ch;
+  margin: 6px 0 0;
+  color: #fffdf8;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 4.2vw, 46px);
+  font-weight: 400;
+  line-height: 0.98;
+}
+
+.wisdom-dialog-avatar {
+  width: 82px;
+  height: 82px;
+  overflow: hidden;
+  background: #fffdf8;
+  border: 2px solid rgba(241, 209, 158, 0.7);
+  border-radius: 999px;
+  box-shadow: 0 16px 32px rgba(10, 22, 18, 0.24);
+}
+
+.wisdom-dialog-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.wisdom-chapter {
+  margin: 10px 0 0;
+  color: rgba(255, 253, 248, 0.72);
+  font-size: 12px;
+}
+
+.wisdom-dialog-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+}
+
+.wisdom-dialog-body section {
+  min-height: 176px;
+  padding: 24px 28px;
+  background: rgba(255, 253, 248, 0.96);
+}
+
+.wisdom-dialog-body small {
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.wisdom-dialog-body p {
+  margin: 12px 0 0;
+  color: var(--green-800);
+  font-family: var(--font-display);
+  font-size: 21px;
+  line-height: 1.24;
+}
+
+.wisdom-dialog-body .wisdom-reflection {
+  grid-column: 1 / -1;
+  min-height: 0;
+  background: rgba(241, 209, 158, 0.24);
+}
+
+.wisdom-dialog-body .wisdom-reflection p {
+  max-width: 34ch;
+  font-size: 24px;
+}
+
+.wisdom-source {
+  margin: 0;
+  padding: 14px 28px 18px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.45;
+}
+
+.wisdom-dialog .dialog-close {
+  color: #fffdf8;
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.24);
 }
 
 @media (max-width: 1800px) {
@@ -4913,7 +5038,8 @@ dd {
     height: 52px;
   }
 
-  .command-soon-action em {
+  .command-soon-action em,
+  .command-wisdom-action em {
     position: absolute;
     top: 12px;
     right: 12px;
@@ -4929,6 +5055,41 @@ dd {
 
   .command-soon-copy > span {
     font-size: 12px;
+  }
+
+  .wisdom-dialog-heading {
+    grid-template-columns: 60px minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 48px 22px 20px;
+  }
+
+  .wisdom-dialog-avatar {
+    width: 58px;
+    height: 58px;
+  }
+
+  .wisdom-dialog-heading h2 {
+    font-size: 30px;
+  }
+
+  .wisdom-dialog-body {
+    grid-template-columns: 1fr;
+  }
+
+  .wisdom-dialog-body section,
+  .wisdom-dialog-body .wisdom-reflection {
+    grid-column: 1;
+    min-height: 0;
+    padding: 20px;
+  }
+
+  .wisdom-dialog-body p,
+  .wisdom-dialog-body .wisdom-reflection p {
+    font-size: 19px;
+  }
+
+  .wisdom-source {
+    padding: 12px 20px 16px;
   }
 
   .person-head em {
